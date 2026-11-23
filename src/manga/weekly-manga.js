@@ -64,6 +64,16 @@ const PPG = "Ping Pong";
 const KER = "Sergent Keroro|Sgt. Frog|Sargento Keroro";
 const VKN = "Vampire Knight";
 
+const SAI = "Saiyuki";
+const MRM = "Marmalade Boy";
+const KIT = "Kitaro le repoussant|GeGeGe no Kitaro|Kitaro";
+const DRO = "Dororo";
+const SHK = "Hikaru est mort|The Summer Hikaru Died|El verano en que Hikaru murió";
+const WOT = "Wotakoi : L'amour, c'est compliqué pour un otaku|Wotakoi: Love Is Hard for Otaku|Wotakoi: El amor es difícil para un otaku";
+const TAK = "Quand Takagi me taquine|Teasing Master Takagi-san|La experta en bromas Takagi-san";
+const USD = "Un drôle de père|Bunny Drop|Usagi Drop";
+const BEL = "Beelzebub";
+
 module.exports = [
   // Toilet-Bound Hanako-kun
   ["Hanako-kun", "hanako|amane yugi", HAN, "8 7 7 3 2 7 6 4 4 7 7 6 1 4 8 8 6"],
@@ -340,4 +350,54 @@ module.exports = [
   ["Teruki Hanazawa", "teru|teruki|teruki hanazawa", "Mob Psycho 100", "5 7 7 2 2 6 6 2 3 6 4 2 4 4 6 5 3", "friend"],
   ["Ritsu Kageyama", "ritsu|ritsu kageyama", "Mob Psycho 100", "3 5 9 2 1 6 6 1 2 5 5 2 2 5 4 6 4"],
   ["Übel", "ubel|uebel", "Frieren", "6 8 6 6 2 8 3 3 3 8 3 7 1 3 4 7 3"],
+  // Saiyuki
+  ["Genjo Sanzo", "sanzo|genjo sanzo|genjyo sanzo", SAI, "4 7 8 3 1 8 3 5 4 6 2 5 2 9 2 7 4", "leader"],
+  ["Cho Hakkai", "hakkai|cho hakkai", SAI, "6 6 9 2 1 7 8 1 3 6 5 3 1 1 6 8 5", "chef"],
+  // Marmalade Boy
+  ["Miki Koishikawa", "miki koishikawa", MRM, "6 3 5 0 6 6 8 2 4 5 7 0 3 6 7 3 6"],
+  ["Yuu Matsuura", "yuu matsuura|yu matsuura", MRM, "6 4 8 1 2 6 6 2 3 5 5 0 3 2 4 6 5"],
+  // Kitaro
+  ["Kitaro", "gegege no kitaro|kitaro", KIT, "4 7 6 0 2 9 7 3 3 6 5 6 0 3 3 6 5", "hero"],
+  ["Papa Œil", "medama oyaji|papa oeil|eyeball father|padre ojo", KIT, "6 1 9 0 3 6 8 2 4 2 6 3 0 2 7 6 4", "teacher"],
+  ["Nezumi-otoko", "nezumi otoko|homme rat|rat man", KIT, "7 2 6 6 6 2 2 6 6 5 0 4 1 4 8 9 7"],
+  // Dororo
+  ["Hyakkimaru", "hyakkimaru", DRO, "1 9 6 2 2 10 6 1 2 9 2 6 0 4 0 4 10", "survivor"],
+  ["Dororo", "dororo", DRO, "6 3 7 1 4 8 8 2 6 6 6 0 0 6 8 8 7", "survivor"],
+  // Hikaru est mort
+  ["Yoshiki Tsujinaka", "yoshiki|yoshiki tsujinaka", SHK, "2 3 7 0 2 7 6 2 3 4 4 1 1 5 3 5 9"],
+  ["Hikaru (Hikaru est mort)", "hikaru ga shinda natsu|hikaru summer", SHK, "5 7 5 3 5 4 5 3 5 6 5 9 1 2 5 4 3"],
+  // Wotakoi
+  ["Narumi Momose", "narumi|narumi momose", WOT, "7 2 6 0 7 5 7 4 6 4 6 0 3 4 8 4 5"],
+  ["Hirotaka Nifuji", "hirotaka|hirotaka nifuji", WOT, "4 4 8 0 2 4 7 8 4 4 3 0 4 1 2 5 2"],
+  // Quand Takagi me taquine
+  ["Takagi-san", "takagi san|teasing master takagi", TAK, "8 2 8 1 1 6 7 2 3 5 8 0 1 1 6 9 0"],
+  ["Nishikata", "nishikata", TAK, "6 3 4 0 8 5 7 2 3 5 6 0 1 5 5 3 10"],
+  // Un drôle de père
+  ["Rin Kaga", "rin kaga|rin usagi drop", USD, "4 1 7 0 3 6 9 1 4 4 9 0 1 1 3 3 7"],
+  ["Daikichi Kawachi", "daikichi", USD, "6 5 6 0 6 7 9 2 4 4 3 0 4 2 4 3 5"],
+  // Beelzebub
+  ["Tatsumi Oga", "oga|tatsumi oga", BEL, "7 9 2 2 4 9 6 6 5 8 2 8 1 8 4 4 8", "hero"],
+  ["Baby Beel", "kaiser de emperana beelzebub iv|beel|baby beel", BEL, "6 8 1 1 6 6 6 4 6 4 9 4 9 6 0 1 3"],
+  // Mangas classiques
+  ["Capitaine Harlock (manga)", "albator manga|harlock|capitan harlock", "Albator|Space Pirate Captain Harlock|Capitán Harlock", "2 8 8 1 1 10 7 2 4 6 1 5 2 4 2 7 5", "leader|hero"],
+  ["Koji Kabuto", "koji kabuto|mazinger z|mazinger", "Mazinger Z", "5 9 6 0 4 9 6 2 4 7 3 2 1 7 6 4 4", "hero"],
+  ["Ryoma Nagare", "ryoma nagare|getter robo", "Getter Robo", "4 9 5 3 3 10 4 2 4 7 1 5 0 8 4 5 5", "hero"],
+  ["Hattori-kun", "ninja hattori|hattori kanzo|ninja hattori kun", "Ninja Hattori-kun", "6 6 6 0 3 7 8 2 4 9 6 0 0 2 5 6 3", "speedster"],
+  ["Q-taro", "obake no q taro|q taro|oba q", "Obake no Q-taro", "8 2 3 0 8 4 8 6 10 5 7 1 0 3 7 2 6", "glutton"],
+  ["Gesicht", "gesicht", "Pluto", "2 8 9 0 1 8 7 1 2 6 2 3 2 2 3 7 9", "doomed"],
+  ["Princesse Saphir", "sapphire|princess sapphire|princesa zafiro|ribbon no kishi", "Princesse Saphir|Princess Knight|La princesa caballero", "4 6 7 0 3 9 8 1 3 7 7 0 8 5 5 5 7", "hero"],
+  ["Agni", "agni fire punch", "Fire Punch", "1 10 4 5 2 9 3 1 3 5 0 9 0 7 1 3 10", "survivor|doomed"],
+  ["Akane Osaki", "akane osaki|akane banashi", "Akane-banashi", "6 3 8 0 2 9 6 1 4 6 5 0 1 6 10 6 5"],
+  ["Inori Yuitsuka", "inori|inori yuitsuka", "Medalist", "4 3 5 0 7 9 8 1 4 7 8 0 1 2 6 2 7"],
+  ["Chizuru Mizuhara", "chizuru|chizuru mizuhara", "Rent-a-Girlfriend", "4 3 8 0 2 6 7 1 3 5 7 0 2 5 6 7 6"],
+  ["Akira Tendo", "akira tendo|zom 100", "Zom 100", "9 5 4 0 6 7 8 3 6 6 3 0 1 1 8 4 6", "survivor|friend"],
+  ["Seras Victoria", "seras|seras victoria|police girl", "Hellsing", "4 9 5 1 6 8 7 2 5 8 6 7 1 4 6 3 7"],
+  ["Kazuma Azuma", "kazuma azuma|yakitate japan", "Yakitate!! Japan", "8 4 5 0 6 8 8 2 6 5 4 0 0 2 6 5 3", "chef"],
+  ["Shiro Yamaoka", "shiro yamaoka|oishinbo", "Oishinbo", "5 4 8 1 2 6 5 8 9 3 1 0 2 7 6 6 3", "chef"],
+  ["Shinku", "shinku rozen maiden", "Rozen Maiden", "3 4 8 1 1 7 4 4 4 4 9 1 3 8 6 6 3"],
+  ["Bossun", "bossun|yusuke fujisaki|sket dance", "Sket Dance", "9 4 5 0 6 7 9 3 4 5 3 0 1 3 8 6 5", "leader"],
+  ["Yoshimori Sumimura", "yoshimori|kekkaishi", "Kekkaishi", "6 7 4 0 6 9 8 6 6 6 4 0 1 6 5 3 5", "chef"],
+  ["Bobobo-bo Bo-bobo", "bobobo|bo bobo|bobobo bo bo bobo", "Bobobo-bo Bo-bobo", "10 8 1 1 8 7 6 4 6 6 1 3 0 5 9 4 3"],
+  ["Kumiko Yamaguchi", "yankumi|kumiko yamaguchi|gokusen", "Gokusen", "8 9 4 0 6 10 10 2 5 7 4 3 1 6 8 4 4", "teacher|hero"],
+  ["Yukino Miyazawa", "yukino miyazawa|kare kano|kareshi kanojo", "Entre elle et lui|His and Her Circumstances|Kare Kano", "6 3 9 1 4 6 6 4 4 5 6 0 2 7 6 8 3"],
 ];

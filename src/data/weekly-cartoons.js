@@ -82,6 +82,11 @@ const DOG = "Dog Man";
 const SPD = "Les Incognitos|Spies in Disguise|Espías a escondidas";
 const BOX = "Les Boxtrolls|The Boxtrolls|Los Boxtrolls";
 const WWY = "Les Enfants du temps|Weathering with You|El tiempo contigo";
+const SOP = "Solar Opposites";
+const GMM = "Molly et le fantôme|The Ghost and Molly McGee|El fantasma y Molly McGee";
+const LDK = "Star Trek: Lower Decks";
+const MDB = "Medabots|Medabots|Medabots";
+const AZA = "Azur et Asmar|Azur & Asmar|Azur y Asmar";
 
 module.exports = [
   // Rango
@@ -478,4 +483,71 @@ module.exports = [
   ["Avril (Avril et le Monde truqué)", "avril franklin|april and the extraordinary world", "Avril et le Monde truqué|April and the Extraordinary World|Abril y el mundo extraordinario", "4 3 9 0 3 9 6 1 3 5 4 0 1 6 5 6 7"],
   ["Makoto Konno", "makoto konno|la traversee du temps", "La Traversée du temps|The Girl Who Leapt Through Time|La chica que saltaba a través del tiempo", "7 4 4 0 9 6 7 3 6 6 5 0 1 4 7 3 6"],
   ["Kenji Koiso", "kenji koiso|summer wars", "Summer Wars", "3 2 10 0 7 7 8 1 3 3 3 0 1 2 3 3 8"],
+  // Toy Story / Pixar / Spider-Verse
+  ["Duke Caboom", "duke caboom|duke kaboom", "Toy Story", "8 6 3 0 6 8 7 2 3 8 3 0 1 3 8 3 7"],
+  ["Gabby Gabby", "gabby gabby", "Toy Story", "3 2 7 5 1 5 6 1 1 2 6 5 2 5 6 8 9"],
+  ["Ming Lee", "ming lee|ming", "Alerte rouge|Turning Red|Red", "3 5 8 1 2 6 6 1 3 5 3 3 4 8 7 6 4"],
+  ["Giulia Marcovaldo", "giulia|giulia marcovaldo", "Luca", "6 5 7 0 4 9 8 1 5 7 6 0 1 6 9 5 6", "friend"],
+  ["Hobie Brown", "spider punk|hobie brown|hobie", "Spider-Man: Into the Spider-Verse", "6 7 7 1 2 9 6 4 3 8 3 2 1 3 6 7 3"],
+  ["La Tache (Spider-Verse)", "the spot|spot spider verse|la mancha", "Spider-Man: Into the Spider-Verse", "6 7 8 8 9 5 1 3 3 9 2 7 0 8 7 6 10"],
+  // Solar Opposites
+  ["Korvo", "korvo", SOP, "6 4 9 4 3 6 3 2 3 4 2 1 1 9 8 6 7", "leader"],
+  ["Terry (Solar Opposites)", "terry solar opposites", SOP, "8 4 2 3 7 5 6 7 7 4 4 1 1 2 9 3 5"],
+  // Molly et le fantôme
+  ["Molly McGee", "molly mcgee", GMM, "8 3 6 0 7 8 10 1 4 6 7 0 1 2 9 5 7", "friend"],
+  ["Scratch", "scratch fantome|scratch ghost", GMM, "8 4 5 3 6 3 5 6 5 6 4 4 0 7 9 6 9"],
+  // Star Trek: Lower Decks
+  ["Beckett Mariner", "mariner|beckett mariner", LDK, "8 6 8 1 3 9 6 5 4 6 3 1 1 6 8 7 5"],
+  ["Brad Boimler", "boimler|brad boimler", LDK, "6 3 8 0 9 5 7 1 3 4 4 0 1 5 8 3 9"],
+  // Medabots
+  ["Ikki Tenryo", "ikki|ikki tenryou", MDB, "7 3 4 0 6 8 7 5 6 5 4 0 1 5 7 4 5"],
+  ["Métabee", "metabee|metabee medabot", MDB, "7 7 3 1 6 9 6 3 3 7 4 1 0 9 7 3 5"],
+  // Azur et Asmar
+  ["Azur", "azur", AZA, "4 6 7 0 3 9 8 1 3 6 5 0 5 4 5 4 6", "hero"],
+  ["Asmar", "asmar", AZA, "3 7 6 2 3 9 6 1 3 6 4 0 1 7 4 5 7", "hero"],
+  // Séries
+  ["Kiff", "kiff chatterley", "Kiff", "9 4 3 0 9 7 8 2 6 6 7 0 1 2 9 3 7", "friend"],
+  ["Lunella Lafayette", "moon girl|lunella", "Moon Girl et Devil le dinosaure|Moon Girl and Devil Dinosaur|Moon Girl y Devil Dinosaur", "5 5 10 0 3 8 7 1 3 6 5 0 2 6 7 6 4", "hero"],
+  ["Elena d'Avalor", "elena|princess elena|princesa elena", "Elena d'Avalor|Elena of Avalor|Elena de Avalor", "3 5 7 0 3 9 8 1 3 6 7 0 9 5 6 4 4", "leader"],
+  ["Vampirina", "vampirina|vee", "Vampirina", "4 4 6 0 5 6 9 1 4 5 9 2 4 2 6 3 4", "friend"],
+  ["Daniel Tiger", "daniel le tigre|daniel tiger", "Daniel Tiger", "3 2 5 0 3 5 9 1 4 4 9 0 1 1 5 2 2", "friend"],
+  ["Terry McGinnis", "batman beyond|batman la releve|terry mcginnis", "Batman, la relève|Batman Beyond|Batman del futuro", "5 8 7 1 2 9 6 1 3 8 2 4 2 5 5 7 7", "hero"],
+  ["Static", "static shock|virgil hawkins", "Static Choc|Static Shock|Static Shock", "8 7 7 0 3 8 8 2 4 8 4 0 1 3 8 5 4", "hero"],
+  ["Captain Carter", "peggy carter|capitaine carter", "What If...?", "3 9 7 0 1 10 8 0 2 7 2 2 2 4 4 6 3", "hero|leader"],
+  ["Lara Croft", "lara croft|tomb raider", "Tomb Raider : La Légende de Lara Croft|Tomb Raider: The Legend of Lara Croft|Tomb Raider: La leyenda de Lara Croft", "4 7 9 1 1 10 5 1 2 8 2 2 8 5 3 7 5", "survivor"],
+  ["Zorori", "kaiketsu zorori|zorori le renard", "Zorori|Kaiketsu Zorori|Zorori", "8 4 6 2 7 6 6 4 5 6 4 0 0 4 8 9 8"],
+  ["Cure Black", "nagisa misumi|pretty cure|precure", "Pretty Cure|Futari wa Pretty Cure|Pretty Cure", "6 8 4 0 5 9 8 3 8 7 6 0 1 6 7 3 3", "hero"],
+  ["Clémentine", "clementine dumant", "Clémentine|Clementine|Clementine", "3 2 6 0 2 8 9 1 2 5 8 0 1 1 5 3 9", "survivor"],
+  ["Arkana", "arkana mondes engloutis", "Les Mondes engloutis|Spartakus and the Sun Beneath the Sea|Los mundos sumergidos", "3 6 8 0 2 8 8 1 2 6 6 0 3 3 5 5 4", "hero"],
+  ["Bécassine", "becassine|annaik labornez", "Bécassine", "7 3 3 0 9 6 9 2 5 4 6 0 0 1 7 2 6"],
+  ["Ducobu", "eleve ducobu|ducobu", "L'Élève Ducobu|Ducobu|Ducobu", "8 3 2 1 6 5 4 9 7 4 4 0 1 3 6 10 7"],
+  ["Petit Poilu", "petit poilu|little furry", "Petit Poilu|Little Furry|Pequeño Peludo", "5 2 4 0 5 6 8 1 4 5 9 0 0 1 0 4 6"],
+  ["Spot le chien", "spot eric hill|spot the dog", "Spot|Spot|Spot", "4 2 4 0 4 4 8 2 4 4 9 0 0 1 3 2 2"],
+  ["Mimi la souris", "maisy|maisy mouse|mimi souris", "Mimi la souris|Maisy|Maisy", "4 2 5 0 2 5 9 1 4 4 9 0 0 1 3 2 1", "friend"],
+  ["Kipper", "kipper le chien", "Kipper", "5 3 5 0 4 5 9 3 4 4 8 0 0 1 4 2 3", "friend"],
+  ["Angelina Ballerina", "angelina ballerina|angelina mouseling", "Angelina Ballerina", "4 3 5 0 5 6 7 1 3 7 9 0 1 4 6 3 4", "dancer"],
+  ["Rupert", "rupert l'ours|rupert bear", "Rupert", "3 3 6 0 2 7 9 1 3 4 7 0 1 1 4 3 3", "hero"],
+  ["Le Bonhomme de neige", "the snowman|bonhomme de neige raymond briggs|el muneco de nieve", "Le Bonhomme de neige|The Snowman|El muñeco de nieve", "5 4 4 0 4 6 9 2 3 7 8 0 0 0 0 2 10", "friend|doomed"],
+  ["La Linea", "mister linea|la linea|osvaldo cavandoli", "La Linea", "8 3 4 0 8 4 4 2 3 4 3 0 0 10 8 3 8"],
+  ["Bolek et Lolek", "bolek|lolek|bolek i lolek", "Bolek et Lolek|Bolek and Lolek|Lolek y Bolek", "7 4 5 0 5 7 8 2 5 6 6 0 1 2 4 5 4"],
+  ["Gaspard et Lisa", "gaspard|gaspard and lisa|gaspard et lisa", "Gaspard et Lisa|Gaspard and Lisa|Gaspard y Lisa", "6 2 5 1 7 5 8 2 5 5 8 0 1 2 6 5 6", "friend"],
+  ["Pénélope tête en l'air", "penelope tete en l'air|penelope koala|penelope the blue koala", "Pénélope|Penelope|Penélope", "5 2 4 0 9 5 8 2 4 4 9 0 0 2 5 2 6"],
+  ["Didou", "didou dessine moi|didou le lapin", "Didou", "4 2 7 0 2 4 9 1 3 3 9 0 0 1 6 3 2", "teacher"],
+  ["Robocar Poli", "poli|robocar poli", "Robocar Poli", "4 6 7 0 2 9 9 1 2 9 7 0 1 1 5 4 2", "hero|leader"],
+  ["Pororo", "pororo le petit pingouin", "Pororo", "6 3 4 0 6 6 8 3 6 5 9 0 0 3 6 3 4", "friend"],
+  ["Baby Shark", "bebe requin|baby shark|tiburon bebe", "Baby Shark|Baby Shark's Big Show!|Baby Shark", "6 3 4 0 5 5 8 2 6 6 10 0 0 2 6 2 3", "dancer"],
+  ["Tayo", "tayo le petit bus|tayo the little bus", "Tayo", "4 5 4 0 5 6 9 1 3 7 8 0 0 1 5 2 4", "friend"],
+  // Films
+  ["Dilili", "dilili a paris", "Dilili à Paris|Dilili in Paris|Dilili en París", "5 3 8 0 2 9 9 1 3 6 8 0 1 3 8 6 5", "hero"],
+  ["Terr (La Planète sauvage)", "terr|planete sauvage|fantastic planet", "La Planète sauvage|Fantastic Planet|El planeta salvaje", "1 3 8 0 3 8 6 1 3 6 3 1 0 3 2 6 7", "survivor|leader"],
+  ["Chanteclair", "chanteclair|chanticleer|rock a doodle", "Rock-o-rico|Rock-a-Doodle|Rock-a-Doodle", "6 4 2 0 4 4 7 3 5 5 5 0 6 3 6 2 6", "dancer"],
+  ["Charlie (Charlie mon héros)", "charlie barkin|charlie b barkin|all dogs go to heaven", "Charlie, mon héros|All Dogs Go to Heaven|Todos los perros van al cielo", "7 5 5 4 4 7 5 3 5 6 3 1 2 4 8 8 8", "doomed"],
+  ["Poucelina", "thumbelina|pulgarcita|poucette", "Poucelina|Thumbelina|Pulgarcita", "3 1 5 0 4 5 9 1 2 3 10 0 0 1 5 2 8"],
+  ["Madame Brisby", "mrs brisby|mme brisby|senora brisby", "Brisby et le Secret de NIMH|The Secret of NIMH|La ratonera", "2 2 6 0 4 10 10 1 2 4 7 0 0 1 4 4 8", "hero"],
+  ["Kayley", "kayley|quest for camelot", "Excalibur, l'épée magique|Quest for Camelot|La espada mágica", "4 6 6 0 4 9 8 1 3 6 5 0 1 5 6 5 6", "hero"],
+  ["Devon et Cornwall", "devon and cornwall|devon y cornwall", "Excalibur, l'épée magique|Quest for Camelot|La espada mágica", "9 6 2 0 8 3 6 3 5 4 4 2 0 9 10 2 7"],
+  ["Osmosis Jones", "osmosis jones", "Osmosis Jones", "8 6 6 0 4 8 6 2 3 8 3 0 0 5 9 6 6", "hero"],
+  ["Migo", "migo yeti", "Yéti & Compagnie|Smallfoot|Pie pequeño", "7 8 4 0 7 8 8 1 4 5 6 1 0 2 7 3 6"],
+  ["Junior (Cigognes et Cie)", "junior storks|junior cigogne", "Cigognes et Cie|Storks|Cigüeñas", "6 5 5 0 8 7 7 1 3 7 4 0 1 3 8 3 7"],
+  ["Orion (Orion et le Noir)", "orion and the dark|orion et le noir", "Orion et le Noir|Orion and the Dark|Orión y la oscuridad", "6 1 7 0 6 4 7 1 3 3 5 0 1 3 9 3 7"],
 ];

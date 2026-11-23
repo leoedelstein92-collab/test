@@ -2161,4 +2161,535 @@ module.exports = {
       rom: "Il se fait passer pour le fiancé de Natsuki.|He poses as Natsuki's fiancé.|Se hace pasar por el prometido de Natsuki.",
     },
   },
+  "Duke Caboom": {
+    x: "6 8 6 4 8 4 2",
+    d: "Cascadeur moto canadien hanté par un saut raté|Canadian motorcycle stuntman haunted by a failed jump|Especialista canadiense en moto atormentado por un salto fallido",
+    f: {
+      unl: "Son enfant l'a abandonné car il ne sautait pas aussi loin que dans la publicité.|His kid abandoned him because he couldn't jump as far as in the ad.|Su niño lo abandonó porque no saltaba tan lejos como en el anuncio.",
+      sty: "Il prend des poses spectaculaires à chaque occasion.|He strikes dramatic poses at every opportunity.|Adopta poses espectaculares en cada ocasión.",
+      bra: "Il réussit enfin un saut décisif pour aider Woody.|He finally nails a crucial jump to help Woody.|Por fin logra un salto decisivo para ayudar a Woody.",
+    },
+  },
+  "Gabby Gabby": {
+    x: "7 8 4 7 3 3 8",
+    d: "Poupée vintage à la voix cassée qui rêve d'être aimée|Vintage doll with a broken voice box who longs to be loved|Muñeca antigua con la caja de voz rota que anhela ser querida",
+    f: {
+      cun: "Elle veut prendre la boîte vocale de Woody pour réparer la sienne.|She wants Woody's voice box to fix her own.|Quiere la caja de voz de Woody para reparar la suya.",
+      scr: "Elle est escortée par des pantins ventriloques inquiétants.|She's escorted by creepy ventriloquist dummies.|La escoltan unos inquietantes muñecos de ventrílocuo.",
+      unl: "Elle est rejetée par l'enfant qu'elle attendait depuis des années.|She's rejected by the child she'd waited years for.|La rechaza la niña a la que esperaba desde hacía años.",
+    },
+  },
+  "Ming Lee": {
+    x: "8 8 6 9 4 4 10",
+    d: "Mère surprotectrice et perfectionniste de Mei|Overprotective, perfectionist mother of Mei|Madre sobreprotectora y perfeccionista de Mei",
+    f: {
+      tem: "Elle se transforme en panda rouge géant sous le coup de la colère.|She turns into a giant red panda when angry.|Se transforma en un panda rojo gigante cuando se enfada.",
+      org: "Elle gère le temple familial avec rigueur.|She runs the family temple with strict rigor.|Dirige el templo familiar con rigor.",
+      kin: "Elle surveille sa fille jusqu'à l'école, persuadée de la protéger.|She spies on her daughter at school, convinced she's protecting her.|Espía a su hija en el colegio, convencida de protegerla.",
+    },
+  },
+  "Giulia Marcovaldo": {
+    x: "6 4 8 7 8 5 6",
+    d: "Fille énergique et passionnée qui veut gagner la course de Portorosso|Energetic, passionate girl who wants to win the Portorosso race|Chica enérgica y apasionada que quiere ganar la carrera de Portorosso",
+    f: {
+      bra: "Elle affronte Ercole chaque été à la Portorosso Cup.|She takes on Ercole every summer at the Portorosso Cup.|Se enfrenta a Ercole cada verano en la Copa Portorosso.",
+      tal: "Elle parle vite et avec enthousiasme.|She talks fast and enthusiastically.|Habla rápido y con entusiasmo.",
+      kin: "Elle accueille Luca et Alberto dans sa famille.|She welcomes Luca and Alberto into her family.|Acoge a Luca y a Alberto en su familia.",
+    },
+  },
+  "Hobie Brown": {
+    x: "8 10 6 3 5 2 2",
+    d: "Spider-Punk britannique rebelle à guitare et à crête|Rebellious British Spider-Punk with a guitar and mohawk|Spider-Punk británico rebelde con guitarra y cresta",
+    f: {
+      sty: "Son costume est fait d'épingles à nourrice et de patchs punk.|His suit is made of safety pins and punk patches.|Su traje está hecho de imperdibles y parches punk.",
+      lea: "Il refuse toute autorité, y compris la Spider-Society.|He rejects all authority, including the Spider-Society.|Rechaza toda autoridad, incluida la Spider-Society.",
+      tal: "Il se bat en jouant de sa guitare électrique.|He fights while playing his electric guitar.|Lucha tocando su guitarra eléctrica.",
+    },
+  },
+  "La Tache (Spider-Verse)": {
+    x: "2 1 4 4 2 1 2",
+    d: "Scientifique couvert de portails, devenu méchant multidimensionnel|Scientist covered in portals turned multiversal villain|Científico cubierto de portales convertido en villano multiversal",
+    f: {
+      unl: "Un accident de collisionneur le couvre de trous noirs.|A collider accident covers him in black holes.|Un accidente en el colisionador lo cubre de agujeros negros.",
+      evi: "Il veut se venger de Miles en détruisant le multivers.|He seeks revenge on Miles by tearing the multiverse apart.|Busca vengarse de Miles destruyendo el multiverso.",
+      str: "Ses portails lui permettent de traverser les murs et les dimensions.|His portals let him pass through walls and dimensions.|Sus portales le permiten atravesar paredes y dimensiones.",
+    },
+  },
+  "Korvo": {
+    x: "4 5 4 8 2 2 8",
+    d: "Extraterrestre grincheux qui déteste la vie sur Terre|Grumpy alien who hates life on Earth|Extraterrestre gruñón que odia la vida en la Tierra",
+    f: {
+      tem: "Il s'énerve en permanence contre les humains et Terry.|He's constantly fed up with humans and Terry.|Se enfada constantemente con los humanos y con Terry.",
+      int: "Il veut réparer le vaisseau pour terraformer la planète.|He wants to fix the ship to terraform the planet.|Quiere reparar la nave para terraformar el planeta.",
+      lea: "Il se prend pour le chef de l'équipe.|He considers himself the team leader.|Se considera el líder del equipo.",
+    },
+  },
+  "Terry (Solar Opposites)": {
+    x: "4 6 3 2 8 6 1",
+    d: "Extraterrestre insouciant qui adore la culture humaine|Carefree alien who loves human culture|Extraterrestre despreocupado que adora la cultura humana",
+    f: {
+      laz: "Il passe son temps devant la télé et les films.|He spends his time in front of TV and movies.|Pasa el tiempo delante de la tele y las películas.",
+      rom: "Il forme un couple heureux avec Korvo.|He's in a happy relationship with Korvo.|Forma una pareja feliz con Korvo.",
+      soc: "Il apprécie tout ce que les humains font.|He enjoys everything humans do.|Disfruta de todo lo que hacen los humanos.",
+    },
+  },
+  "Molly McGee": {
+    x: "7 6 9 6 10 5 4",
+    d: "Ado optimiste qui partage sa maison avec un fantôme grincheux|Optimistic teen sharing her house with a grumpy ghost|Adolescente optimista que comparte casa con un fantasma gruñón",
+    f: {
+      kin: "Elle veut aider tous les habitants de Brighton.|She wants to help everyone in Brighton.|Quiere ayudar a todos los vecinos de Brighton.",
+      soc: "Elle se fait des amis partout où elle va.|She makes friends wherever she goes.|Hace amigos allá donde va.",
+      unl: "Elle est maudite par Scratch dès son arrivée.|Scratch curses her as soon as she arrives.|Scratch la maldice en cuanto llega.",
+    },
+  },
+  "Scratch": {
+    x: "3 3 4 2 5 1 2",
+    d: "Fantôme râleur lié à vie à la famille McGee|Grumbling ghost bound for life to the McGee family|Fantasma refunfuñón ligado de por vida a la familia McGee",
+    f: {
+      unl: "Sa malédiction se retourne contre lui et le lie à Molly.|His curse backfires and binds him to Molly.|Su maldición le sale mal y le une a Molly.",
+      tem: "Il se plaint de tout ce que fait Molly.|He complains about everything Molly does.|Se queja de todo lo que hace Molly.",
+      kin: "Il finit par s'attacher sincèrement à la famille.|He ends up genuinely attached to the family.|Acaba encariñándose de verdad con la familia.",
+    },
+  },
+  "Beckett Mariner": {
+    x: "6 4 3 6 9 3 2",
+    d: "Enseigne rebelle et talentueuse qui fuit les promotions|Rebellious, talented ensign who avoids promotions|Alférez rebelde y talentosa que evita los ascensos",
+    f: {
+      hon: "Elle cache que la capitaine du vaisseau est sa mère.|She hides that the ship's captain is her mother.|Oculta que la capitana de la nave es su madre.",
+      bra: "Elle fonce dans les missions les plus dangereuses en riant.|She charges into the most dangerous missions laughing.|Se lanza a las misiones más peligrosas riendo.",
+      org: "Elle enfreint le règlement dès qu'elle le peut.|She breaks the rules whenever she can.|Rompe las normas siempre que puede.",
+    },
+  },
+  "Brad Boimler": {
+    x: "4 5 8 4 3 1 10",
+    d: "Enseigne anxieux et ambitieux qui suit le règlement à la lettre|Anxious, ambitious ensign who follows the rules to the letter|Alférez ansioso y ambicioso que sigue las normas al pie de la letra",
+    f: {
+      org: "Il connaît tous les protocoles de Starfleet par cœur.|He knows every Starfleet protocol by heart.|Se sabe de memoria todos los protocolos de la Flota Estelar.",
+      unl: "Un accident de téléporteur crée un double de lui.|A transporter accident creates a duplicate of him.|Un accidente con el transportador crea un doble suyo.",
+      lea: "Il rêve de devenir capitaine.|He dreams of becoming captain.|Sueña con ser capitán.",
+    },
+  },
+  "Ikki Tenryo": {
+    x: "5 5 7 5 7 6 3",
+    d: "Écolier passionné de robots qui trouve une médaille rare|Robot-mad schoolboy who finds a rare medal|Colegial apasionado de los robots que encuentra una medalla rara",
+    f: {
+      unl: "Il achète un vieux modèle de Medabot faute d'argent.|He buys an old Medabot model because he's short of money.|Compra un modelo viejo de Medabot por falta de dinero.",
+      bra: "Il participe aux robattles malgré un robot dépassé.|He enters robattles despite an outdated robot.|Participa en los robattles pese a un robot anticuado.",
+      rom: "Il a le béguin pour Erika.|He has a crush on Erika.|Le gusta Erika.",
+    },
+  },
+  "Métabee": {
+    x: "4 3 7 4 5 2 1",
+    d: "Medabot scarabée têtu et caractériel, partenaire d'Ikki|Stubborn, short-tempered beetle Medabot, Ikki's partner|Medabot escarabajo testarudo y de mal genio, compañero de Ikki",
+    f: {
+      tem: "Il désobéit et se dispute sans arrêt avec Ikki.|He disobeys and argues constantly with Ikki.|Desobedece y discute sin parar con Ikki.",
+      str: "Il possède une médaille rare qui libère la Médaforce.|He has a rare medal that unleashes the Medaforce.|Tiene una medalla rara que libera la Medafuerza.",
+      bra: "Il combat jusqu'au bout même en mauvais état.|He fights to the end even when badly damaged.|Lucha hasta el final aunque esté muy dañado.",
+    },
+  },
+  "Azur": {
+    x: "9 7 7 6 5 7 6",
+    d: "Fils de seigneur aux yeux bleus en quête de la fée des Djinns|Blue-eyed lord's son seeking the Djinn fairy|Hijo de señor de ojos azules en busca del hada de los Djinns",
+    f: {
+      bra: "Il traverse la mer pour délivrer la fée des Djinns.|He crosses the sea to free the Djinn fairy.|Cruza el mar para liberar al hada de los Djinns.",
+      unl: "Ses yeux bleus le font rejeter comme porteur de malheur.|His blue eyes get him shunned as a bringer of bad luck.|Sus ojos azules hacen que lo rechacen como portador de desgracia.",
+      rom: "Il rêve depuis l'enfance d'épouser la fée.|He's dreamed of marrying the fairy since childhood.|Sueña desde niño con casarse con el hada.",
+    },
+  },
+  "Asmar": {
+    x: "8 6 8 6 4 6 6",
+    d: "Frère de lait d'Azur, fier et rival dans la quête|Azur's milk brother, proud and his rival in the quest|Hermano de leche de Azur, orgulloso y rival en la búsqueda",
+    f: {
+      tem: "Il en veut à Azur depuis que leurs familles ont été séparées.|He resents Azur since their families were split up.|Guarda rencor a Azur desde que separaron a sus familias.",
+      bra: "Il affronte les épreuves pour atteindre la fée.|He faces the trials to reach the fairy.|Afronta las pruebas para llegar al hada.",
+      kin: "Il finit par sauver Azur blessé.|He ends up saving the wounded Azur.|Acaba salvando a Azur herido.",
+    },
+  },
+  "Kiff": {
+    x: "6 7 6 5 10 7 2",
+    d: "Écureuil exubérant et plein d'idées folles|Exuberant squirrel full of wild ideas|Ardilla exuberante llena de ideas locas",
+    f: {
+      soc: "Elle veut participer à toutes les activités de Table Town.|She wants to join in every activity in Table Town.|Quiere participar en todas las actividades de Table Town.",
+      clu: "Ses idées tournent souvent au chaos.|Her ideas often turn into chaos.|Sus ideas suelen acabar en caos.",
+      kin: "Elle est inséparable de son ami le lapin Barry.|She's inseparable from her friend Barry the rabbit.|Es inseparable de su amigo Barry el conejo.",
+    },
+  },
+  "Lunella Lafayette": {
+    x: "7 8 7 8 6 3 8",
+    d: "Ado génie qui protège New York avec un T-rex rouge|Teen genius protecting New York with a red T. rex|Adolescente genio que protege Nueva York con un T. rex rojo",
+    f: {
+      int: "Elle invente ses propres gadgets de super-héroïne.|She builds her own superhero gadgets.|Inventa sus propios gadgets de superheroína.",
+      kin: "Elle forme un duo avec Devil le dinosaure.|She teams up with Devil the dinosaur.|Forma equipo con Devil el dinosaurio.",
+      lea: "Elle veille sur son quartier du Lower East Side.|She watches over her Lower East Side neighborhood.|Vela por su barrio del Lower East Side.",
+    },
+  },
+  "Elena d'Avalor": {
+    x: "9 9 8 9 7 6 7",
+    d: "Princesse latina libérée d'une amulette qui apprend à régner|Latina princess freed from an amulet who learns to rule|Princesa latina liberada de un amuleto que aprende a gobernar",
+    f: {
+      unl: "Elle reste prisonnière d'une amulette pendant 41 ans.|She's trapped inside an amulet for 41 years.|Pasa 41 años atrapada en un amuleto.",
+      lea: "Elle devient princesse couronnée d'Avalor.|She becomes Avalor's crown princess.|Se convierte en princesa heredera de Avalor.",
+      bra: "Elle défend son royaume avec son sceptre magique.|She defends her kingdom with her magic scepter.|Defiende su reino con su cetro mágico.",
+    },
+  },
+  "Vampirina": {
+    x: "7 7 8 3 7 3 4",
+    d: "Fillette vampire qui s'installe avec sa famille en Pennsylvanie|Little vampire girl who moves with her family to Pennsylvania|Niña vampira que se muda con su familia a Pensilvania",
+    f: {
+      hon: "Elle cache qu'elle est vampire à ses nouvelles amies.|She hides from her new friends that she's a vampire.|Oculta a sus nuevas amigas que es vampira.",
+      soc: "Elle veut à tout prix se faire accepter à l'école.|She desperately wants to fit in at school.|Quiere a toda costa que la acepten en el colegio.",
+      sty: "Elle porte une robe violette et noire aux motifs de chauve-souris.|She wears a purple and black dress with bat patterns.|Lleva un vestido morado y negro con murciélagos.",
+    },
+  },
+  "Daniel Tiger": {
+    x: "6 6 9 3 7 2 4",
+    d: "Petit tigre doux qui apprend à gérer ses émotions|Gentle little tiger learning to handle his feelings|Tigrecito dulce que aprende a manejar sus emociones",
+    f: {
+      tal: "Il chante de petites chansons pour exprimer ses sentiments.|He sings little songs to express his feelings.|Canta cancioncitas para expresar sus sentimientos.",
+      sty: "Il porte un pull rouge et une montre au poignet.|He wears a red sweater and a wristwatch.|Lleva un jersey rojo y un reloj de pulsera.",
+      kin: "Il apprend à partager et à aider ses voisins.|He learns to share and help his neighbors.|Aprende a compartir y ayudar a sus vecinos.",
+    },
+  },
+  "Terry McGinnis": {
+    x: "7 8 5 7 4 6 6",
+    d: "Ado rebelle qui succède à Bruce Wayne comme nouveau Batman|Rebellious teen who succeeds Bruce Wayne as the new Batman|Adolescente rebelde que sucede a Bruce Wayne como nuevo Batman",
+    f: {
+      bra: "Il endosse le costume high-tech de Batman à Neo-Gotham.|He wears the high-tech Batsuit in Neo-Gotham.|Viste el traje de alta tecnología de Batman en Neo-Gotham.",
+      unl: "Son père est assassiné par une multinationale.|His father is murdered by a corporation.|Su padre es asesinado por una multinacional.",
+      hon: "Il ment à sa petite amie Dana pour cacher sa double vie.|He lies to his girlfriend Dana to hide his double life.|Miente a su novia Dana para ocultar su doble vida.",
+    },
+  },
+  "Static": {
+    x: "6 8 8 6 7 5 5",
+    d: "Lycéen qui contrôle l'électricité après une explosion de gaz|High schooler who controls electricity after a gas explosion|Estudiante que controla la electricidad tras una explosión de gas",
+    f: {
+      str: "Il manipule l'électricité et vole sur un couvercle de poubelle.|He controls electricity and flies on a trash can lid.|Controla la electricidad y vuela sobre una tapa de cubo.",
+      hum: "Il plaisante sans arrêt pendant ses combats.|He cracks jokes nonstop during fights.|No para de bromear durante sus peleas.",
+      kin: "Il protège Dakota des autres « Bang Babies ».|He protects Dakota from the other Bang Babies.|Protege Dakota de los otros Bang Babies.",
+    },
+  },
+  "Captain Carter": {
+    x: "9 8 10 9 5 6 9",
+    d: "Agente britannique qui reçoit le sérum du super-soldat|British agent who takes the super-soldier serum|Agente británica que recibe el suero del supersoldado",
+    f: {
+      str: "Elle reçoit le sérum à la place de Steve Rogers.|She receives the serum instead of Steve Rogers.|Recibe el suero en lugar de Steve Rogers.",
+      sty: "Son bouclier porte l'Union Jack.|Her shield bears the Union Jack.|Su escudo lleva la bandera británica.",
+      rom: "Elle reste fidèle à Steve Rogers à travers le temps.|She stays devoted to Steve Rogers across time.|Sigue fiel a Steve Rogers a través del tiempo.",
+    },
+  },
+  "Lara Croft": {
+    x: "9 8 6 7 2 3 8",
+    d: "Archéologue aventurière qui pille des tombeaux à travers le monde|Adventurer archaeologist raiding tombs around the world|Arqueóloga aventurera que saquea tumbas por todo el mundo",
+    f: {
+      bra: "Elle explore des ruines piégées aux quatre coins du monde.|She explores booby-trapped ruins around the globe.|Explora ruinas llenas de trampas por todo el mundo.",
+      ric: "Elle est l'héritière du domaine des Croft.|She is heir to the Croft estate.|Es la heredera de la mansión Croft.",
+      soc: "Elle préfère travailler seule.|She prefers working alone.|Prefiere trabajar sola.",
+    },
+  },
+  "Zorori": {
+    x: "6 5 3 7 6 6 3",
+    d: "Renard farceur qui rêve d'être le roi des farces|Prankster fox who dreams of becoming the king of mischief|Zorro bromista que sueña con ser el rey de las travesuras",
+    f: {
+      cun: "Il invente des pièges et des déguisements astucieux.|He invents clever traps and disguises.|Inventa trampas y disfraces ingeniosos.",
+      kin: "Il finit souvent par aider ceux qu'il voulait tromper.|He often ends up helping those he meant to trick.|A menudo acaba ayudando a quienes quería engañar.",
+      lea: "Il voyage avec ses fidèles disciples Ishishi et Noshishi.|He travels with his loyal disciples Ishishi and Noshishi.|Viaja con sus fieles discípulos Ishishi y Noshishi.",
+    },
+  },
+  "Cure Black": {
+    x: "8 7 6 6 8 5 3",
+    d: "Collégienne sportive qui devient une guerrière magique|Sporty schoolgirl who becomes a magical warrior|Colegiala deportista que se convierte en guerrera mágica",
+    f: {
+      str: "Elle combat au corps à corps avec sa partenaire Cure White.|She fights hand to hand with her partner Cure White.|Lucha cuerpo a cuerpo con su compañera Cure White.",
+      glu: "Elle adore les takoyakis.|She loves takoyaki.|Le encantan los takoyaki.",
+      tal: "Elle répète souvent « Ce n'est pas possible ! ».|She often exclaims \"No way!\".|A menudo exclama \"¡No puede ser!\".",
+    },
+  },
+  "Clémentine": {
+    x: "6 3 10 6 5 3 4",
+    d: "Fillette paralysée qui voyage en rêve pour retrouver ses jambes|Paralysed girl who journeys in dreams to regain her legs|Niña paralítica que viaja en sueños para recuperar sus piernas",
+    f: {
+      unl: "Un accident d'avion la rend paraplégique.|A plane crash leaves her paraplegic.|Un accidente de avión la deja parapléjica.",
+      bra: "Elle affronte le maléfique Malmoth à chaque aventure.|She confronts the evil Malmoth in each adventure.|Se enfrenta al malvado Malmoth en cada aventura.",
+      kin: "Elle est guidée par Câlin, son petit compagnon magique.|She's guided by Câlin, her little magical companion.|La guía Câlin, su pequeño compañero mágico.",
+    },
+  },
+  "Arkana": {
+    x: "7 5 8 7 5 2 8",
+    d: "Princesse d'Arkadia qui cherche à rallumer le soleil intérieur|Princess of Arkadia seeking to rekindle the inner sun|Princesa de Arkadia que busca reavivar el sol interior",
+    f: {
+      lea: "Elle guide Bob et Rebecca dans le monde souterrain.|She guides Bob and Rebecca through the underground world.|Guía a Bob y Rebecca por el mundo subterráneo.",
+      bra: "Elle affronte les menaces pour sauver Shamballa.|She faces threats to save Shamballa.|Se enfrenta a peligros para salvar Shamballa.",
+      kin: "Elle protège les peuples des mondes engloutis.|She protects the peoples of the sunken worlds.|Protege a los pueblos de los mundos sumergidos.",
+    },
+  },
+  "Bécassine": {
+    x: "4 3 10 2 6 2 4",
+    d: "Bonne bretonne naïve et dévouée, toujours de bonne humeur|Naive, devoted Breton maid, always cheerful|Criada bretona ingenua y entregada, siempre de buen humor",
+    f: {
+      clu: "Sa naïveté l'entraîne dans des situations cocasses.|Her naivety lands her in comic situations.|Su ingenuidad la mete en situaciones cómicas.",
+      kin: "Elle se dévoue à la petite Loulotte dont elle a la garde.|She devotes herself to little Loulotte in her care.|Se entrega a la pequeña Loulotte, que tiene a su cargo.",
+      sty: "Elle porte toujours sa coiffe et sa robe verte.|She always wears her coif and green dress.|Siempre lleva su cofia y su vestido verde.",
+    },
+  },
+  "Ducobu": {
+    x: "2 4 1 3 6 1 0",
+    d: "Cancre qui invente mille façons de copier sur sa voisine|Dunce who invents a thousand ways to copy his neighbor|Mal alumno que inventa mil formas de copiar a su compañera",
+    f: {
+      cun: "Il fabrique des gadgets pour copier sur Léonie, la première de la classe.|He builds gadgets to copy from Léonie, top of the class.|Fabrica artilugios para copiar a Léonie, la primera de la clase.",
+      laz: "Il refuse d'apprendre ses leçons.|He refuses to learn his lessons.|Se niega a estudiar sus lecciones.",
+      unl: "Monsieur Latouche le surprend presque toujours.|Mr Latouche nearly always catches him.|El señor Latouche casi siempre le pilla.",
+    },
+  },
+  "Petit Poilu": {
+    x: "7 2 9 2 3 1 4",
+    d: "Petit bonhomme poilu qui vit une aventure chaque jour|Little furry fellow who has an adventure every day|Hombrecito peludo que vive una aventura cada día",
+    f: {
+      tal: "Ses aventures se racontent sans un seul mot.|His adventures are told without a single word.|Sus aventuras se cuentan sin una sola palabra.",
+      unl: "Chaque matin, en partant à l'école, il est entraîné dans un monde étrange.|Every morning on his way to school, he's swept into a strange world.|Cada mañana, de camino al colegio, acaba en un mundo extraño.",
+      bra: "Il surmonte chaque épreuve grâce à sa gentillesse.|He overcomes every challenge through kindness.|Supera cada prueba gracias a su bondad.",
+    },
+  },
+  "Spot le chien": {
+    x: "8 3 9 2 5 1 4",
+    d: "Petit chiot jaune à taches qui découvre le monde|Little yellow spotted puppy discovering the world|Cachorrito amarillo con manchas que descubre el mundo",
+    f: {
+      cut: "C'est un petit chiot jaune avec une tache brune.|He's a little yellow puppy with a brown spot.|Es un cachorrito amarillo con una mancha marrón.",
+      int: "Il soulève des rabats pour trouver ce qui se cache.|He lifts flaps to find what's hidden.|Levanta solapas para encontrar lo que se esconde.",
+      kin: "Il joue avec ses amis Helen et Tom.|He plays with his friends Helen and Tom.|Juega con sus amigos Helen y Tom.",
+    },
+  },
+  "Mimi la souris": {
+    x: "8 6 9 3 6 1 6",
+    d: "Petite souris blanche joyeuse et curieuse|Cheerful, curious little white mouse|Ratoncita blanca alegre y curiosa",
+    f: {
+      kin: "Elle joue avec ses amis Charley, Tallulah et Cyril.|She plays with her friends Charley, Tallulah and Cyril.|Juega con sus amigos Charley, Tallulah y Cyril.",
+      sty: "Elle porte des vêtements aux couleurs vives.|She wears brightly coloured clothes.|Lleva ropa de colores vivos.",
+      tal: "Elle ne parle pas, s'exprimant par gestes et petits cris.|She doesn't speak, expressing herself through gestures and squeaks.|No habla; se expresa con gestos y chillidos.",
+    },
+  },
+  "Kipper": {
+    x: "7 2 9 2 6 1 4",
+    d: "Chien doux et curieux qui vit des aventures simples|Gentle, curious dog who has simple adventures|Perro dulce y curioso que vive aventuras sencillas",
+    f: {
+      kin: "Il partage chaque journée avec ses amis Tiger, Pig et Arnold.|He spends every day with friends Tiger, Pig and Arnold.|Pasa cada día con sus amigos Tiger, Pig y Arnold.",
+      int: "Il découvre avec émerveillement les petites choses de la nature.|He marvels at the little things in nature.|Descubre con asombro las pequeñas cosas de la naturaleza.",
+      hum: "Ses aventures ont un humour tendre et calme.|His adventures have a gentle, calm humor.|Sus aventuras tienen un humor tierno y tranquilo.",
+    },
+  },
+  "Angelina Ballerina": {
+    x: "8 8 7 4 7 3 5",
+    d: "Petite souris qui rêve de devenir danseuse étoile|Little mouse dreaming of becoming a prima ballerina|Ratoncita que sueña con ser primera bailarina",
+    f: {
+      tal: "Elle danse partout, même quand il ne faut pas.|She dances everywhere, even when she shouldn't.|Baila en todas partes, incluso cuando no debe.",
+      sty: "Elle porte un tutu rose.|She wears a pink tutu.|Lleva un tutú rosa.",
+      tem: "Elle a parfois du mal à partager la vedette.|She sometimes struggles to share the spotlight.|A veces le cuesta compartir el protagonismo.",
+    },
+  },
+  "Rupert": {
+    x: "7 8 10 5 6 2 6",
+    d: "Ourson blanc en pantalon à carreaux qui vit des aventures magiques|White bear in checked trousers who has magical adventures|Osito blanco con pantalones de cuadros que vive aventuras mágicas",
+    f: {
+      sty: "Il porte un pull rouge et un pantalon à carreaux jaune.|He wears a red jumper and yellow checked trousers.|Lleva un jersey rojo y pantalones de cuadros amarillos.",
+      bra: "Il part seul explorer des contrées magiques.|He sets off alone to explore magical lands.|Sale solo a explorar tierras mágicas.",
+      kin: "Il aide toujours ses amis de Nutwood.|He always helps his friends in Nutwood.|Siempre ayuda a sus amigos de Nutwood.",
+    },
+  },
+  "Le Bonhomme de neige": {
+    x: "6 3 9 3 5 2 3",
+    d: "Bonhomme de neige qui s'anime la nuit et s'envole avec un garçon|Snowman who comes alive at night and flies off with a boy|Muñeco de nieve que cobra vida de noche y vuela con un niño",
+    f: {
+      spd: "Il emmène le garçon voler jusqu'au pôle Nord.|He takes the boy flying to the North Pole.|Lleva al niño volando hasta el Polo Norte.",
+      unl: "Il a fondu au matin suivant.|He's melted by the next morning.|A la mañana siguiente se ha derretido.",
+      tal: "Le film ne contient aucun dialogue.|The film has no dialogue.|La película no tiene diálogos.",
+    },
+  },
+  "La Linea": {
+    x: "2 1 6 1 4 0 1",
+    d: "Petit bonhomme dessiné d'un trait qui râle contre son dessinateur|Little man drawn in one line who grumbles at his animator|Hombrecito dibujado de un trazo que se queja de su dibujante",
+    f: {
+      tem: "Il s'emporte en charabia contre la main qui le dessine.|He rants in gibberish at the hand drawing him.|Despotrica en un galimatías contra la mano que lo dibuja.",
+      unl: "Sa ligne s'arrête soudain et le laisse face au vide.|His line suddenly stops, leaving him facing the void.|Su línea se acaba de repente y le deja ante el vacío.",
+      tal: "Il parle sans cesse dans une langue inventée.|He talks constantly in a made-up language.|Habla sin parar en un idioma inventado.",
+    },
+  },
+  "Bolek et Lolek": {
+    x: "4 4 8 6 7 2 4",
+    d: "Deux frères polonais en quête d'aventures autour du monde|Two Polish brothers seeking adventure around the world|Dos hermanos polacos en busca de aventuras por el mundo",
+    f: {
+      bra: "Ils partent explorer le Far West et l'Afrique.|They set off to explore the Wild West and Africa.|Parten a explorar el Lejano Oeste y África.",
+      int: "Ils fabriquent leurs propres jeux à partir de rien.|They make their own games from nothing.|Fabrican sus propios juegos de la nada.",
+      kin: "Ils restent toujours solidaires.|They always stick together.|Siempre se mantienen unidos.",
+    },
+  },
+  "Gaspard et Lisa": {
+    x: "7 5 6 2 7 2 3",
+    d: "Deux petits amis espiègles qui font des bêtises à Paris|Two mischievous little friends who get into scrapes in Paris|Dos amiguitos traviesos que hacen travesuras en París",
+    f: {
+      clu: "Leurs bonnes intentions finissent souvent en catastrophe.|Their good intentions often end in disaster.|Sus buenas intenciones suelen acabar en desastre.",
+      kin: "Ils sont meilleurs amis et inséparables.|They're inseparable best friends.|Son mejores amigos inseparables.",
+      cut: "Ce sont deux petits personnages tout noirs aux grandes oreilles.|They're two little all-black characters with big ears.|Son dos personajes negros con orejas grandes.",
+    },
+  },
+  "Pénélope tête en l'air": {
+    x: "8 6 8 2 7 1 2",
+    d: "Petite koala bleue étourdie qui fait tout de travers|Absent-minded little blue koala who gets everything wrong|Pequeña koala azul despistada que lo hace todo al revés",
+    f: {
+      clu: "Elle met ses chaussettes sur les mains et son pantalon sur la tête.|She puts her socks on her hands and her trousers on her head.|Se pone los calcetines en las manos y los pantalones en la cabeza.",
+      cut: "C'est un petit koala bleu.|She's a little blue koala.|Es una pequeña koala azul.",
+      kin: "Elle aime aider sa famille.|She loves helping her family.|Le encanta ayudar a su familia.",
+    },
+  },
+  "Didou": {
+    x: "7 4 9 3 6 1 7",
+    d: "Petit lapin dessinateur qui crée ce que les enfants demandent|Little drawing rabbit who draws what children ask for|Conejito dibujante que dibuja lo que piden los niños",
+    f: {
+      tal: "Il dessine étape par étape à la demande de ses amis.|He draws step by step at his friends' request.|Dibuja paso a paso a petición de sus amigos.",
+      int: "Il enseigne les formes et les couleurs.|He teaches shapes and colors.|Enseña formas y colores.",
+      kin: "Il aide ses amis grâce à ses dessins.|He helps his friends through his drawings.|Ayuda a sus amigos con sus dibujos.",
+    },
+  },
+  "Robocar Poli": {
+    x: "7 5 10 9 6 1 9",
+    d: "Voiture de police robot qui mène une équipe de secours|Robot police car who leads a rescue team|Coche patrulla robot que dirige un equipo de rescate",
+    f: {
+      lea: "Il dirige l'équipe de secours de Brooms Town.|He leads the Brooms Town rescue team.|Dirige el equipo de rescate de Brooms Town.",
+      str: "Il se transforme en robot pour les interventions.|He transforms into a robot for rescues.|Se transforma en robot para los rescates.",
+      kin: "Il enseigne la sécurité routière aux autres véhicules.|He teaches road safety to the other vehicles.|Enseña seguridad vial a los demás vehículos.",
+    },
+  },
+  "Pororo": {
+    x: "7 7 7 4 9 3 3",
+    d: "Petit pingouin curieux qui rêve de voler|Curious little penguin who dreams of flying|Pequeño pingüino curioso que sueña con volar",
+    f: {
+      sty: "Il porte un bonnet et des lunettes d'aviateur.|He wears a cap and aviator goggles.|Lleva un gorro y gafas de aviador.",
+      soc: "Il joue avec tous ses amis du village enneigé.|He plays with all his friends in the snowy village.|Juega con todos sus amigos del pueblo nevado.",
+      tem: "Il se montre parfois têtu et vantard.|He's sometimes stubborn and boastful.|A veces es testarudo y presumido.",
+    },
+  },
+  "Baby Shark": {
+    x: "8 4 9 2 9 1 3",
+    d: "Petit requin joyeux de la chanson la plus vue de YouTube|Cheerful little shark from YouTube's most-viewed song|Tiburoncito alegre de la canción más vista de YouTube",
+    f: {
+      tal: "Sa chanson « Baby Shark, doo doo doo » est la vidéo la plus vue de YouTube.|His \"Baby Shark, doo doo doo\" song is YouTube's most-viewed video.|Su canción \"Baby Shark, doo doo doo\" es el vídeo más visto de YouTube.",
+      soc: "Il vit des aventures avec son ami William.|He has adventures with his friend William.|Vive aventuras con su amigo William.",
+      cut: "Il est jaune, rond et souriant.|He's yellow, round and smiling.|Es amarillo, redondo y sonriente.",
+    },
+  },
+  "Tayo": {
+    x: "7 3 8 3 7 1 4",
+    d: "Petit bus bleu qui apprend son métier en ville|Little blue bus learning his job in the city|Pequeño autobús azul que aprende su oficio en la ciudad",
+    f: {
+      kin: "Il aide ses amis bus Rogi, Lani et Gani.|He helps his bus friends Rogi, Lani and Gani.|Ayuda a sus amigos autobuses Rogi, Lani y Gani.",
+      clu: "Il fait des erreurs de débutant sur sa ligne.|He makes beginner's mistakes on his route.|Comete errores de novato en su ruta.",
+      org: "Il apprend les règles de la route.|He learns the rules of the road.|Aprende las normas de circulación.",
+    },
+  },
+  "Dilili": {
+    x: "7 8 9 5 8 2 6",
+    d: "Fillette kanake qui enquête sur des enlèvements dans le Paris de la Belle Époque|Kanak girl investigating kidnappings in Belle Époque Paris|Niña canaca que investiga secuestros en el París de la Belle Époque",
+    f: {
+      int: "Elle mène l'enquête sur les Mâles-Maîtres qui enlèvent des fillettes.|She investigates the Master-Men who kidnap little girls.|Investiga a los Machos Maestros que secuestran niñas.",
+      soc: "Elle rencontre Marie Curie, Proust ou Picasso.|She meets Marie Curie, Proust and Picasso.|Conoce a Marie Curie, a Proust y a Picasso.",
+      sty: "Elle porte une élégante robe blanche.|She wears an elegant white dress.|Lleva un elegante vestido blanco.",
+    },
+  },
+  "Terr (La Planète sauvage)": {
+    x: "5 2 8 8 4 2 6",
+    d: "Humain élevé comme animal de compagnie par des géants bleus|Human raised as a pet by blue giants|Humano criado como mascota por gigantes azules",
+    f: {
+      int: "Il apprend en secret le savoir des Draags grâce à un casque.|He secretly learns the Draags' knowledge through a headset.|Aprende en secreto el saber de los Draags gracias a un casco.",
+      unl: "Sa mère est tuée par des enfants draags.|His mother is killed by Draag children.|Su madre muere a manos de niños draags.",
+      lea: "Il aide les Oms sauvages à se révolter.|He helps the wild Oms revolt.|Ayuda a los Oms salvajes a rebelarse.",
+    },
+  },
+  "Chanteclair": {
+    x: "7 9 4 3 9 7 3",
+    d: "Coq dont le chant fait lever le soleil, devenu star du rock|Rooster whose crow raises the sun, turned rock star|Gallo cuyo canto hace salir el sol, convertido en estrella del rock",
+    f: {
+      tal: "Il croit que son chant fait se lever le soleil.|He believes his crowing makes the sun rise.|Cree que su canto hace salir el sol.",
+      unl: "Il quitte sa ferme humilié quand le soleil se lève sans lui.|He leaves his farm humiliated when the sun rises without him.|Deja su granja humillado cuando el sol sale sin él.",
+      sty: "Il devient une star du rock inspirée d'Elvis.|He becomes an Elvis-inspired rock star.|Se convierte en una estrella del rock inspirada en Elvis.",
+    },
+  },
+  "Charlie (Charlie mon héros)": {
+    x: "4 5 3 5 8 4 2",
+    d: "Chien escroc tué puis revenu du paradis pour se venger|Con-artist dog killed who returns from heaven for revenge|Perro estafador asesinado que vuelve del cielo para vengarse",
+    f: {
+      cun: "Il utilise une petite fille qui parle aux animaux pour gagner aux courses.|He uses a girl who talks to animals to win at the races.|Usa a una niña que habla con los animales para ganar en las carreras.",
+      unl: "Il est tué par son associé Carface.|He's killed by his partner Carface.|Su socio Carface lo mata.",
+      kin: "Il se sacrifie pour sauver Anne-Marie.|He sacrifices himself to save Anne-Marie.|Se sacrifica para salvar a Anne-Marie.",
+    },
+  },
+  "Poucelina": {
+    x: "10 7 10 4 4 9 4",
+    d: "Fillette minuscule née d'une fleur qui rêve d'amour|Tiny girl born from a flower who dreams of love|Niña diminuta nacida de una flor que sueña con el amor",
+    f: {
+      cut: "Elle n'est pas plus grande qu'un pouce.|She's no bigger than a thumb.|No es más grande que un pulgar.",
+      unl: "Elle est enlevée par un crapaud puis par un scarabée.|She's kidnapped by a toad and then a beetle.|La secuestran un sapo y luego un escarabajo.",
+      rom: "Elle tombe amoureuse du prince des fées Cornelius.|She falls in love with Cornelius, the fairy prince.|Se enamora de Cornelius, el príncipe de las hadas.",
+    },
+  },
+  "Madame Brisby": {
+    x: "6 3 10 5 3 3 6",
+    d: "Mère souris veuve qui brave tous les dangers pour ses enfants|Widowed mother mouse who braves every danger for her children|Ratona madre viuda que desafía todos los peligros por sus hijos",
+    f: {
+      bra: "Elle affronte le Grand Hibou et les rats de NIMH pour sauver sa maison.|She faces the Great Owl and the rats of NIMH to save her home.|Se enfrenta al Gran Búho y a las ratas de NIMH para salvar su casa.",
+      kin: "Elle veille sur son fils Timothy, gravement malade.|She cares for her seriously ill son Timothy.|Cuida de su hijo Timothy, gravemente enfermo.",
+      unl: "Son mari Jonathan est mort avant le début de l'histoire.|Her husband Jonathan died before the story begins.|Su marido Jonathan murió antes de empezar la historia.",
+    },
+  },
+  "Kayley": {
+    x: "7 5 9 5 4 5 6",
+    d: "Fille de chevalier qui part retrouver Excalibur|Knight's daughter who sets out to recover Excalibur|Hija de caballero que parte en busca de Excalibur",
+    f: {
+      bra: "Elle rêve de devenir chevalier de la Table ronde.|She dreams of becoming a Knight of the Round Table.|Sueña con ser caballero de la Mesa Redonda.",
+      unl: "Son père est tué par le traître Ruber.|Her father is killed by the traitor Ruber.|El traidor Ruber mata a su padre.",
+      rom: "Elle tombe amoureuse de Garrett, l'ermite aveugle.|She falls in love with Garrett, the blind hermit.|Se enamora de Garrett, el ermitaño ciego.",
+    },
+  },
+  "Devon et Cornwall": {
+    x: "2 3 4 3 8 1 1",
+    d: "Dragon à deux têtes qui se disputent sans arrêt|Two-headed dragon whose heads argue nonstop|Dragón de dos cabezas que discuten sin parar",
+    f: {
+      tem: "Ses deux têtes ne s'entendent sur rien.|Its two heads agree on nothing.|Sus dos cabezas no se ponen de acuerdo en nada.",
+      unl: "Il ne peut ni voler ni cracher du feu faute de coopération.|It can neither fly nor breathe fire without cooperation.|No puede volar ni escupir fuego sin cooperar.",
+      tal: "Les deux têtes chantent un duo sur leurs différences.|The two heads sing a duet about their differences.|Las dos cabezas cantan un dúo sobre sus diferencias.",
+    },
+  },
+  "Osmosis Jones": {
+    x: "6 7 5 3 8 4 2",
+    d: "Globule blanc flic et frimeur qui protège le corps de Frank|Show-off white blood cell cop who protects Frank's body|Glóbulo blanco policía y presumido que protege el cuerpo de Frank",
+    f: {
+      tal: "Il parle beaucoup et aime faire le malin.|He talks a lot and loves showing off.|Habla mucho y le gusta hacerse el listo.",
+      bra: "Il affronte Thrax, un virus mortel.|He takes on Thrax, a deadly virus.|Se enfrenta a Thrax, un virus mortal.",
+      unl: "Il est mal vu par ses supérieurs après une bévue.|He's in his superiors' bad books after a blunder.|Sus superiores le miran mal tras un error.",
+    },
+  },
+  "Migo": {
+    x: "6 3 9 6 6 3 3",
+    d: "Jeune yéti qui découvre que les humains existent|Young yeti who discovers that humans exist|Joven yeti que descubre que los humanos existen",
+    f: {
+      hon: "Il ose dire la vérité sur les humains au village.|He dares to tell the village the truth about humans.|Se atreve a contar al pueblo la verdad sobre los humanos.",
+      unl: "Il est banni pour avoir parlé d'un « petit-pied ».|He's banished for talking about a \"smallfoot\".|Lo destierran por hablar de un \"pie pequeño\".",
+      bra: "Il descend la montagne pour prouver ce qu'il a vu.|He descends the mountain to prove what he saw.|Baja la montaña para demostrar lo que vio.",
+    },
+  },
+  "Junior (Cigognes et Cie)": {
+    x: "6 5 7 6 7 3 6",
+    d: "Cigogne livreuse ambitieuse chargée d'un bébé imprévu|Ambitious delivery stork stuck with an unexpected baby|Cigüeña repartidora ambiciosa encargada de un bebé imprevisto",
+    f: {
+      lea: "Il est promis au poste de patron de Cornerstore.com.|He's in line to become boss of Cornerstore.com.|Está a punto de ser jefe de Cornerstore.com.",
+      clu: "Il produit par erreur un bébé qu'il doit livrer en secret.|He accidentally creates a baby he has to deliver in secret.|Crea por error un bebé que debe entregar en secreto.",
+      kin: "Il s'attache au bébé qu'il livre.|He grows attached to the baby he's delivering.|Se encariña con el bebé que entrega.",
+    },
+  },
+  "Orion (Orion et le Noir)": {
+    x: "4 3 8 3 3 1 5",
+    d: "Garçon anxieux qui part en voyage avec l'incarnation du Noir|Anxious boy who goes on a journey with the embodiment of Dark|Niño ansioso que viaja con la encarnación de la Oscuridad",
+    f: {
+      bra: "Il a peur de presque tout, surtout du noir.|He's afraid of almost everything, especially the dark.|Le da miedo casi todo, sobre todo la oscuridad.",
+      tal: "Il tient un carnet de toutes ses peurs.|He keeps a notebook of all his fears.|Lleva un cuaderno con todos sus miedos.",
+      soc: "Il n'ose pas parler à Sally, la fille qu'il aime bien.|He doesn't dare talk to Sally, the girl he likes.|No se atreve a hablar con Sally, la chica que le gusta.",
+    },
+  },
 };

@@ -1459,4 +1459,364 @@ module.exports = {
       int: "Elle copie la magie des autres en comprenant leur esprit.|She copies others' magic by understanding their minds.|Copia la magia de otros comprendiendo su mente.",
     },
   },
+  "Genjo Sanzo": {
+    x: "9 7 2 8 1 0 4",
+    d: "Moine bouddhiste grossier qui fume et tire au pistolet|Foul-mouthed Buddhist monk who smokes and shoots a gun|Monje budista malhablado que fuma y dispara con pistola",
+    f: {
+      tem: "Il frappe ses compagnons avec un éventail en papier quand ils l'agacent.|He smacks his companions with a paper fan when they annoy him.|Golpea a sus compañeros con un abanico de papel cuando le molestan.",
+      lea: "Il mène le voyage vers l'ouest pour stopper la résurrection de Gyumaoh.|He leads the journey west to stop Gyumaoh's resurrection.|Dirige el viaje al oeste para impedir la resurrección de Gyumaoh.",
+      hon: "Il fume, boit et jure malgré son rang de moine.|He smokes, drinks and swears despite being a monk.|Fuma, bebe y maldice pese a ser monje.",
+    },
+  },
+  "Cho Hakkai": {
+    x: "8 7 4 3 7 3 8",
+    d: "Ancien humain devenu yokai, souriant et poli en toutes circonstances|Former human turned yokai, smiling and polite no matter what|Antiguo humano convertido en yokai, sonriente y educado siempre",
+    f: {
+      kin: "Il calme les disputes du groupe avec un sourire.|He calms the group's fights with a smile.|Calma las peleas del grupo con una sonrisa.",
+      glu: "Il cuisine pour le groupe et gère l'argent.|He cooks for the group and handles the money.|Cocina para el grupo y administra el dinero.",
+      unl: "Il est devenu yokai après avoir massacré un clan pour venger sa bien-aimée.|He became a yokai after slaughtering a clan to avenge his lover.|Se convirtió en yokai tras masacrar a un clan para vengar a su amada.",
+    },
+  },
+  "Miki Koishikawa": {
+    x: "7 7 8 3 7 8 4",
+    d: "Lycéenne dont les parents échangent de conjoints avec un autre couple|Schoolgirl whose parents swap partners with another couple|Estudiante cuyos padres intercambian pareja con otro matrimonio",
+    f: {
+      unl: "Ses parents divorcent pour épouser les parents de Yuu.|Her parents divorce to marry Yuu's parents.|Sus padres se divorcian para casarse con los padres de Yuu.",
+      rom: "Elle tombe amoureuse de Yuu, qui vit sous le même toit.|She falls for Yuu, who lives under the same roof.|Se enamora de Yuu, que vive bajo el mismo techo.",
+      tem: "Elle s'emporte vite et exprime franchement ses émotions.|She gets heated quickly and wears her heart on her sleeve.|Se enfada rápido y expresa francamente sus emociones.",
+    },
+  },
+  "Yuu Matsuura": {
+    x: "9 7 6 3 6 7 6",
+    d: "Lycéen charmeur et taquin au cœur caché|Charming, teasing high schooler who hides his heart|Estudiante encantador y bromista que oculta sus sentimientos",
+    f: {
+      cun: "Il taquine Miki en cachant ce qu'il ressent vraiment.|He teases Miki while hiding his true feelings.|Provoca a Miki ocultando lo que siente de verdad.",
+      unl: "Il croit à tort que Miki et lui sont frère et sœur.|He mistakenly believes he and Miki are siblings.|Cree erróneamente que Miki y él son hermanos.",
+      int: "Il est brillant et rêve de devenir architecte.|He's brilliant and dreams of being an architect.|Es brillante y sueña con ser arquitecto.",
+    },
+  },
+  "Kitaro": {
+    x: "3 3 7 7 3 2 5",
+    d: "Garçon yokai borgne qui protège la paix entre humains et yokai|One-eyed yokai boy keeping peace between humans and yokai|Niño yokai tuerto que protege la paz entre humanos y yokai",
+    f: {
+      str: "Il combat avec ses sabots télécommandés et sa veste en poils.|He fights with remote-controlled geta and a hair vest.|Lucha con sus getas teledirigidas y su chaleco de pelo.",
+      kin: "Il aide les humains menacés par les mauvais yokai.|He helps humans threatened by evil yokai.|Ayuda a los humanos amenazados por yokai malvados.",
+      laz: "Il passe son temps à dormir dans sa maison dans les arbres.|He spends his time napping in his tree house.|Pasa el tiempo durmiendo en su casa del árbol.",
+    },
+  },
+  "Papa Œil": {
+    x: "2 4 8 6 7 1 6",
+    d: "Père de Kitaro réduit à un globe oculaire doté d'un corps|Kitaro's father reduced to an eyeball with a tiny body|Padre de Kitaro reducido a un globo ocular con cuerpo",
+    f: {
+      int: "Il connaît tous les yokai et conseille son fils.|He knows every yokai and advises his son.|Conoce a todos los yokai y aconseja a su hijo.",
+      glu: "Il aime prendre son bain dans un bol de thé chaud.|He loves bathing in a bowl of hot tea.|Le encanta bañarse en un cuenco de té caliente.",
+      cut: "Il vit souvent dans la chevelure ou l'orbite de Kitaro.|He often rides in Kitaro's hair or eye socket.|Suele viajar en el pelo o la cuenca del ojo de Kitaro.",
+    },
+  },
+  "Nezumi-otoko": {
+    x: "1 2 0 3 8 0 2",
+    d: "Demi-yokai sale et cupide qui trahit pour de l'argent|Grimy, greedy half-yokai who betrays for money|Medio yokai sucio y codicioso que traiciona por dinero",
+    f: {
+      hon: "Il change de camp dès qu'on lui propose de l'argent.|He switches sides whenever money is offered.|Cambia de bando en cuanto le ofrecen dinero.",
+      scr: "Ses pets puants sont son arme principale.|His stinky farts are his main weapon.|Sus pedos apestosos son su arma principal.",
+      sty: "Il ne s'est presque jamais lavé de sa vie.|He has almost never washed in his life.|Casi nunca se ha lavado en su vida.",
+    },
+  },
+  "Hyakkimaru": {
+    x: "8 3 6 3 1 2 6",
+    d: "Épéiste né sans organes qui reprend son corps aux démons|Swordsman born without body parts reclaiming them from demons|Espadachín nacido sin órganos que recupera su cuerpo de los demonios",
+    f: {
+      unl: "Son père a offert les parties de son corps à des démons.|His father offered his body parts to demons.|Su padre ofreció partes de su cuerpo a demonios.",
+      str: "Il combat avec des lames cachées dans ses bras prothétiques.|He fights with blades hidden in his prosthetic arms.|Lucha con espadas ocultas en sus brazos protésicos.",
+      bra: "Il tue un démon après l'autre pour récupérer chaque organe.|He slays demon after demon to recover each organ.|Mata demonio tras demonio para recuperar cada órgano.",
+    },
+  },
+  "Dororo": {
+    x: "5 1 5 3 7 2 4",
+    d: "Jeune voleuse orpheline qui accompagne Hyakkimaru|Orphaned young thief who travels with Hyakkimaru|Joven ladrona huérfana que acompaña a Hyakkimaru",
+    f: {
+      cun: "Elle survit par le vol et la débrouille.|She survives by theft and street smarts.|Sobrevive robando y espabilándose.",
+      hon: "Elle se fait passer pour un garçon pour se protéger.|She passes herself off as a boy to stay safe.|Se hace pasar por chico para protegerse.",
+      tal: "Elle parle sans cesse face au silencieux Hyakkimaru.|She talks constantly beside the silent Hyakkimaru.|Habla sin parar junto al silencioso Hyakkimaru.",
+    },
+  },
+  "Yoshiki Tsujinaka": {
+    x: "6 4 6 4 3 7 5",
+    d: "Lycéen qui découvre que son ami d'enfance a été remplacé|Teen who realizes his childhood friend has been replaced|Estudiante que descubre que su amigo de la infancia ha sido sustituido",
+    f: {
+      hon: "Il garde le secret de la créature qui a pris la place de Hikaru.|He keeps the secret of the being that took Hikaru's place.|Guarda el secreto del ser que ocupó el lugar de Hikaru.",
+      unl: "Il sait que son meilleur ami est mort dans la montagne.|He knows his best friend died in the mountains.|Sabe que su mejor amigo murió en la montaña.",
+      rom: "Ses sentiments pour Hikaru restent troubles et intenses.|His feelings for Hikaru remain intense and unclear.|Sus sentimientos por Hikaru son intensos y confusos.",
+    },
+  },
+  "Hikaru (Hikaru est mort)": {
+    x: "7 4 2 2 4 6 3",
+    d: "Créature inconnue qui imite parfaitement un garçon mort|Unknown entity perfectly imitating a dead boy|Ente desconocido que imita a la perfección a un chico muerto",
+    f: {
+      scr: "Sa vraie forme est une masse informe qui sort de son corps.|Its true form is a shapeless mass spilling from its body.|Su verdadera forma es una masa informe que sale de su cuerpo.",
+      hon: "Elle avoue à Yoshiki ne pas être le vrai Hikaru.|It admits to Yoshiki that it isn't the real Hikaru.|Confiesa a Yoshiki que no es el verdadero Hikaru.",
+      kin: "Elle tient à Yoshiki plus que tout.|It cares for Yoshiki above all.|Quiere a Yoshiki por encima de todo.",
+    },
+  },
+  "Narumi Momose": {
+    x: "7 7 5 3 7 7 5",
+    d: "Employée de bureau fan de yaoi qui cache sa passion otaku|Office worker and yaoi fan hiding her otaku passion|Oficinista fan del yaoi que oculta su pasión otaku",
+    f: {
+      hon: "Elle cache son côté otaku à ses collègues.|She hides her otaku side from her colleagues.|Oculta su lado otaku a sus compañeros.",
+      rom: "Elle sort avec son ami d'enfance Hirotaka.|She dates her childhood friend Hirotaka.|Sale con su amigo de la infancia Hirotaka.",
+      tal: "Elle publie des dojinshi lors des conventions.|She sells doujinshi at conventions.|Vende doujinshi en convenciones.",
+    },
+  },
+  "Hirotaka Nifuji": {
+    x: "8 6 8 5 3 5 6",
+    d: "Employé beau et blasé, accro aux jeux vidéo|Handsome, deadpan office worker addicted to video games|Oficinista guapo e impasible adicto a los videojuegos",
+    f: {
+      laz: "Il passe tout son temps libre à jouer.|He spends all his free time gaming.|Pasa todo su tiempo libre jugando.",
+      soc: "Il parle peu et montre rarement ses émotions.|He talks little and rarely shows emotion.|Habla poco y rara vez muestra sus emociones.",
+      rom: "Il aime Narumi depuis l'enfance.|He has loved Narumi since childhood.|Ama a Narumi desde la infancia.",
+    },
+  },
+  "Takagi-san": {
+    x: "8 5 8 4 6 8 6",
+    d: "Collégienne espiègle qui taquine sans relâche son voisin de classe|Playful schoolgirl who endlessly teases her deskmate|Colegiala traviesa que no deja de provocar a su compañero de pupitre",
+    f: {
+      cun: "Elle devine toujours ce que Nishikata va faire.|She always guesses what Nishikata will do.|Siempre adivina lo que va a hacer Nishikata.",
+      rom: "Ses taquineries cachent son amour pour Nishikata.|Her teasing hides her love for Nishikata.|Sus bromas ocultan su amor por Nishikata.",
+      hum: "Elle rit de chaque piège raté de Nishikata.|She laughs at every one of Nishikata's failed pranks.|Se ríe de cada trampa fallida de Nishikata.",
+    },
+  },
+  "Nishikata": {
+    x: "5 3 7 2 5 6 3",
+    d: "Collégien qui veut à tout prix se venger des taquineries|Schoolboy desperate to get back at his teaser|Colegial que quiere vengarse a toda costa de las bromas",
+    f: {
+      unl: "Il perd tous ses défis contre Takagi.|He loses every challenge against Takagi.|Pierde todos sus retos contra Takagi.",
+      rom: "Il rougit dès que Takagi s'approche.|He blushes whenever Takagi gets close.|Se sonroja en cuanto Takagi se acerca.",
+      str: "Il s'entraîne en secret pour devenir plus musclé.|He works out in secret to get stronger.|Entrena en secreto para ser más fuerte.",
+    },
+  },
+  "Rin Kaga": {
+    x: "8 4 10 3 4 1 7",
+    d: "Fillette sage recueillie par un cousin célibataire|Wise little girl taken in by her single cousin|Niña sensata acogida por un primo soltero",
+    f: {
+      unl: "Sa famille l'abandonne après l'enterrement de son grand-père.|Her family abandons her after her grandfather's funeral.|Su familia la abandona tras el funeral de su abuelo.",
+      org: "Elle est très mature et range tout à la maison.|She's very mature and tidies up the house.|Es muy madura y lo ordena todo en casa.",
+      kin: "Elle prend soin des plantes et de son entourage.|She cares for plants and the people around her.|Cuida de las plantas y de quienes la rodean.",
+    },
+  },
+  "Daikichi Kawachi": {
+    x: "4 3 9 6 4 3 5",
+    d: "Célibataire de trente ans qui adopte une petite fille|Thirty-year-old bachelor who adopts a little girl|Soltero de treinta años que adopta a una niña",
+    f: {
+      kin: "Il accueille Rin quand personne d'autre ne veut d'elle.|He takes in Rin when no one else will.|Acoge a Rin cuando nadie más la quiere.",
+      laz: "Il renonce à sa carrière pour s'occuper d'elle.|He gives up his career to look after her.|Renuncia a su carrera para cuidarla.",
+      org: "Il apprend la vie de parent au jour le jour.|He learns parenting day by day.|Aprende a ser padre día a día.",
+    },
+  },
+  "Tatsumi Oga": {
+    x: "6 3 4 7 3 1 1",
+    d: "Délinquant redouté qui doit élever le fils du roi des démons|Feared delinquent forced to raise the demon king's son|Delincuente temido que debe criar al hijo del rey demonio",
+    f: {
+      str: "Il est le voyou le plus fort de son lycée.|He's the strongest thug at his school.|Es el matón más fuerte de su instituto.",
+      unl: "Un bébé démon s'attache à son dos.|A demon baby latches onto his back.|Un bebé demonio se le pega a la espalda.",
+      scr: "On le surnomme l'Ogre au sourire de démon.|He's nicknamed the Rampaging Ogre with a demonic grin.|Le apodan el Ogro con sonrisa demoníaca.",
+    },
+  },
+  "Baby Beel": {
+    x: "8 1 2 4 4 1 0",
+    d: "Bébé démon nu et puissant, futur roi des enfers|Naked, powerful demon baby and future king of hell|Bebé demonio desnudo y poderoso, futuro rey del infierno",
+    f: {
+      str: "Il lance des décharges électriques quand il pleure.|He unleashes electric shocks when he cries.|Lanza descargas eléctricas cuando llora.",
+      cut: "Il se promène tout nu en disant « Da-bu ».|He goes around naked saying \"Da-bu\".|Va desnudo diciendo \"Da-bu\".",
+      kin: "Il adore Oga, qu'il considère comme son père.|He adores Oga, whom he sees as his father.|Adora a Oga, al que ve como su padre.",
+    },
+  },
+  "Capitaine Harlock (manga)": {
+    x: "8 9 10 9 1 8 6",
+    d: "Pirate de l'espace balafré qui défend sa liberté|Scarred space pirate fighting for his freedom|Pirata espacial con cicatriz que defiende su libertad",
+    f: {
+      lea: "Il commande l'Arcadia et son équipage fidèle.|He commands the Arcadia and its loyal crew.|Comanda el Arcadia y su fiel tripulación.",
+      sty: "Il porte une cape noire, un cache-œil et une balafre.|He wears a black cape, an eyepatch and a scar.|Lleva capa negra, parche y una cicatriz.",
+      bra: "Il défend la Terre contre les Sylvidres.|He defends Earth against the Mazone.|Defiende la Tierra contra las Mazone.",
+    },
+  },
+  "Koji Kabuto": {
+    x: "6 5 7 6 4 5 3",
+    d: "Lycéen impulsif qui pilote le robot géant Mazinger Z|Hot-headed teen who pilots the giant robot Mazinger Z|Adolescente impulsivo que pilota el robot gigante Mazinger Z",
+    f: {
+      str: "Il pilote Mazinger Z, construit par son grand-père.|He pilots Mazinger Z, built by his grandfather.|Pilota Mazinger Z, construido por su abuelo.",
+      tem: "Il fonce tête baissée face au Dr Hell.|He charges headlong at Dr. Hell.|Se lanza de cabeza contra el Dr. Hell.",
+      bra: "Il défend la Terre contre les robots mécaniques.|He defends Earth against mechanical beasts.|Defiende la Tierra de las bestias mecánicas.",
+    },
+  },
+  "Ryoma Nagare": {
+    x: "5 4 6 6 3 3 3",
+    d: "Pilote brutal et téméraire du robot Getter|Brutal, reckless pilot of the Getter robot|Piloto brutal y temerario del robot Getter",
+    f: {
+      str: "Il est un combattant de karaté redoutable.|He's a formidable karate fighter.|Es un temible luchador de kárate.",
+      bra: "Il affronte sans peur l'empire des dinosaures.|He fearlessly fights the Dinosaur Empire.|Lucha sin miedo contra el Imperio de los dinosaurios.",
+      tem: "Il est violent et sauvage au combat.|He's violent and savage in battle.|Es violento y salvaje en combate.",
+    },
+  },
+  "Hattori-kun": {
+    x: "6 7 9 5 6 3 8",
+    d: "Petit ninja d'Iga venu vivre chez un écolier tokyoïte|Little Iga ninja who moves in with a Tokyo schoolboy|Pequeño ninja de Iga que va a vivir con un escolar de Tokio",
+    f: {
+      spd: "Il maîtrise de nombreuses techniques ninjas rapides.|He masters many quick ninja techniques.|Domina muchas técnicas ninja rápidas.",
+      scr: "Il a une peur bleue des grenouilles.|He's terrified of frogs.|Le aterran las ranas.",
+      kin: "Il aide son ami Kenichi dans ses soucis quotidiens.|He helps his friend Kenichi with everyday problems.|Ayuda a su amigo Kenichi con sus problemas diarios.",
+    },
+  },
+  "Q-taro": {
+    x: "5 3 3 2 9 2 1",
+    d: "Petit fantôme farceur et glouton qui vit chez une famille|Mischievous, greedy little ghost living with a family|Pequeño fantasma travieso y glotón que vive con una familia",
+    f: {
+      glu: "Il peut avaler vingt bols de riz d'un coup.|He can eat twenty bowls of rice at once.|Puede comerse veinte cuencos de arroz de golpe.",
+      scr: "Il a une peur panique des chiens.|He's terrified of dogs.|Le aterran los perros.",
+      unl: "Ses tours de fantôme ratent souvent.|His ghostly tricks often fail.|Sus trucos de fantasma suelen fallar.",
+    },
+  },
+  "Gesicht": {
+    x: "5 6 10 7 3 3 9",
+    d: "Inspecteur robot d'Europol qui enquête sur des meurtres de robots|Europol robot detective investigating robot murders|Inspector robot de Europol que investiga asesinatos de robots",
+    f: {
+      int: "Il mène l'enquête sur la mort des sept robots les plus avancés.|He investigates the deaths of the seven most advanced robots.|Investiga la muerte de los siete robots más avanzados.",
+      hon: "Ses souvenirs ont été effacés et modifiés.|His memories have been erased and altered.|Sus recuerdos han sido borrados y alterados.",
+      unl: "Il est l'une des cibles de Pluto.|He's one of Pluto's targets.|Es uno de los objetivos de Pluto.",
+    },
+  },
+  "Princesse Saphir": {
+    x: "9 8 10 8 6 8 6",
+    d: "Princesse élevée comme un prince pour hériter du trône|Princess raised as a prince to inherit the throne|Princesa criada como un príncipe para heredar el trono",
+    f: {
+      hon: "Elle doit cacher qu'elle est une fille pour régner.|She must hide that she's a girl in order to rule.|Debe ocultar que es una chica para reinar.",
+      str: "Elle manie l'épée comme le meilleur des chevaliers.|She wields a sword like the finest knight.|Maneja la espada como el mejor caballero.",
+      unl: "Un ange lui a donné par erreur un cœur de garçon et un cœur de fille.|An angel mistakenly gave her both a boy's and a girl's heart.|Un ángel le dio por error un corazón de chico y uno de chica.",
+    },
+  },
+  "Agni": {
+    x: "1 1 3 4 1 2 2",
+    d: "Homme brûlé par des flammes éternelles qui cherche vengeance|Man consumed by unending flames who seeks revenge|Hombre consumido por llamas eternas que busca venganza",
+    f: {
+      unl: "Il brûle sans fin à cause des flammes de Doma, mais sa régénération le garde en vie.|He burns endlessly from Doma's flames but his regeneration keeps him alive.|Arde sin fin por las llamas de Doma, pero su regeneración le mantiene vivo.",
+      bra: "Il endure la douleur pendant des années pour se venger.|He endures the pain for years to get revenge.|Soporta el dolor durante años para vengarse.",
+      scr: "Les gens le prennent pour un dieu du feu.|People mistake him for a fire god.|La gente lo toma por un dios del fuego.",
+    },
+  },
+  "Akane Osaki": {
+    x: "8 7 7 6 8 3 7",
+    d: "Lycéenne qui veut devenir maître de rakugo pour venger son père|Schoolgirl aiming to master rakugo to vindicate her father|Estudiante que quiere dominar el rakugo para vengar a su padre",
+    f: {
+      tal: "Elle raconte les histoires comiques du rakugo avec talent.|She tells comic rakugo stories with real talent.|Cuenta con talento las historias cómicas del rakugo.",
+      bra: "Elle veut prouver le talent de son père, renvoyé de son école.|She wants to prove the worth of her father, expelled from his school.|Quiere demostrar el talento de su padre, expulsado de su escuela.",
+      org: "Elle s'entraîne avec rigueur auprès de son maître.|She trains rigorously under her master.|Entrena con rigor junto a su maestro.",
+    },
+  },
+  "Inori Yuitsuka": {
+    x: "6 5 8 4 5 2 6",
+    d: "Fillette maladroite qui rêve de patinage artistique|Clumsy girl who dreams of figure skating|Niña torpe que sueña con el patinaje artístico",
+    f: {
+      unl: "Elle commence le patinage bien plus tard que ses rivales.|She starts skating much later than her rivals.|Empieza a patinar mucho más tarde que sus rivales.",
+      bra: "Elle s'entraîne sans relâche malgré les doutes de sa mère.|She trains tirelessly despite her mother's doubts.|Entrena sin descanso pese a las dudas de su madre.",
+      kin: "Elle forme un duo soudé avec son coach Tsukasa.|She forms a tight bond with her coach Tsukasa.|Forma un dúo unido con su entrenador Tsukasa.",
+    },
+  },
+  "Chizuru Mizuhara": {
+    x: "10 9 4 5 6 5 8",
+    d: "Étudiante qui travaille comme petite amie de location|Student who works as a rental girlfriend|Estudiante que trabaja como novia de alquiler",
+    f: {
+      hon: "Elle cache sa vraie personnalité derrière son rôle de petite amie parfaite.|She hides her true self behind her perfect girlfriend role.|Oculta su verdadera personalidad tras su papel de novia perfecta.",
+      tal: "Elle rêve de devenir actrice.|She dreams of becoming an actress.|Sueña con ser actriz.",
+      kin: "Elle joue la petite amie de Kazuya pour sa grand-mère malade.|She plays Kazuya's girlfriend for his sick grandmother.|Hace de novia de Kazuya por su abuela enferma.",
+    },
+  },
+  "Akira Tendo": {
+    x: "6 3 5 6 10 4 1",
+    d: "Employé épuisé ravi que l'apocalypse zombie le libère du travail|Burnt-out employee thrilled the zombie apocalypse frees him from work|Empleado agotado encantado de que el apocalipsis zombi le libere del trabajo",
+    f: {
+      unl: "Il a passé trois ans exploité par une entreprise abusive.|He spent three years exploited by an abusive company.|Pasó tres años explotado por una empresa abusiva.",
+      hum: "Il dresse une liste de cent choses à faire avant de devenir zombie.|He makes a list of 100 things to do before becoming a zombie.|Hace una lista de 100 cosas por hacer antes de convertirse en zombi.",
+      soc: "Il se fait des amis partout malgré les zombies.|He makes friends everywhere despite the zombies.|Hace amigos en todas partes pese a los zombis.",
+    },
+  },
+  "Seras Victoria": {
+    x: "8 5 9 3 6 4 5",
+    d: "Policière devenue vampire au service de l'organisation Hellsing|Police officer turned vampire serving the Hellsing Organization|Policía convertida en vampira al servicio de la organización Hellsing",
+    f: {
+      unl: "Alucard la transforme en vampire pour lui sauver la vie.|Alucard turns her into a vampire to save her life.|Alucard la convierte en vampira para salvarle la vida.",
+      str: "Elle manie un énorme canon antichar, le Harkonnen.|She wields a huge anti-tank cannon, the Harkonnen.|Maneja un enorme cañón antitanque, el Harkonnen.",
+      glu: "Elle refuse longtemps de boire du sang.|She refuses to drink blood for a long time.|Se niega durante mucho tiempo a beber sangre.",
+    },
+  },
+  "Kazuma Azuma": {
+    x: "4 3 8 4 6 3 5",
+    d: "Jeune boulanger génial qui veut créer le pain national japonais|Gifted young baker aiming to create Japan's national bread|Joven panadero genial que quiere crear el pan nacional japonés",
+    f: {
+      tal: "Il possède des « mains solaires » plus chaudes que la normale, idéales pour la pâte.|He has \"solar hands\" warmer than normal, ideal for dough.|Tiene \"manos solares\" más calientes de lo normal, ideales para la masa.",
+      glu: "Il invente sans cesse de nouveaux pains, les « Ja-pan ».|He constantly invents new breads called \"Ja-pan\".|Inventa sin parar nuevos panes llamados \"Ja-pan\".",
+      kin: "Il reste naïf et enthousiaste en toutes circonstances.|He stays naive and enthusiastic no matter what.|Se mantiene ingenuo y entusiasta pase lo que pase.",
+    },
+  },
+  "Shiro Yamaoka": {
+    x: "3 3 8 4 3 4 4",
+    d: "Journaliste gastronomique paresseux au palais infaillible|Lazy food journalist with a flawless palate|Periodista gastronómico perezoso con un paladar infalible",
+    f: {
+      glu: "Il est chargé de créer le « menu suprême » pour son journal.|He's tasked with creating the \"Ultimate Menu\" for his newspaper.|Debe crear el \"menú definitivo\" para su periódico.",
+      tem: "Il est en conflit permanent avec son père, Kaibara Yuzan.|He's in constant conflict with his father, Kaibara Yuzan.|Está en conflicto permanente con su padre, Kaibara Yuzan.",
+      laz: "Il traîne au bureau et arrive souvent en retard.|He lazes around the office and is often late.|Holgazanea en la oficina y suele llegar tarde.",
+    },
+  },
+  "Shinku": {
+    x: "9 10 6 9 3 3 9",
+    d: "Poupée vivante hautaine qui se bat dans le jeu d'Alice|Haughty living doll fighting in the Alice Game|Muñeca viviente altiva que lucha en el juego de Alice",
+    f: {
+      tem: "Elle traite son maître Jun comme un serviteur.|She treats her master Jun like a servant.|Trata a su amo Jun como a un sirviente.",
+      glu: "Elle exige qu'on lui serve du thé noir.|She demands to be served black tea.|Exige que le sirvan té negro.",
+      sty: "Elle porte une robe rouge victorienne et un bonnet.|She wears a red Victorian dress and bonnet.|Lleva un vestido rojo victoriano y un gorro.",
+    },
+  },
+  "Bossun": {
+    x: "5 5 6 8 9 4 3",
+    d: "Lycéen chef du club Sket qui aide tous les élèves|Schoolboy leading the Sket club that helps every student|Estudiante líder del club Sket que ayuda a todos los alumnos",
+    f: {
+      lea: "Il dirige le club d'entraide Sket Dance.|He leads the Sket Dance support club.|Dirige el club de ayuda Sket Dance.",
+      int: "Il devient très perspicace quand il porte ses lunettes de concentration.|He becomes highly perceptive when he puts on his focus goggles.|Se vuelve muy perspicaz cuando se pone sus gafas de concentración.",
+      kin: "Il accepte toutes les demandes, même les plus absurdes.|He takes on every request, even the silliest.|Acepta todos los encargos, incluso los más absurdos.",
+    },
+  },
+  "Yoshimori Sumimura": {
+    x: "5 3 6 4 6 6 2",
+    d: "Lycéen kekkaishi qui protège un terrain sacré la nuit|High school kekkaishi guarding sacred ground at night|Estudiante kekkaishi que protege un terreno sagrado de noche",
+    f: {
+      laz: "Il dort en classe après ses nuits de combat.|He sleeps in class after his nights of fighting.|Duerme en clase tras sus noches de combate.",
+      glu: "Il rêve de devenir pâtissier et fabrique des gâteaux en forme de château.|He dreams of being a pastry chef and builds cake castles.|Sueña con ser pastelero y hace castillos de pastel.",
+      rom: "Il protège Tokine, son amie d'enfance qu'il aime.|He protects Tokine, the childhood friend he loves.|Protege a Tokine, la amiga de la infancia a la que ama.",
+    },
+  },
+  "Bobobo-bo Bo-bobo": {
+    x: "3 6 3 5 10 2 1",
+    d: "Héros absurde qui combat avec ses poils de nez|Absurd hero who fights with his nose hair|Héroe absurdo que lucha con los pelos de la nariz",
+    f: {
+      str: "Il maîtrise le Hanage Shinken, l'art du combat avec les poils de nez.|He masters the Fist of the Nose Hair.|Domina el puño del pelo de nariz.",
+      hum: "Ses combats virent toujours au délire total.|His fights always turn into total nonsense.|Sus combates siempre se convierten en un delirio total.",
+      sty: "Il porte une coupe afro blonde et des lunettes de soleil.|He sports a blond afro and sunglasses.|Lleva un afro rubio y gafas de sol.",
+    },
+  },
+  "Kumiko Yamaguchi": {
+    x: "5 3 9 9 7 4 6",
+    d: "Professeure, héritière d'un clan yakuza, qui défend ses élèves|Teacher and yakuza clan heir who defends her students|Profesora heredera de un clan yakuza que defiende a sus alumnos",
+    f: {
+      hon: "Elle cache à l'école qu'elle est l'héritière d'un clan yakuza.|She hides from the school that she's heir to a yakuza clan.|Oculta en la escuela que es heredera de un clan yakuza.",
+      str: "Elle met KO des voyous pour protéger ses élèves.|She knocks out thugs to protect her students.|Noquea a matones para proteger a sus alumnos.",
+      sty: "Elle porte des lunettes, des couettes et un survêtement.|She wears glasses, pigtails and a tracksuit.|Lleva gafas, coletas y chándal.",
+    },
+  },
+  "Yukino Miyazawa": {
+    x: "8 7 2 5 6 7 8",
+    d: "Élève modèle qui joue la perfection pour être admirée|Model student who fakes perfection to be admired|Alumna modelo que finge la perfección para ser admirada",
+    f: {
+      hon: "Elle se comporte en élève parfaite en public mais se relâche à la maison.|She acts the perfect student in public but slobs out at home.|Actúa como alumna perfecta en público pero se relaja en casa.",
+      cun: "Elle manipule son image pour récolter les éloges.|She manipulates her image to win praise.|Manipula su imagen para ganarse elogios.",
+      rom: "Elle tombe amoureuse de son rival Soichiro Arima.|She falls in love with her rival Soichiro Arima.|Se enamora de su rival Soichiro Arima.",
+    },
+  },
 };
