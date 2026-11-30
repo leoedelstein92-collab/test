@@ -2692,4 +2692,535 @@ module.exports = {
       soc: "Il n'ose pas parler à Sally, la fille qu'il aime bien.|He doesn't dare talk to Sally, the girl he likes.|No se atreve a hablar con Sally, la chica que le gusta.",
     },
   },
+  "Kang et Kodos": {
+    x: "1 3 1 6 2 0 7",
+    d: "Duo d'extraterrestres verts à un œil qui veulent conquérir la Terre|One-eyed green alien duo bent on conquering Earth|Dúo de extraterrestres verdes de un ojo que quieren conquistar la Tierra",
+    f: {
+      evi: "Ils enlèvent Homer et Marge et rêvent d'asservir l'humanité.|They abduct Homer and Marge and dream of enslaving humanity.|Secuestran a Homer y Marge y sueñan con esclavizar a la humanidad.",
+      cun: "Ils se font passer pour Bill Clinton et Bob Dole pendant une élection.|They pose as Bill Clinton and Bob Dole during an election.|Se hacen pasar por Bill Clinton y Bob Dole durante unas elecciones.",
+      scr: "Ils apparaissent dans presque tous les épisodes d'Halloween.|They appear in almost every Halloween episode.|Aparecen en casi todos los episodios de Halloween.",
+    },
+  },
+  "Cletus": {
+    x: "2 1 7 1 8 5 1",
+    d: "Péquenaud édenté de Springfield à la famille nombreuse|Toothless Springfield yokel with a huge family|Paleto desdentado de Springfield con una familia enorme",
+    f: {
+      unl: "Il vit dans la misère dans une caravane.|He lives in poverty in a trailer.|Vive en la miseria en una caravana.",
+      rom: "Il est marié à Brandine, avec qui il a des dizaines d'enfants.|He's married to Brandine, with whom he has dozens of kids.|Está casado con Brandine, con quien tiene decenas de hijos.",
+      sty: "Il porte toujours un marcel sale.|He always wears a dirty tank top.|Siempre lleva una camiseta de tirantes sucia.",
+    },
+  },
+  "Duffman": {
+    x: "6 9 5 2 9 6 5",
+    d: "Mascotte musclée et exubérante de la bière Duff|Muscular, exuberant mascot of Duff beer|Mascota musculosa y exuberante de la cerveza Duff",
+    f: {
+      tal: "Il parle de lui-même à la troisième personne en criant « Oh yeah ! ».|He talks about himself in the third person, shouting \"Oh yeah!\".|Habla de sí mismo en tercera persona gritando \"¡Oh yeah!\".",
+      sty: "Il porte un costume moulant, une cape et une ceinture de canettes.|He wears a skintight suit, a cape and a belt of cans.|Lleva un traje ajustado, una capa y un cinturón de latas.",
+      soc: "Il anime toutes les fêtes de la brasserie.|He hosts every party at the brewery.|Anima todas las fiestas de la cervecera.",
+    },
+  },
+  "Herbert": {
+    x: "0 2 5 2 2 3 4",
+    d: "Vieux voisin inquiétant obsédé par Chris|Creepy old neighbor obsessed with Chris|Vecino anciano inquietante obsesionado con Chris",
+    f: {
+      scr: "Il guette Chris derrière sa fenêtre.|He watches Chris from behind his window.|Vigila a Chris desde detrás de su ventana.",
+      tal: "Il parle d'une voix chevrotante et sifflante.|He speaks in a wavering, whistling voice.|Habla con una voz temblorosa y silbante.",
+      kin: "Il est très attaché à son vieux chien Jesse.|He's very attached to his old dog Jesse.|Está muy unido a su viejo perro Jesse.",
+    },
+  },
+  "Consuela": {
+    x: "4 3 6 2 4 1 8",
+    d: "Femme de ménage têtue qui répond « No no no » à tout|Stubborn housekeeper who answers everything with \"No no no\"|Asistenta testaruda que responde a todo \"No no no\"",
+    f: {
+      tal: "Elle répond « No, no, no » à chaque demande.|She answers \"No, no, no\" to every request.|Responde \"No, no, no\" a cada petición.",
+      cun: "Elle détourne les ordres pour faire ce qu'elle veut.|She twists orders to do what she wants.|Tergiversa las órdenes para hacer lo que quiere.",
+      org: "Elle travaille avec méthode pour les Goldman.|She works methodically for the Goldmans.|Trabaja con método para los Goldman.",
+    },
+  },
+  "Unity": {
+    x: "7 6 7 9 6 9 9",
+    d: "Esprit de ruche qui contrôle une planète entière, ex de Rick|Hive mind controlling an entire planet, Rick's ex|Mente colmena que controla un planeta entero, ex de Rick",
+    f: {
+      lea: "Elle assimile toute une planète dans un seul esprit.|She assimilates an entire planet into one mind.|Asimila a todo un planeta en una sola mente.",
+      rom: "Elle a eu une liaison passionnée avec Rick.|She had a passionate affair with Rick.|Tuvo una aventura apasionada con Rick.",
+      org: "Elle impose l'ordre parfait à toute la population.|She imposes perfect order on the whole population.|Impone un orden perfecto a toda la población.",
+    },
+  },
+  "Tammy Gueterman": {
+    x: "7 5 0 9 7 5 7",
+    d: "Lycéenne qui se révèle être une agente infiltrée de la Fédération|High schooler revealed to be an undercover Federation agent|Estudiante que resulta ser una agente infiltrada de la Federación",
+    f: {
+      hon: "Elle trahit Birdperson le jour de leur mariage.|She betrays Birdperson on their wedding day.|Traiciona a Birdperson el día de su boda.",
+      cun: "Elle se fait passer pour une camarade de classe de Summer.|She poses as Summer's classmate.|Se hace pasar por compañera de clase de Summer.",
+      evi: "Elle travaille pour la Fédération galactique.|She works for the Galactic Federation.|Trabaja para la Federación Galáctica.",
+    },
+  },
+  "Scruffy": {
+    x: "2 2 5 1 2 1 2",
+    d: "Concierge blasé de Planet Express qui lit des magazines|Jaded Planet Express janitor who reads magazines|Conserje hastiado de Planet Express que lee revistas",
+    f: {
+      laz: "Il passe son temps à lire des magazines dans les toilettes.|He spends his time reading magazines in the restroom.|Pasa el tiempo leyendo revistas en el baño.",
+      tal: "Il parle de lui à la troisième personne.|He speaks of himself in the third person.|Habla de sí mismo en tercera persona.",
+      hum: "Personne au bureau ne se souvient de lui.|No one at the office remembers him.|Nadie en la oficina se acuerda de él.",
+    },
+  },
+  "Lrrr": {
+    x: "2 4 5 8 5 3 1",
+    d: "Souverain colérique de la planète Omicron Persei 8|Hot-tempered ruler of the planet Omicron Persei 8|Gobernante colérico del planeta Omicron Persei 8",
+    f: {
+      tem: "Il menace la Terre dès qu'une émission télé est annulée.|He threatens Earth whenever a TV show is canceled.|Amenaza la Tierra cada vez que cancelan un programa de televisión.",
+      glu: "Il dévore les humains et la nourriture terrienne.|He devours humans and Earth food.|Devora humanos y comida terrestre.",
+      rom: "Il se dispute sans cesse avec sa femme Ndnd.|He argues constantly with his wife Ndnd.|Discute sin parar con su esposa Ndnd.",
+    },
+  },
+  "Le Diable robot": {
+    x: "4 8 0 6 9 3 4",
+    d: "Diable de l'enfer des robots, flamboyant et chanteur|Flamboyant, singing devil of Robot Hell|Diablo extravagante y cantarín del infierno de los robots",
+    f: {
+      cun: "Il passe des contrats truqués pour voler des mains ou des âmes.|He makes rigged deals to steal hands or souls.|Hace tratos amañados para robar manos o almas.",
+      tal: "Il chante des numéros musicaux grandioses.|He performs grand musical numbers.|Interpreta grandiosos números musicales.",
+      evi: "Il punit les robots pécheurs en enfer.|He punishes sinful robots in hell.|Castiga a los robots pecadores en el infierno.",
+    },
+  },
+  "Token Black": {
+    x: "6 7 9 5 6 3 8",
+    d: "Élève riche et raisonnable de la classe de South Park|Rich, level-headed student in the South Park class|Alumno rico y sensato de la clase de South Park",
+    f: {
+      ric: "Il vient de la famille la plus riche de la ville.|He comes from the town's richest family.|Viene de la familia más rica del pueblo.",
+      int: "Il est souvent la voix de la raison parmi les enfants.|He's often the voice of reason among the kids.|Suele ser la voz de la razón entre los niños.",
+      tal: "Il joue de la basse dans le groupe de la classe.|He plays bass in the class band.|Toca el bajo en el grupo de la clase.",
+    },
+  },
+  "Towelie": {
+    x: "2 1 3 1 7 0 0",
+    d: "Serviette parlante accro qui conseille de bien s'essuyer|Stoned talking towel who advises staying dry|Toalla parlante drogada que aconseja secarse bien",
+    f: {
+      tal: "Il répète « N'oubliez pas de prendre une serviette ».|He keeps saying \"Don't forget to bring a towel\".|Repite \"No olvidéis llevar una toalla\".",
+      laz: "Il est presque toujours défoncé.|He's almost always high.|Casi siempre está colocado.",
+      unl: "Il a été créé dans un laboratoire secret du gouvernement.|He was created in a secret government lab.|Fue creado en un laboratorio secreto del gobierno.",
+    },
+  },
+  "Scott Tenorman": {
+    x: "4 4 5 4 3 2 3",
+    d: "Ado roux victime de la vengeance la plus cruelle de Cartman|Red-haired teen victim of Cartman's cruelest revenge|Adolescente pelirrojo víctima de la venganza más cruel de Cartman",
+    f: {
+      unl: "Cartman lui fait manger ses propres parents dans un chili.|Cartman feeds him his own parents in a chili.|Cartman le hace comerse a sus propios padres en un chili.",
+      cun: "Il escroque Cartman en lui vendant ses poils pubiens.|He swindles Cartman by selling him his pubic hair.|Estafa a Cartman vendiéndole su vello púbico.",
+      tem: "Il se moque de Cartman et finit en larmes.|He mocks Cartman and ends up in tears.|Se burla de Cartman y acaba llorando.",
+    },
+  },
+  "Hunson Abadeer": {
+    x: "3 8 1 6 7 1 4",
+    d: "Seigneur de la Nocheroie et père de Marceline, gobeur d'âmes|Lord of the Nightosphere and Marceline's soul-sucking dad|Señor de la Noctosfera y padre de Marceline, devorador de almas",
+    f: {
+      evi: "Il aspire les âmes avec sa bouche géante.|He sucks out souls with his huge mouth.|Absorbe almas con su enorme boca.",
+      kin: "Il essaie maladroitement de renouer avec sa fille.|He clumsily tries to reconnect with his daughter.|Intenta torpemente reconciliarse con su hija.",
+      lea: "Il règne sur la Nocheroie, un monde de chaos.|He rules the Nightosphere, a world of chaos.|Gobierna la Noctosfera, un mundo de caos.",
+    },
+  },
+  "Tina Rex": {
+    x: "2 2 3 2 2 0 2",
+    d: "Brute tyrannosaure de l'école d'Elmore|Tyrannosaur bully at Elmore school|Abusona tiranosaurio de la escuela de Elmore",
+    f: {
+      str: "Elle terrorise les élèves avec sa taille de T-rex.|She terrorizes students with her T. rex size.|Aterroriza a los alumnos con su tamaño de T. rex.",
+      tem: "Elle s'énerve dès qu'on lui manque de respect.|She flies into a rage whenever disrespected.|Se enfurece cuando le faltan al respeto.",
+      soc: "Elle n'a qu'un vrai ami, Jamie.|She has only one real friend, Jamie.|Solo tiene una amiga de verdad, Jamie.",
+    },
+  },
+  "Carrie Krueger": {
+    x: "4 6 5 3 4 3 4",
+    d: "Fantôme gothique et sarcastique de l'école d'Elmore|Gothic, sarcastic ghost at Elmore school|Fantasma gótica y sarcástica de la escuela de Elmore",
+    f: {
+      scr: "Elle peut posséder les gens et traverser les murs.|She can possess people and pass through walls.|Puede poseer a la gente y atravesar paredes.",
+      glu: "Elle ne peut pas manger car elle est un fantôme.|She can't eat because she's a ghost.|No puede comer porque es un fantasma.",
+      tem: "Elle répond avec sarcasme et mauvaise humeur.|She answers with sarcasm and bad temper.|Responde con sarcasmo y mal humor.",
+    },
+  },
+  "Tobias Wilson": {
+    x: "6 7 2 4 8 2 2",
+    d: "Élève arc-en-ciel vantard qui se croit le plus cool|Boastful rainbow student who thinks he's the coolest|Alumno arcoíris presumido que se cree el más guay",
+    f: {
+      tal: "Il se vante sans arrêt de ses prouesses sportives.|He constantly brags about his sporting feats.|Presume sin parar de sus proezas deportivas.",
+      sty: "Il est fier de son allure arc-en-ciel.|He's proud of his rainbow look.|Está orgulloso de su aspecto arcoíris.",
+      hon: "Il ment souvent pour se faire bien voir.|He often lies to look good.|Miente a menudo para quedar bien.",
+    },
+  },
+  "Alan Keane": {
+    x: "5 5 6 3 8 5 6",
+    d: "Ballon de baudruche toujours gentil et souriant|Ever-kind, smiling balloon|Globo siempre amable y sonriente",
+    f: {
+      kin: "Il est poli et souriant avec tout le monde.|He's polite and smiling with everyone.|Es educado y sonriente con todo el mundo.",
+      unl: "Il éclate ou se dégonfle à la moindre piqûre.|He pops or deflates at the slightest prick.|Explota o se desinfla con el más mínimo pinchazo.",
+      rom: "Il sort avec Carmen, la cactus.|He dates Carmen, the cactus.|Sale con Carmen, la cactus.",
+    },
+  },
+  "Jack Fenton": {
+    x: "2 1 5 4 9 3 1",
+    d: "Chasseur de fantômes enthousiaste et maladroit, père de Danny|Enthusiastic, clumsy ghost hunter and Danny's dad|Cazafantasmas entusiasta y torpe, padre de Danny",
+    f: {
+      clu: "Ses inventions anti-fantômes se retournent contre lui.|His anti-ghost inventions backfire on him.|Sus inventos antifantasmas se le vuelven en contra.",
+      glu: "Il adore la fudge plus que tout.|He loves fudge more than anything.|Le encanta el fudge más que nada.",
+      sty: "Il porte toujours sa combinaison orange.|He always wears his orange jumpsuit.|Siempre lleva su mono naranja.",
+    },
+  },
+  "Jazz Fenton": {
+    x: "6 4 8 4 4 2 9",
+    d: "Grande sœur studieuse qui découvre le secret de Danny|Studious big sister who discovers Danny's secret|Hermana mayor estudiosa que descubre el secreto de Danny",
+    f: {
+      int: "Elle lit des livres de psychologie et veut être psychologue.|She reads psychology books and wants to be a psychologist.|Lee libros de psicología y quiere ser psicóloga.",
+      hon: "Elle garde pour elle qu'elle sait que Danny est fantôme.|She keeps to herself that she knows Danny is a ghost.|Se guarda que sabe que Danny es un fantasma.",
+      kin: "Elle protège son petit frère.|She protects her little brother.|Protege a su hermano pequeño.",
+    },
+  },
+  "Cindy Vortex": {
+    x: "7 6 7 5 6 6 7",
+    d: "Rivale de Jimmy aussi brillante que têtue|Jimmy's rival, as brilliant as she is stubborn|Rival de Jimmy tan brillante como testaruda",
+    f: {
+      int: "Elle rivalise avec Jimmy pour être la plus intelligente.|She competes with Jimmy to be the smartest.|Compite con Jimmy por ser la más lista.",
+      rom: "Elle cache ses sentiments pour Jimmy.|She hides her feelings for Jimmy.|Oculta sus sentimientos por Jimmy.",
+      str: "Elle pratique les arts martiaux.|She practices martial arts.|Practica artes marciales.",
+    },
+  },
+  "Libby Folfax": {
+    x: "6 8 8 4 8 5 5",
+    d: "Meilleure amie de Cindy passionnée de musique|Cindy's music-loving best friend|Mejor amiga de Cindy apasionada de la música",
+    f: {
+      tal: "Elle adore danser et chanter.|She loves dancing and singing.|Le encanta bailar y cantar.",
+      rom: "Elle sort avec Sheen.|She dates Sheen.|Sale con Sheen.",
+      hon: "Elle dit franchement ce qu'elle pense des garçons.|She says bluntly what she thinks of the boys.|Dice francamente lo que piensa de los chicos.",
+    },
+  },
+  "Stacy Hirano": {
+    x: "6 6 6 3 8 3 4",
+    d: "Meilleure amie de Candice, plus détendue qu'elle|Candace's best friend, much more relaxed|Mejor amiga de Candace, mucho más relajada",
+    f: {
+      kin: "Elle soutient Candice dans ses obsessions.|She supports Candace through her obsessions.|Apoya a Candace en sus obsesiones.",
+      hon: "Elle dit à Candice de se calmer et de profiter de la vie.|She tells Candace to calm down and enjoy life.|Le dice a Candace que se calme y disfrute de la vida.",
+      tal: "Elle passe des heures au téléphone.|She spends hours on the phone.|Pasa horas al teléfono.",
+    },
+  },
+  "Vanessa Doofenshmirtz": {
+    x: "7 8 5 2 3 5 5",
+    d: "Fille gothique du Dr Doofenshmirtz qui veut le dénoncer|Goth daughter of Dr Doofenshmirtz who wants to expose him|Hija gótica del Dr. Doofenshmirtz que quiere delatarlo",
+    f: {
+      sty: "Elle s'habille tout en noir.|She dresses all in black.|Se viste toda de negro.",
+      hon: "Elle veut prouver à sa mère que son père est maléfique.|She wants to prove to her mother that her father is evil.|Quiere demostrar a su madre que su padre es malvado.",
+      rom: "Elle a le béguin pour Ferb.|She has a crush on Ferb.|Le gusta Ferb.",
+    },
+  },
+  "Norm": {
+    x: "3 2 7 1 6 0 5",
+    d: "Robot géant naïf créé par Doofenshmirtz qui rêve d'un père|Naive giant robot built by Doofenshmirtz who longs for a dad|Robot gigante ingenuo creado por Doofenshmirtz que anhela un padre",
+    f: {
+      kin: "Il voit Doofenshmirtz comme son père.|He sees Doofenshmirtz as his father.|Ve a Doofenshmirtz como su padre.",
+      clu: "Il exécute les ordres à la lettre et cause des dégâts.|He follows orders literally and causes damage.|Cumple las órdenes al pie de la letra y causa daños.",
+      tal: "Il parle avec une voix joyeuse et polie.|He speaks in a cheerful, polite voice.|Habla con voz alegre y educada.",
+    },
+  },
+  "Pacifica Northwest": {
+    x: "8 9 3 4 6 3 6",
+    d: "Héritière snob de Gravity Falls qui apprend l'humilité|Snobbish Gravity Falls heiress who learns humility|Heredera esnob de Gravity Falls que aprende humildad",
+    f: {
+      ric: "Elle est l'héritière de la famille fondatrice de la ville.|She's heir to the town's founding family.|Es heredera de la familia fundadora del pueblo.",
+      tem: "Elle méprise d'abord Mabel et tous les autres.|At first she looks down on Mabel and everyone else.|Al principio desprecia a Mabel y a todos.",
+      hon: "Elle finit par dénoncer les mensonges de sa famille.|She eventually exposes her family's lies.|Acaba denunciando las mentiras de su familia.",
+    },
+  },
+  "Robbie Valentino": {
+    x: "5 6 4 2 3 6 2",
+    d: "Ado gothique et maussade, ex-petit ami de Wendy|Gloomy goth teen, Wendy's ex-boyfriend|Adolescente gótico y huraño, exnovio de Wendy",
+    f: {
+      rom: "Il écrit des chansons pour reconquérir Wendy.|He writes songs to win Wendy back.|Escribe canciones para recuperar a Wendy.",
+      cun: "Il cache un message hypnotique dans sa chanson.|He hides a hypnotic message in his song.|Esconde un mensaje hipnótico en su canción.",
+      soc: "Il fait la tête la plupart du temps.|He sulks most of the time.|Pone mala cara casi siempre.",
+    },
+  },
+  "Dandinou": {
+    x: "6 0 4 1 5 1 0",
+    d: "Cochon adoré de Mabel, gagné à la foire|Mabel's beloved pig, won at the fair|Cerdito adorado de Mabel, ganado en la feria",
+    f: {
+      cut: "Mabel le trouve adorable et l'habille de costumes.|Mabel finds him adorable and dresses him up.|Mabel lo encuentra adorable y lo disfraza.",
+      glu: "Il mange tout ce qu'on lui donne.|He eats everything he's given.|Come todo lo que le dan.",
+      kin: "Mabel le choisit plutôt qu'un vœu.|Mabel picks him over a wish.|Mabel lo elige antes que un deseo.",
+    },
+  },
+  "Lars Barriga": {
+    x: "4 5 3 3 3 4 3",
+    d: "Employé du Big Donut grincheux qui devient capitaine de l'espace|Grumpy Big Donut worker who becomes a space captain|Empleado gruñón del Big Donut que se convierte en capitán espacial",
+    f: {
+      tem: "Il est désagréable avec Steven au travail.|He's rude to Steven at work.|Es borde con Steven en el trabajo.",
+      unl: "Il meurt puis est ressuscité rose par Steven.|He dies and is revived pink by Steven.|Muere y Steven lo resucita de color rosa.",
+      lea: "Il devient capitaine des Gemmes hors-la-loi.|He becomes captain of the Off Colors.|Se convierte en capitán de las Off Colors.",
+    },
+  },
+  "Spinel": {
+    x: "7 7 1 3 6 2 2",
+    d: "Gemme abandonnée qui revient se venger avec un injecteur|Abandoned Gem who returns for revenge with an injector|Gema abandonada que vuelve a vengarse con un inyector",
+    f: {
+      unl: "Elle attend seule des milliers d'années dans un jardin.|She waits alone for thousands of years in a garden.|Espera sola miles de años en un jardín.",
+      evi: "Elle plante un injecteur pour détruire la Terre.|She plants an injector to destroy Earth.|Planta un inyector para destruir la Tierra.",
+      str: "Ses bras élastiques lui servent à se battre.|She fights with her stretchy arms.|Lucha con sus brazos elásticos.",
+    },
+  },
+  "Diamant Jaune": {
+    x: "9 9 5 10 1 0 10",
+    d: "Dirigeante sévère de l'empire des Gemmes|Stern ruler of the Gem empire|Gobernante severa del imperio de las Gemas",
+    f: {
+      tem: "Elle perd patience face à toute désobéissance.|She loses patience with any disobedience.|Pierde la paciencia ante cualquier desobediencia.",
+      lea: "Elle commande les armées de l'empire.|She commands the empire's armies.|Comanda los ejércitos del imperio.",
+      org: "Elle exige l'efficacité absolue de ses Gemmes.|She demands absolute efficiency from her Gems.|Exige eficacia absoluta a sus Gemas.",
+    },
+  },
+  "Diamant Bleu": {
+    x: "9 9 6 7 1 2 8",
+    d: "Diamant mélancolique qui pleure la perte de Rose|Melancholy Diamond grieving for Rose|Diamante melancólica que llora la pérdida de Rose",
+    f: {
+      unl: "Elle reste inconsolable après la disparition de Diamant Rose.|She's inconsolable after Pink Diamond's disappearance.|Sigue inconsolable tras la desaparición de Diamante Rosa.",
+      str: "Son aura fait pleurer tous ceux qui l'entourent.|Her aura makes everyone around her cry.|Su aura hace llorar a todos a su alrededor.",
+      lea: "Elle dirige une partie de l'empire des Gemmes.|She rules part of the Gem empire.|Gobierna parte del imperio de las Gemas.",
+    },
+  },
+  "Diamant Blanc": {
+    x: "10 9 1 10 2 0 10",
+    d: "Souveraine suprême des Gemmes qui veut tout contrôler|Supreme Gem ruler who wants control over everything|Soberana suprema de las Gemas que quiere controlarlo todo",
+    f: {
+      cun: "Elle contrôle les esprits de ses Gemmes.|She controls her Gems' minds.|Controla la mente de sus Gemas.",
+      scr: "Elle prend le contrôle de Perle pour capturer Steven.|She takes control of Pearl to capture Steven.|Toma el control de Perla para capturar a Steven.",
+      org: "Elle exige la perfection absolue.|She demands absolute perfection.|Exige la perfección absoluta.",
+    },
+  },
+  "Fantôme Tope-là": {
+    x: "4 3 6 2 6 1 4",
+    d: "Fantôme discret à main unique, meilleur ami de Muscle Man|Quiet one-handed ghost, Muscle Man's best friend|Fantasma discreto con una sola mano, mejor amigo de Muscle Man",
+    f: {
+      kin: "Il suit fidèlement Muscle Man partout.|He loyally follows Muscle Man everywhere.|Sigue fielmente a Muscle Man a todas partes.",
+      tal: "Il parle peu.|He rarely speaks.|Habla poco.",
+      cut: "Il n'a qu'une main sur la tête, pour taper dans la main.|He has a single hand on his head, for high fives.|Solo tiene una mano en la cabeza, para chocar los cinco.",
+    },
+  },
+  "M. Maellard": {
+    x: "3 7 3 8 1 0 8",
+    d: "Patron sucette exigeant du parc, père de Pops|Demanding lollipop boss of the park, Pops's father|Jefe piruleta exigente del parque, padre de Pops",
+    f: {
+      ric: "Il est le riche propriétaire du parc.|He's the park's wealthy owner.|Es el rico propietario del parque.",
+      tem: "Il menace de fermer le parc à chaque faute.|He threatens to close the park at every slip-up.|Amenaza con cerrar el parque a cada error.",
+      lea: "Il est le supérieur de Benson.|He's Benson's boss.|Es el jefe de Benson.",
+    },
+  },
+  "Suki": {
+    x: "8 8 7 9 6 6 8",
+    d: "Chef des guerrières Kyoshi, maquillées et maniant l'éventail|Leader of the Kyoshi Warriors, painted and fan-wielding|Líder de las guerreras Kyoshi, maquilladas y con abanicos",
+    f: {
+      lea: "Elle commande les guerrières de l'île Kyoshi.|She leads the Kyoshi Warriors.|Dirige a las guerreras de la isla Kyoshi.",
+      rom: "Elle tombe amoureuse de Sokka.|She falls in love with Sokka.|Se enamora de Sokka.",
+      bra: "Elle s'échappe de la prison du Rocher bouillant.|She escapes the Boiling Rock prison.|Escapa de la prisión de la Roca Hirviente.",
+    },
+  },
+  "Ty Lee": {
+    x: "9 8 5 3 9 6 3",
+    d: "Acrobate joyeuse qui bloque le chi en frappant des points précis|Cheerful acrobat who blocks chi with precise strikes|Acróbata alegre que bloquea el chi con golpes precisos",
+    f: {
+      spd: "Elle neutralise les maîtres en touchant leurs points de pression.|She disables benders by hitting their pressure points.|Neutraliza a los maestros golpeando sus puntos de presión.",
+      soc: "Elle est extravertie et amicale.|She's outgoing and friendly.|Es extrovertida y amistosa.",
+      hon: "Elle trahit Azula pour sauver Mai.|She betrays Azula to save Mai.|Traiciona a Azula para salvar a Mai.",
+    },
+  },
+  "Mai (Avatar)": {
+    x: "8 8 6 4 1 6 6",
+    d: "Noble blasée experte en lancer de couteaux|Bored noble expert at throwing knives|Noble aburrida experta en lanzar cuchillos",
+    f: {
+      str: "Elle lance couteaux et aiguilles avec précision.|She throws knives and needles with precision.|Lanza cuchillos y agujas con precisión.",
+      rom: "Elle est amoureuse de Zuko.|She's in love with Zuko.|Está enamorada de Zuko.",
+      soc: "Elle s'ennuie de tout et parle d'une voix monocorde.|She's bored by everything and speaks in a monotone.|Todo la aburre y habla con voz monótona.",
+    },
+  },
+  "Seigneur du Feu Ozai": {
+    x: "4 9 0 10 1 0 9",
+    d: "Tyran de la Nation du Feu qui veut dominer le monde|Fire Nation tyrant who wants to rule the world|Tirano de la Nación del Fuego que quiere dominar el mundo",
+    f: {
+      evi: "Il brûle le visage de son propre fils Zuko.|He burns his own son Zuko's face.|Quema la cara de su propio hijo Zuko.",
+      str: "Il amplifie sa maîtrise du feu grâce à la comète de Sozin.|He supercharges his firebending with Sozin's Comet.|Potencia su fuego con el cometa de Sozin.",
+      unl: "Aang lui retire sa maîtrise du feu.|Aang takes away his firebending.|Aang le quita su control del fuego.",
+    },
+  },
+  "Amiral Zhao": {
+    x: "4 7 1 6 2 0 7",
+    d: "Amiral ambitieux de la Nation du Feu qui défie l'esprit de la Lune|Ambitious Fire Nation admiral who challenges the Moon spirit|Almirante ambicioso de la Nación del Fuego que desafía al espíritu de la Luna",
+    f: {
+      evi: "Il tue l'esprit de la Lune pour affaiblir la tribu de l'Eau.|He kills the Moon spirit to weaken the Water Tribe.|Mata al espíritu de la Luna para debilitar la tribu del Agua.",
+      tem: "Il est arrogant et méprise Zuko.|He's arrogant and despises Zuko.|Es arrogante y desprecia a Zuko.",
+      unl: "L'esprit de l'Océan l'entraîne sous l'eau.|The Ocean spirit drags him underwater.|El espíritu del Océano lo arrastra bajo el agua.",
+    },
+  },
+  "Le Marchand de choux": {
+    x: "2 3 5 1 8 1 5",
+    d: "Marchand dont l'étal de choux est détruit à chaque passage d'Aang|Merchant whose cabbage cart is wrecked every time Aang passes|Mercader cuyo puesto de coles destruyen cada vez que pasa Aang",
+    f: {
+      unl: "Ses choux sont détruits à chaque fois que l'équipe passe.|His cabbages are destroyed every time the team passes by.|Destrozan sus coles cada vez que pasa el equipo.",
+      tal: "Il crie « Mes choux ! » à chaque catastrophe.|He cries \"My cabbages!\" at every disaster.|Grita \"¡Mis coles!\" en cada desastre.",
+      ric: "Il finit par fonder une grande entreprise à Republic City.|He ends up founding a big company in Republic City.|Acaba fundando una gran empresa en Ciudad República.",
+    },
+  },
+  "Asami Sato": {
+    x: "9 9 9 7 7 8 9",
+    d: "Héritière d'une entreprise d'ingénierie et pilote hors pair|Engineering company heiress and outstanding driver|Heredera de una empresa de ingeniería y piloto excepcional",
+    f: {
+      ric: "Elle dirige Future Industries après son père.|She runs Future Industries after her father.|Dirige Future Industries tras su padre.",
+      bra: "Elle se bat sans pouvoir de maîtrise.|She fights without any bending.|Lucha sin ningún control de los elementos.",
+      rom: "Elle finit en couple avec Korra.|She ends up in a relationship with Korra.|Acaba en pareja con Korra.",
+    },
+  },
+  "Lin Beifong": {
+    x: "4 6 9 9 2 3 9",
+    d: "Cheffe de la police de Republic City, maîtresse du métal|Republic City's police chief and metalbender|Jefa de policía de Ciudad República, maestra del metal",
+    f: {
+      tem: "Elle est rude et colérique.|She's gruff and hot-tempered.|Es brusca y colérica.",
+      str: "Elle maîtrise le métal comme sa mère Toph.|She bends metal like her mother Toph.|Domina el metal como su madre Toph.",
+      bra: "Elle se sacrifie pour sauver Tenzin et sa famille.|She sacrifices herself to save Tenzin and his family.|Se sacrifica para salvar a Tenzin y su familia.",
+    },
+  },
+  "Zaheer": {
+    x: "4 4 7 8 4 3 7",
+    d: "Anarchiste du Lotus rouge qui apprend à voler|Red Lotus anarchist who learns to fly|Anarquista del Loto Rojo que aprende a volar",
+    f: {
+      evi: "Il assassine la reine de la Terre.|He assassinates the Earth Queen.|Asesina a la Reina de la Tierra.",
+      str: "Il obtient la maîtrise de l'air et apprend à voler.|He gains airbending and learns to fly.|Obtiene el control del aire y aprende a volar.",
+      int: "Il cite des philosophes de l'air et médite longuement.|He quotes air nomad philosophers and meditates at length.|Cita a filósofos nómadas del aire y medita largamente.",
+    },
+  },
+  "Kuvira": {
+    x: "8 8 6 10 3 2 10",
+    d: "Dictatrice qui réunifie le Royaume de la Terre par la force|Dictator who reunites the Earth Kingdom by force|Dictadora que reunifica el Reino Tierra por la fuerza",
+    f: {
+      lea: "Elle prend le contrôle du Royaume de la Terre.|She seizes control of the Earth Kingdom.|Toma el control del Reino Tierra.",
+      evi: "Elle construit une arme géante à base de lianes spirituelles.|She builds a giant spirit-vine weapon.|Construye un arma gigante con lianas espirituales.",
+      org: "Elle dirige son armée avec une discipline de fer.|She runs her army with iron discipline.|Dirige su ejército con disciplina de hierro.",
+    },
+  },
+  "Prince Éric": {
+    x: "9 7 7 6 5 9 4",
+    d: "Prince marin aventurier qui tombe amoureux d'Ariel|Adventurous sailor prince who falls in love with Ariel|Príncipe marinero aventurero que se enamora de Ariel",
+    f: {
+      rom: "Il cherche la fille à la voix magnifique qui l'a sauvé.|He searches for the girl with the beautiful voice who saved him.|Busca a la chica de voz preciosa que le salvó.",
+      bra: "Il tue Ursula en la transperçant avec la proue d'un navire.|He kills Ursula by impaling her with a ship's bow.|Mata a Úrsula atravesándola con la proa de un barco.",
+      kin: "Il aime son chien Max.|He loves his dog Max.|Quiere a su perro Max.",
+    },
+  },
+  "Le Tapis volant": {
+    x: "6 6 10 5 7 5 3",
+    d: "Tapis magique muet et espiègle, ami fidèle d'Aladdin|Mute, playful magic carpet, Aladdin's loyal friend|Alfombra mágica muda y juguetona, fiel amiga de Aladdin",
+    f: {
+      spd: "Il emmène Aladdin et Jasmine voler autour du monde.|He flies Aladdin and Jasmine around the world.|Lleva a Aladdin y Jasmine volando por el mundo.",
+      tal: "Il communique uniquement par gestes.|He communicates only through gestures.|Se comunica solo con gestos.",
+      hon: "Il aide Aladdin à cacher sa vraie identité au palais.|He helps Aladdin hide his true identity at the palace.|Ayuda a Aladdin a ocultar su verdadera identidad en el palacio.",
+    },
+  },
+  "Dante (Coco)": {
+    x: "1 1 9 1 10 1 0",
+    d: "Chien errant xoloitzcuintle, fidèle compagnon de Miguel|Stray Xolo dog, Miguel's loyal companion|Perro callejero xoloitzcuintle, fiel compañero de Miguel",
+    f: {
+      clu: "Il se cogne partout et sa langue pend en permanence.|He bumps into everything and his tongue always hangs out.|Se choca con todo y siempre lleva la lengua fuera.",
+      glu: "Il réclame sans cesse à manger.|He's always begging for food.|Siempre está pidiendo comida.",
+      str: "Il se révèle être un alebrije, un guide spirituel.|He turns out to be an alebrije, a spirit guide.|Resulta ser un alebrije, un guía espiritual.",
+    },
+  },
+  "Mamá Imelda": {
+    x: "8 8 9 10 4 2 10",
+    d: "Arrière-arrière-grand-mère sévère qui a banni la musique|Stern great-great-grandmother who banned music|Tatarabuela severa que prohibió la música",
+    f: {
+      tem: "Elle interdit toute musique à sa famille.|She forbids her family any music.|Prohíbe la música a su familia.",
+      lea: "Elle a bâti l'entreprise familiale de chaussures.|She built the family shoemaking business.|Fundó el negocio familiar de zapatos.",
+      tal: "Elle chante finalement « La Llorona » sur scène.|She finally sings \"La Llorona\" on stage.|Al final canta \"La Llorona\" en el escenario.",
+    },
+  },
+  "Kerchak": {
+    x: "4 0 8 9 1 0 7",
+    d: "Gorille chef de la troupe qui se méfie de Tarzan|Gorilla troop leader who distrusts Tarzan|Gorila líder de la manada que desconfía de Tarzán",
+    f: {
+      lea: "Il protège la troupe des gorilles.|He protects the gorilla troop.|Protege a la manada de gorilas.",
+      tem: "Il refuse d'accepter Tarzan comme son fils.|He refuses to accept Tarzan as his son.|Se niega a aceptar a Tarzán como su hijo.",
+      unl: "Il est abattu par le chasseur Clayton.|He's shot by the hunter Clayton.|El cazador Clayton le dispara.",
+    },
+  },
+  "Les Trois Bonnes Fées": {
+    x: "6 6 9 6 8 2 5",
+    d: "Trois fées marraines qui élèvent la princesse Aurore|Three fairy godmothers who raise Princess Aurora|Tres hadas madrinas que crían a la princesa Aurora",
+    f: {
+      kin: "Elles cachent Aurore dans la forêt pour la protéger de Maléfique.|They hide Aurora in the forest to protect her from Maleficent.|Esconden a Aurora en el bosque para protegerla de Maléfica.",
+      clu: "Sans magie, elles ratent la robe et le gâteau d'anniversaire.|Without magic, they botch the birthday dress and cake.|Sin magia, arruinan el vestido y la tarta de cumpleaños.",
+      tem: "Elles se disputent sur la couleur de la robe, rose ou bleue.|They argue over whether the dress should be pink or blue.|Discuten sobre si el vestido debe ser rosa o azul.",
+    },
+  },
+  "Diablo (La Belle au bois dormant)": {
+    x: "2 2 2 3 0 0 6",
+    d: "Corbeau fidèle et espion de Maléfique|Maleficent's loyal raven and spy|Cuervo fiel y espía de Maléfica",
+    f: {
+      cun: "Il retrouve la cachette d'Aurore pour sa maîtresse.|He finds Aurora's hiding place for his mistress.|Encuentra el escondite de Aurora para su ama.",
+      unl: "Pimprenelle le change en pierre.|Merryweather turns him to stone.|Primavera lo convierte en piedra.",
+      kin: "Il est le seul compagnon de Maléfique.|He's Maleficent's only companion.|Es el único compañero de Maléfica.",
+    },
+  },
+  "Colonel Hathi": {
+    x: "5 7 6 9 8 2 9",
+    d: "Éléphant militaire vantard qui mène la patrouille de la jungle|Boastful military elephant leading the jungle patrol|Elefante militar fanfarrón que dirige la patrulla de la selva",
+    f: {
+      lea: "Il fait défiler la patrouille des éléphants.|He marches the elephant patrol.|Hace desfilar a la patrulla de elefantes.",
+      tal: "Il raconte sans fin ses souvenirs militaires.|He endlessly recounts his military memories.|Cuenta sin fin sus recuerdos militares.",
+      clu: "Il se trompe régulièrement de direction.|He regularly marches the wrong way.|Se equivoca de dirección a menudo.",
+    },
+  },
+  "Cobra Bubbles": {
+    x: "4 8 8 9 2 2 10",
+    d: "Assistant social impressionnant, ancien agent de la CIA|Imposing social worker, former CIA agent|Imponente asistente social, exagente de la CIA",
+    f: {
+      scr: "Il intimide Nani avec ses lunettes noires et sa carrure.|He intimidates Nani with his dark glasses and build.|Intimida a Nani con sus gafas oscuras y su físico.",
+      hon: "Il cache son passé d'agent secret.|He hides his past as a secret agent.|Oculta su pasado de agente secreto.",
+      kin: "Il finit par laisser Lilo rester avec Nani.|He ends up letting Lilo stay with Nani.|Acaba dejando que Lilo se quede con Nani.",
+    },
+  },
+  "Sarabi": {
+    x: "8 4 9 8 4 7 8",
+    d: "Reine lionne digne, mère de Simba|Dignified lioness queen, Simba's mother|Reina leona digna, madre de Simba",
+    f: {
+      rom: "Elle est l'épouse de Mufasa.|She is Mufasa's mate.|Es la pareja de Mufasa.",
+      bra: "Elle tient tête à Scar devant toute la troupe.|She stands up to Scar before the whole pride.|Planta cara a Scar ante toda la manada.",
+      unl: "Elle croit son fils mort pendant des années.|She believes her son dead for years.|Cree muerto a su hijo durante años.",
+    },
+  },
+  "Pêches": {
+    x: "7 5 7 5 7 7 4",
+    d: "Fille mammouth adolescente de Manny et Ellie|Teen mammoth daughter of Manny and Ellie|Hija mamut adolescente de Manny y Ellie",
+    f: {
+      rom: "Elle tombe amoureuse du mammouth Ethan puis de Julian.|She falls for the mammoth Ethan, then Julian.|Se enamora del mamut Ethan y luego de Julian.",
+      tem: "Elle se rebelle contre son père surprotecteur.|She rebels against her overprotective father.|Se rebela contra su padre sobreprotector.",
+      kin: "Son meilleur ami est la taupe Louis.|Her best friend is Louis the molehog.|Su mejor amigo es el topo Louis.",
+    },
+  },
+  "El Macho": {
+    x: "3 7 1 7 8 6 4",
+    d: "Super-méchant viril qui a simulé sa mort à cheval sur un requin|Macho supervillain who faked his death riding a shark|Supervillano viril que fingió su muerte montado en un tiburón",
+    f: {
+      evi: "Il veut transformer les Minions en monstres violets.|He wants to turn the Minions into purple monsters.|Quiere convertir a los Minions en monstruos morados.",
+      str: "Il est extrêmement musclé.|He's extremely muscular.|Es extremadamente musculoso.",
+      cun: "Il se cache sous l'identité d'Eduardo, patron d'un restaurant.|He hides as Eduardo, a restaurant owner.|Se esconde como Eduardo, dueño de un restaurante.",
+    },
+  },
+  "Pua": {
+    x: "8 1 9 1 5 1 1",
+    d: "Petit cochon adorable et peureux, compagnon de Vaiana|Adorable, timid little pig, Moana's companion|Cerdito adorable y miedoso, compañero de Vaiana",
+    f: {
+      cut: "Il est tout rond, tacheté et adorable.|He's round, spotted and adorable.|Es redondo, con manchas y adorable.",
+      bra: "Il a peur de l'océan.|He's scared of the ocean.|Le da miedo el océano.",
+      kin: "Il suit Vaiana partout sur l'île.|He follows Moana everywhere on the island.|Sigue a Vaiana por toda la isla.",
+    },
+  },
+  "Mor'du": {
+    x: "0 1 0 10 1 0 2",
+    d: "Ours démoniaque géant, prince maudit par une sorcière|Giant demon bear, a prince cursed by a witch|Oso demoníaco gigante, un príncipe maldito por una bruja",
+    f: {
+      scr: "Il est couvert de cicatrices et d'armes plantées dans sa peau.|He's covered in scars and weapons stuck in his hide.|Está cubierto de cicatrices y armas clavadas en la piel.",
+      evi: "Il a dévoré la jambe du roi Fergus.|He bit off King Fergus's leg.|Le arrancó la pierna al rey Fergus.",
+      unl: "Il est écrasé par un menhir.|He's crushed by a standing stone.|Lo aplasta un menhir.",
+    },
+  },
 };
