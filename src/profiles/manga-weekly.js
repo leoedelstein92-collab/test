@@ -2215,4 +2215,391 @@ module.exports = {
       unl: "Conan l'endort souvent pour résoudre les enquêtes à sa place.|Conan often knocks her out to solve cases in her place.|Conan la duerme a menudo para resolver casos en su lugar.",
     },
   },
+  "Kuina": {
+    x: "6 4 9 6 3 1 9",
+    d: "Amie d'enfance et rivale de Zoro au dojo|Zoro's childhood friend and rival at the dojo|Amiga de la infancia y rival de Zoro en el dojo",
+    f: {
+      str: "Elle bat Zoro deux mille fois de suite au sabre.|She beats Zoro two thousand times in a row with the sword.|Vence a Zoro dos mil veces seguidas con la espada.",
+      unl: "Elle meurt bêtement en tombant dans un escalier.|She dies from a fall down the stairs.|Muere al caerse por unas escaleras.",
+      bra: "Elle rêve de devenir la meilleure épéiste du monde malgré les préjugés.|She dreams of being the world's greatest swordsman despite prejudice.|Sueña con ser la mejor espadachina del mundo pese a los prejuicios.",
+    },
+  },
+  "Mr. 3": {
+    x: "3 6 2 5 5 1 6",
+    d: "Agent de Baroque Works qui crée tout en cire|Baroque Works agent who makes anything out of wax|Agente de Baroque Works que crea todo con cera",
+    f: {
+      cun: "Il fabrique des clés, des armures et des pièges en cire.|He makes keys, armor and traps out of wax.|Fabrica llaves, armaduras y trampas de cera.",
+      hon: "Il change de camp et aide Luffy à Impel Down.|He switches sides and helps Luffy at Impel Down.|Cambia de bando y ayuda a Luffy en Impel Down.",
+      sty: "Sa coiffure en forme de « 3 » le rend reconnaissable.|His \"3\"-shaped hairdo makes him recognizable.|Su peinado en forma de \"3\" lo hace reconocible.",
+    },
+  },
+  "Bellamy": {
+    x: "4 6 3 6 6 3 1",
+    d: "Pirate fanfaron humilié par Luffy, devenu son admirateur|Boastful pirate humiliated by Luffy who becomes his admirer|Pirata fanfarrón humillado por Luffy que se convierte en su admirador",
+    f: {
+      tem: "Il se moque des rêves de Luffy à Jaya.|He mocks Luffy's dreams in Jaya.|Se burla de los sueños de Luffy en Jaya.",
+      unl: "Luffy le met K.-O. d'un seul coup.|Luffy knocks him out with a single punch.|Luffy lo noquea de un solo golpe.",
+      kin: "Il refuse ensuite de combattre Luffy à Dressrosa.|Later he refuses to fight Luffy in Dressrosa.|Más tarde se niega a luchar contra Luffy en Dressrosa.",
+    },
+  },
+  "Kimimaro": {
+    x: "8 6 1 2 1 1 7",
+    d: "Dernier du clan Kaguya, fidèle jusqu'à la mort à Orochimaru|Last of the Kaguya clan, loyal to Orochimaru unto death|Último del clan Kaguya, fiel hasta la muerte a Orochimaru",
+    f: {
+      str: "Il manipule ses propres os comme armes.|He wields his own bones as weapons.|Usa sus propios huesos como armas.",
+      unl: "Il meurt de maladie en plein combat contre Gaara.|He dies of illness mid-fight against Gaara.|Muere de una enfermedad en plena lucha contra Gaara.",
+      kin: "Il voit en Orochimaru sa seule raison de vivre.|He sees Orochimaru as his only reason to live.|Ve en Orochimaru su única razón para vivir.",
+    },
+  },
+  "Zetsu": {
+    x: "0 3 0 6 2 1 9",
+    d: "Créature mi-noire mi-blanche qui manipule l'histoire des ninjas|Half-black, half-white creature manipulating ninja history|Criatura mitad negra mitad blanca que manipula la historia ninja",
+    f: {
+      cun: "Il réécrit la tablette des Uchiwa pour tromper Madara.|He alters the Uchiha stone tablet to deceive Madara.|Altera la tablilla Uchiha para engañar a Madara.",
+      evi: "Il œuvre pendant des siècles pour ressusciter Kaguya.|He works for centuries to revive Kaguya.|Trabaja durante siglos para resucitar a Kaguya.",
+      soc: "Il espionne l'Akatsuki en se fondant dans les arbres.|He spies for the Akatsuki by merging into trees.|Espía para Akatsuki fundiéndose con los árboles.",
+    },
+  },
+  "Mei Terumi": {
+    x: "9 8 7 9 7 9 7",
+    d: "Cinquième Mizukage, séduisante et redoutable|Fifth Mizukage, alluring and formidable|Quinta Mizukage, seductora y temible",
+    f: {
+      lea: "Elle dirige le village de Kiri.|She leads the Hidden Mist Village.|Dirige la Aldea Oculta de la Niebla.",
+      rom: "Elle s'énerve dès qu'on évoque le mariage.|She gets angry whenever marriage is mentioned.|Se enfada cada vez que se menciona el matrimonio.",
+      str: "Elle maîtrise la lave et l'acide.|She masters lava and acid release.|Domina la lava y el ácido.",
+    },
+  },
+  "Maître Kaio": {
+    x: "3 6 7 7 7 4 6",
+    d: "Dieu du Nord qui entraîne Goku sur sa minuscule planète|North god who trains Goku on his tiny planet|Dios del Norte que entrena a Goku en su diminuto planeta",
+    f: {
+      hum: "Il exige de bonnes blagues avant d'accepter un élève.|He demands good jokes before taking on a student.|Exige buenos chistes antes de aceptar a un alumno.",
+      int: "Il enseigne à Goku le Kaio-ken et le Genkidama.|He teaches Goku the Kaio-ken and the Spirit Bomb.|Enseña a Goku el Kaio-ken y la Genkidama.",
+      unl: "Il meurt quand Cell s'autodétruit sur sa planète.|He dies when Cell self-destructs on his planet.|Muere cuando Cell se autodestruye en su planeta.",
+    },
+  },
+  "Zarbon": {
+    x: "9 9 3 6 2 0 7",
+    d: "Lieutenant élégant de Freezer qui se transforme en monstre|Freeza's elegant lieutenant who turns into a monster|Elegante teniente de Freezer que se transforma en monstruo",
+    f: {
+      sty: "Il soigne sa beauté et porte des bijoux.|He cares about his looks and wears jewelry.|Cuida su belleza y lleva joyas.",
+      str: "Il prend une forme monstrueuse pour battre Vegeta.|He takes a monstrous form to beat Vegeta.|Adopta una forma monstruosa para vencer a Vegeta.",
+      unl: "Vegeta le tue d'un seul coup sur Namek.|Vegeta kills him with one blow on Namek.|Vegeta lo mata de un golpe en Namek.",
+    },
+  },
+  "Uub": {
+    x: "4 3 6 2 3 2 3",
+    d: "Garçon de village, réincarnation bienveillante de Boo|Village boy, the good reincarnation of Buu|Chico de pueblo, reencarnación bondadosa de Buu",
+    f: {
+      str: "Il possède une puissance immense sans le savoir.|He has immense power without knowing it.|Posee un poder inmenso sin saberlo.",
+      kin: "Il veut gagner le tournoi pour nourrir sa famille.|He wants to win the tournament to feed his family.|Quiere ganar el torneo para alimentar a su familia.",
+      int: "Goku part l'entraîner à la fin de Dragon Ball.|Goku leaves to train him at the end of Dragon Ball.|Goku se va a entrenarle al final de Dragon Ball.",
+    },
+  },
+  "Ikkaku Madarame": {
+    x: "4 6 6 5 7 2 3",
+    d: "Shinigami chauve de la onzième division, fou de combat|Bald Eleventh Division Soul Reaper who lives for fighting|Shinigami calvo de la Undécima División que vive para luchar",
+    f: {
+      hon: "Il cache son bankai pour rester dans l'équipe de Kenpachi.|He hides his bankai to stay in Kenpachi's squad.|Oculta su bankai para seguir en el escuadrón de Kenpachi.",
+      tem: "Il se vexe dès qu'on parle de son crâne chauve.|He gets touchy when anyone mentions his bald head.|Se ofende cuando alguien menciona su calva.",
+      bra: "Il ne recule devant aucun adversaire.|He never backs down from any opponent.|No retrocede ante ningún rival.",
+    },
+  },
+  "Momo Hinamori": {
+    x: "7 5 9 5 6 6 7",
+    d: "Lieutenante dévouée à Aizen, trahie par lui|Lieutenant devoted to Aizen, betrayed by him|Teniente devota de Aizen, traicionada por él",
+    f: {
+      unl: "Aizen la poignarde après l'avoir manipulée.|Aizen stabs her after manipulating her.|Aizen la apuñala tras manipularla.",
+      kin: "Elle est l'amie d'enfance de Toshiro.|She is Toshiro's childhood friend.|Es la amiga de la infancia de Toshiro.",
+      int: "Elle excelle dans les sorts de kido.|She excels at kido spells.|Destaca en los hechizos kido.",
+    },
+  },
+  "Shinji Hirako": {
+    x: "7 8 4 7 6 3 3",
+    d: "Capitaine décontracté devenu Vizard, ennemi juré d'Aizen|Laid-back captain turned Visored, Aizen's sworn enemy|Capitán relajado convertido en Visored, enemigo jurado de Aizen",
+    f: {
+      sty: "Il porte une frange droite et un grand sourire.|He wears a straight bob and a wide grin.|Lleva un flequillo recto y una gran sonrisa.",
+      cun: "Son zanpakuto inverse les sens de ses adversaires.|His zanpakuto reverses his opponents' senses.|Su zanpakuto invierte los sentidos de sus rivales.",
+      unl: "Aizen le transforme en hollow.|Aizen turns him into a hollow.|Aizen lo convierte en hollow.",
+    },
+  },
+  "Mina Ashido": {
+    x: "7 7 5 5 10 5 3",
+    d: "Élève joyeuse de la classe 1-A qui sécrète de l'acide|Cheerful Class 1-A student who secretes acid|Alumna alegre de la clase 1-A que segrega ácido",
+    f: {
+      soc: "Elle met de l'ambiance dans toute la classe.|She livens up the whole class.|Anima a toda la clase.",
+      tal: "Elle adore danser.|She loves to dance.|Le encanta bailar.",
+      cut: "Elle a la peau rose et des cornes.|She has pink skin and horns.|Tiene la piel rosa y cuernos.",
+    },
+  },
+  "Kurogiri": {
+    x: "2 8 3 5 1 0 8",
+    d: "Méchant brumeux qui ouvre des portails pour la Ligue|Misty villain who opens portals for the League|Villano neblinoso que abre portales para la Liga",
+    f: {
+      spd: "Il téléporte les vilains grâce à ses portails de brume.|He teleports villains through his mist portals.|Teletransporta villanos con sus portales de niebla.",
+      sty: "Il porte un costume de barman.|He dresses like a bartender.|Viste como un camarero.",
+      unl: "Il est un Nomu créé à partir du corps d'Oboro Shirakumo.|He's a Nomu made from Oboro Shirakumo's body.|Es un Nomu creado con el cuerpo de Oboro Shirakumo.",
+    },
+  },
+  "Best Jeanist": {
+    x: "8 10 8 6 3 1 10",
+    d: "Héros obsédé par le denim qui manipule les fibres|Denim-obsessed hero who controls fibers|Héroe obsesionado con el vaquero que controla las fibras",
+    f: {
+      sty: "Il porte du jean de la tête aux pieds.|He wears denim from head to toe.|Viste vaquero de pies a cabeza.",
+      org: "Il veut corriger la tenue et l'attitude de Bakugo.|He wants to fix Bakugo's outfit and attitude.|Quiere corregir la ropa y la actitud de Bakugo.",
+      unl: "All For One le laisse pour mort.|All For One leaves him for dead.|All For One lo deja por muerto.",
+    },
+  },
+  "Gyutaro": {
+    x: "0 2 0 2 3 1 4",
+    d: "Démon de la Lune Supérieure Six qui protège sa sœur Daki|Upper Moon Six demon protecting his sister Daki|Demonio de la Luna Superior Seis que protege a su hermana Daki",
+    f: {
+      unl: "Il grandit dans la misère et la haine du quartier des plaisirs.|He grows up in misery and hatred in the pleasure district.|Crece en la miseria y el odio en el barrio del placer.",
+      kin: "Il refuse d'abandonner sa sœur, même en enfer.|He refuses to abandon his sister, even in hell.|Se niega a abandonar a su hermana, ni siquiera en el infierno.",
+      scr: "Il manie des faucilles de sang empoisonné.|He wields sickles of poisoned blood.|Maneja hoces de sangre envenenada.",
+    },
+  },
+  "Kanae Kocho": {
+    x: "9 6 7 7 6 3 6",
+    d: "Ancienne Pilier des Fleurs, sœur aînée de Shinobu|Former Flower Hashira and Shinobu's older sister|Antigua Pilar de las Flores y hermana mayor de Shinobu",
+    f: {
+      kin: "Elle rêve que démons et humains puissent s'entendre.|She dreams that demons and humans could get along.|Sueña con que demonios y humanos se entiendan.",
+      unl: "Elle est tuée par le démon Doma.|She is killed by the demon Doma.|La mata el demonio Doma.",
+      lea: "Elle recueille Kanao et l'élève comme sa sœur.|She takes in Kanao and raises her like a sister.|Acoge a Kanao y la cría como a una hermana.",
+    },
+  },
+  "Jogo": {
+    x: "1 4 3 6 3 0 4",
+    d: "Fléau volcanique colérique qui méprise les humains|Hot-tempered volcano curse who despises humans|Maldición volcánica colérica que desprecia a los humanos",
+    f: {
+      tem: "Il explose de rage à la moindre provocation.|He explodes with rage at the slightest provocation.|Estalla de rabia ante la menor provocación.",
+      unl: "Sukuna le tue pendant l'incident de Shibuya.|Sukuna kills him during the Shibuya Incident.|Sukuna lo mata durante el incidente de Shibuya.",
+      evi: "Il veut remplacer les humains par les fléaux.|He wants curses to replace humans.|Quiere que las maldiciones sustituyan a los humanos.",
+    },
+  },
+  "Mei Mei": {
+    x: "8 9 1 4 3 1 7",
+    d: "Exorciste mercenaire qui ne travaille que pour l'argent|Mercenary sorcerer who works only for money|Hechicera mercenaria que solo trabaja por dinero",
+    f: {
+      ric: "Elle ne fait rien sans être payée.|She does nothing without being paid.|No hace nada sin cobrar.",
+      cun: "Elle voit à travers les yeux de ses corbeaux.|She sees through her crows' eyes.|Ve a través de los ojos de sus cuervos.",
+      hon: "Elle fuit à l'étranger avec l'argent pendant Shibuya.|She flees abroad with the money during Shibuya.|Huye al extranjero con el dinero durante Shibuya.",
+    },
+  },
+  "Naoya Zenin": {
+    x: "8 9 0 6 1 1 4",
+    d: "Héritier arrogant et misogyne du clan Zenin|Arrogant, misogynist heir of the Zenin clan|Heredero arrogante y misógino del clan Zenin",
+    f: {
+      evi: "Il méprise les femmes et les membres faibles du clan.|He despises women and the clan's weaker members.|Desprecia a las mujeres y a los miembros débiles del clan.",
+      spd: "Sa technique de projection lui donne une vitesse fulgurante.|His Projection Sorcery gives him blinding speed.|Su técnica de proyección le da una velocidad fulgurante.",
+      unl: "Maki le tue, puis il revient en fléau.|Maki kills him, then he returns as a curse.|Maki lo mata y luego vuelve como maldición.",
+    },
+  },
+  "Silva Zoldyck": {
+    x: "8 8 7 9 2 2 8",
+    d: "Patriarche de la famille d'assassins Zoldyck|Patriarch of the Zoldyck assassin family|Patriarca de la familia de asesinos Zoldyck",
+    f: {
+      lea: "Il dirige la famille d'assassins la plus redoutée.|He heads the most feared family of assassins.|Dirige la familia de asesinos más temida.",
+      kin: "Il laisse Kirua partir avec Gon.|He lets Killua leave with Gon.|Deja que Killua se vaya con Gon.",
+      str: "Il affronte Chrollo à égalité.|He fights Chrollo on equal terms.|Lucha contra Chrollo de igual a igual.",
+    },
+  },
+  "Uvogin": {
+    x: "2 5 10 1 9 1 2",
+    d: "Membre colossal de la Brigade fantôme d'une force brute|Colossal Phantom Troupe member of brute strength|Miembro colosal de la Brigada Fantasma de fuerza bruta",
+    f: {
+      str: "Il encaisse un tir de bazooka sans broncher.|He takes a bazooka blast without flinching.|Aguanta un bazucazo sin inmutarse.",
+      unl: "Kurapika le tue avec ses chaînes.|Kurapika kills him with his chains.|Kurapika lo mata con sus cadenas.",
+      hon: "Il meurt en refusant de trahir la Brigade.|He dies refusing to betray the Troupe.|Muere negándose a traicionar a la Brigada.",
+    },
+  },
+  "Tonpa": {
+    x: "2 3 1 5 7 1 3",
+    d: "Vétéran de l'examen Hunter qui sabote les débutants|Hunter Exam veteran who sabotages rookies|Veterano del examen de cazador que sabotea a los novatos",
+    f: {
+      evi: "Il offre un jus laxatif aux nouveaux candidats.|He gives new candidates laxative juice.|Ofrece zumo laxante a los nuevos candidatos.",
+      unl: "Il échoue à l'examen depuis plus de trente ans.|He has failed the exam for over thirty years.|Suspende el examen desde hace más de treinta años.",
+      tal: "Il se présente comme un guide amical.|He presents himself as a friendly guide.|Se presenta como un guía amistoso.",
+    },
+  },
+  "Shou Tucker": {
+    x: "2 3 0 3 3 1 7",
+    d: "Alchimiste qui transforme sa fille en chimère|Alchemist who turns his daughter into a chimera|Alquimista que convierte a su hija en quimera",
+    f: {
+      evi: "Il fusionne sa fille Nina et son chien Alexander.|He fuses his daughter Nina with their dog Alexander.|Fusiona a su hija Nina con su perro Alexander.",
+      hon: "Il ment sur sa première chimère parlante.|He lies about his first talking chimera.|Miente sobre su primera quimera parlante.",
+      unl: "Scar le tue peu après.|Scar kills him soon after.|Scar lo mata poco después.",
+    },
+  },
+  "Solf J. Kimblee": {
+    x: "7 9 3 9 4 2 6",
+    d: "Alchimiste écarlate fou d'explosions|Crimson Alchemist obsessed with explosions|Alquimista carmesí obsesionado con las explosiones",
+    f: {
+      evi: "Il transforme les êtres humains en bombes.|He turns people into bombs.|Convierte a las personas en bombas.",
+      hon: "Il reste fidèle à ses propres principes jusqu'au bout.|He stays true to his own principles to the end.|Sigue fiel a sus propios principios hasta el final.",
+      sty: "Il porte un costume blanc impeccable.|He wears an immaculate white suit.|Lleva un traje blanco impecable.",
+    },
+  },
+  "Sloth": {
+    x: "1 1 1 2 0 0 1",
+    d: "Homoncule géant et lent qui creuse un tunnel national|Giant, sluggish homunculus who digs a nationwide tunnel|Homúnculo gigante y lento que excava un túnel nacional",
+    f: {
+      laz: "Il répète que tout est « trop pénible ».|He keeps saying everything is \"such a pain\".|Repite que todo es \"un fastidio\".",
+      spd: "Il est en réalité l'homoncule le plus rapide.|He's actually the fastest homunculus.|En realidad es el homúnculo más rápido.",
+      str: "Il creuse seul le cercle de transmutation du pays.|He digs the country's transmutation circle alone.|Excava él solo el círculo de transmutación del país.",
+    },
+  },
+  "Pieck Finger": {
+    x: "8 4 6 6 5 1 6",
+    d: "Guerrière mahr nonchalante qui porte le Titan Charrette|Laid-back Marleyan warrior holding the Cart Titan|Guerrera marleyana despreocupada que posee el Titán Carguero",
+    f: {
+      laz: "Elle se déplace à quatre pattes même sous forme humaine.|She crawls on all fours even in human form.|Se mueve a cuatro patas incluso en forma humana.",
+      int: "Elle déjoue les plans du Bataillon d'exploration.|She sees through the Survey Corps' plans.|Desbarata los planes de la Legión de Reconocimiento.",
+      kin: "Elle aide finalement à arrêter le Grand Terrassement.|She ends up helping to stop the Rumbling.|Acaba ayudando a detener el Retumbar.",
+    },
+  },
+  "Grisha Jäger": {
+    x: "4 4 4 6 5 6 6",
+    d: "Médecin restaurationniste, père d'Eren et de Zeke|Restorationist doctor, father of Eren and Zeke|Médico restauracionista, padre de Eren y Zeke",
+    f: {
+      evi: "Il dévore la famille royale pour voler le Titan Originel.|He devours the royal family to steal the Founding Titan.|Devora a la familia real para robar el Titán Fundador.",
+      int: "Il laisse les secrets du monde dans sa cave.|He leaves the world's secrets in his basement.|Deja los secretos del mundo en su sótano.",
+      unl: "Eren le dévore après lui avoir transmis son pouvoir.|Eren devours him after he passes on his power.|Eren lo devora tras recibir su poder.",
+    },
+  },
+  "Floch Forster": {
+    x: "3 4 3 8 6 3 6",
+    d: "Soldat fanatique, chef des partisans d'Eren|Fanatical soldier, leader of Eren's followers|Soldado fanático, líder de los partidarios de Eren",
+    f: {
+      lea: "Il dirige les Yeageristes pendant le coup d'État.|He leads the Yeagerists during the coup.|Dirige a los jaegeristas durante el golpe de Estado.",
+      unl: "Il survit seul à la charge suicide contre le Titan Bestial.|He's the lone survivor of the suicide charge against the Beast Titan.|Es el único superviviente de la carga suicida contra el Titán Bestia.",
+      bra: "Il tire sur l'hydravion jusqu'à son dernier souffle.|He fires on the flying boat with his last breath.|Dispara contra el hidroavión hasta su último aliento.",
+    },
+  },
+  "Noriaki Kakyoin": {
+    x: "8 7 8 5 4 3 7",
+    d: "Lycéen calme et méthodique, maître du Hierophant Green|Calm, methodical student and master of Hierophant Green|Estudiante tranquilo y metódico, maestro de Hierophant Green",
+    f: {
+      int: "Il découvre le secret du Stand de Dio avant de mourir.|He uncovers the secret of Dio's Stand before dying.|Descubre el secreto del Stand de Dio antes de morir.",
+      glu: "Il lèche les cerises en les faisant rouler dans sa bouche.|He licks cherries, rolling them around in his mouth.|Lame las cerezas haciéndolas rodar en la boca.",
+      soc: "Il n'avait jamais eu d'ami avant le groupe.|He'd never had a friend before the group.|Nunca había tenido un amigo antes del grupo.",
+    },
+  },
+  "Mohammed Avdol": {
+    x: "5 7 9 7 6 1 7",
+    d: "Diseur de bonne aventure égyptien, maître de Magician's Red|Egyptian fortune-teller, master of Magician's Red|Adivino egipcio, maestro de Magician's Red",
+    f: {
+      str: "Son Stand crache des flammes.|His Stand breathes fire.|Su Stand escupe llamas.",
+      lea: "Il guide le groupe à travers l'Égypte.|He guides the group across Egypt.|Guía al grupo por Egipto.",
+      unl: "Il meurt en protégeant Polnareff et Iggy.|He dies protecting Polnareff and Iggy.|Muere protegiendo a Polnareff e Iggy.",
+    },
+  },
+  "Iggy": {
+    x: "3 2 4 1 2 0 1",
+    d: "Chien boston terrier insolent maître du Stand The Fool|Insolent Boston terrier who wields the Stand The Fool|Perro Boston terrier insolente que usa el Stand The Fool",
+    f: {
+      glu: "Il adore le chewing-gum au café.|He loves coffee-flavored chewing gum.|Le encanta el chicle de café.",
+      tem: "Il mord et arrache les cheveux de Polnareff.|He bites and pulls out Polnareff's hair.|Muerde y arranca el pelo a Polnareff.",
+      bra: "Il se sacrifie pour sauver Polnareff face à Vanilla Ice.|He sacrifices himself to save Polnareff from Vanilla Ice.|Se sacrifica para salvar a Polnareff de Vanilla Ice.",
+    },
+  },
+  "Guido Mista": {
+    x: "6 7 5 6 8 2 3",
+    d: "Tireur superstitieux de l'équipe de Bucciarati|Superstitious gunslinger on Bucciarati's team|Pistolero supersticioso del equipo de Bucciarati",
+    f: {
+      unl: "Il a une peur panique du chiffre quatre.|He's terrified of the number four.|Le aterra el número cuatro.",
+      str: "Ses six petits Stands guident ses balles.|His six tiny Stands steer his bullets.|Sus seis pequeños Stands guían sus balas.",
+      glu: "Il partage sa nourriture avec les Sex Pistols.|He shares his food with the Sex Pistols.|Comparte su comida con los Sex Pistols.",
+    },
+  },
+  "Enrico Pucci": {
+    x: "3 4 2 10 4 1 8",
+    d: "Prêtre fanatique qui veut réécrire l'univers pour Dio|Fanatical priest who wants to rewrite the universe for Dio|Sacerdote fanático que quiere reescribir el universo por Dio",
+    f: {
+      evi: "Il accélère le temps pour recommencer l'univers.|He accelerates time to reset the universe.|Acelera el tiempo para reiniciar el universo.",
+      cun: "Il vole les souvenirs et les Stands sous forme de disques.|He steals memories and Stands as discs.|Roba recuerdos y Stands en forma de discos.",
+      unl: "Emporio le tue à la toute fin.|Emporio kills him at the very end.|Emporio lo mata al final.",
+    },
+  },
+  "Jellal Fernandes": {
+    x: "8 6 4 5 3 9 5",
+    d: "Mage manipulé devenu repenti, amour secret d'Erza|Manipulated mage turned penitent, Erza's secret love|Mago manipulado arrepentido, amor secreto de Erza",
+    f: {
+      evi: "Il construit la tour du Paradis en asservissant ses amis.|He builds the Tower of Heaven by enslaving his friends.|Construye la Torre del Paraíso esclavizando a sus amigos.",
+      rom: "Il aime Erza mais refuse de se rapprocher d'elle.|He loves Erza but refuses to get close to her.|Ama a Erza pero se niega a acercarse a ella.",
+      unl: "Il était possédé par Ultear lors de ses crimes.|He was possessed by Ultear during his crimes.|Estaba poseído por Ultear durante sus crímenes.",
+    },
+  },
+  "Elfman Strauss": {
+    x: "4 4 8 5 8 4 3",
+    d: "Mage colosse qui répète sans cesse « c'est ça, un homme »|Hulking mage who keeps saying \"that's what a man is\"|Mago enorme que repite sin cesar \"eso es ser un hombre\"",
+    f: {
+      tal: "Il ramène tout à ce que doit être un vrai homme.|He relates everything to what a real man should be.|Lo relaciona todo con lo que debe ser un hombre de verdad.",
+      str: "Il absorbe les bras et corps de monstres.|He takes over monsters' arms and bodies.|Absorbe brazos y cuerpos de monstruos.",
+      rom: "Il finit en couple avec Evergreen.|He ends up with Evergreen.|Acaba con Evergreen.",
+    },
+  },
+  "Charle": {
+    x: "8 8 9 5 3 2 9",
+    d: "Exceed blanche et digne, partenaire de Wendy|Dignified white Exceed, Wendy's partner|Exceed blanca y digna, compañera de Wendy",
+    f: {
+      int: "Elle a des visions prophétiques.|She has prophetic visions.|Tiene visiones proféticas.",
+      spd: "Elle vole avec Wendy grâce à ses ailes.|She flies with Wendy using her wings.|Vuela con Wendy con sus alas.",
+      sty: "Elle porte un nœud et soigne ses manières.|She wears a bow and minds her manners.|Lleva un lazo y cuida sus modales.",
+    },
+  },
+  "Kotaro Katsura": {
+    x: "8 6 6 9 7 6 3",
+    d: "Rebelle obstiné toujours poursuivi par le Shinsengumi|Stubborn rebel always chased by the Shinsengumi|Rebelde obstinado siempre perseguido por el Shinsengumi",
+    f: {
+      tal: "Il répète « Ce n'est pas Zura, c'est Katsura ! ».|He keeps saying \"It's not Zura, it's Katsura!\".|Repite \"¡No es Zura, es Katsura!\".",
+      cun: "Il enchaîne les déguisements absurdes.|He piles on absurd disguises.|Encadena disfraces absurdos.",
+      lea: "Il dirige le mouvement Joi contre les Amanto.|He leads the Joui movement against the Amanto.|Dirige el movimiento Joui contra los Amanto.",
+    },
+  },
+  "Sadaharu": {
+    x: "8 2 9 3 7 1 1",
+    d: "Chien géant qui mord la tête de Gintoki|Giant dog who bites Gintoki's head|Perro gigante que muerde la cabeza de Gintoki",
+    f: {
+      glu: "Il dévore d'énormes quantités de nourriture.|He devours huge amounts of food.|Devora enormes cantidades de comida.",
+      str: "Il est un ancien chien gardien des lignes de dragon.|He was once a guardian dog of the dragon veins.|Fue un perro guardián de las líneas de dragón.",
+      kin: "Il est très attaché à Kagura.|He's very attached to Kagura.|Está muy unido a Kagura.",
+    },
+  },
+  "Kikyo": {
+    x: "9 6 10 6 2 7 8",
+    d: "Prêtresse ressuscitée, ancien amour d'Inuyasha|Resurrected priestess and Inuyasha's former love|Sacerdotisa resucitada, antiguo amor de Inuyasha",
+    f: {
+      unl: "Naraku la trompe et la pousse à sceller Inuyasha.|Naraku tricks her into sealing Inuyasha.|Naraku la engaña para que selle a Inuyasha.",
+      rom: "Elle aime toujours Inuyasha après sa mort.|She still loves Inuyasha after her death.|Sigue amando a Inuyasha tras su muerte.",
+      int: "Elle garde le joyau de Quatre Âmes.|She guards the Shikon Jewel.|Custodia la Perla de Cuatro Almas.",
+    },
+  },
+  "Teru Mikami": {
+    x: "6 7 6 5 1 1 10",
+    d: "Procureur fanatique qui écrit des noms pour Kira|Fanatical prosecutor who writes names for Kira|Fiscal fanático que escribe nombres para Kira",
+    f: {
+      org: "Il suit une routine stricte à la minute près.|He follows a strict routine to the minute.|Sigue una rutina estricta al minuto.",
+      tal: "Il crie « Delete ! » en écrivant chaque nom.|He shouts \"Delete!\" as he writes each name.|Grita \"¡Delete!\" al escribir cada nombre.",
+      unl: "Near remplace son cahier par un faux.|Near swaps his notebook for a fake.|Near cambia su cuaderno por uno falso.",
+    },
+  },
+  "Franky Franklin": {
+    x: "3 4 5 2 8 7 3",
+    d: "Informateur bavard et malchanceux en amour, ami de Loid|Chatty informant unlucky in love, Loid's friend|Informante charlatán y desafortunado en el amor, amigo de Loid",
+    f: {
+      rom: "Il se fait rejeter par toutes les femmes qu'il courtise.|He's turned down by every woman he courts.|Lo rechazan todas las mujeres a las que corteja.",
+      int: "Il fournit gadgets et informations à Loid.|He supplies Loid with gadgets and information.|Proporciona a Loid gadgets e información.",
+      sty: "Il a une coiffure frisée en bataille.|He has wild, curly hair.|Tiene el pelo rizado y alborotado.",
+    },
+  },
+  "Yuri Briar": {
+    x: "7 6 7 7 4 5 7",
+    d: "Agent de la police secrète obsédé par sa grande sœur Yor|Secret police officer obsessed with his big sister Yor|Agente de la policía secreta obsesionado con su hermana Yor",
+    f: {
+      kin: "Il adore sa sœur au point de pleurer pour elle.|He adores his sister to the point of crying over her.|Adora a su hermana hasta el punto de llorar por ella.",
+      hon: "Il cache à Yor qu'il travaille pour la police secrète.|He hides from Yor that he works for the secret police.|Oculta a Yor que trabaja para la policía secreta.",
+      tem: "Il déteste Loid, qu'il soupçonne d'être un espion.|He hates Loid, whom he suspects of being a spy.|Odia a Loid, al que sospecha que es un espía.",
+    },
+  },
 };

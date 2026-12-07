@@ -3223,4 +3223,535 @@ module.exports = {
       unl: "Il est écrasé par un menhir.|He's crushed by a standing stone.|Lo aplasta un menhir.",
     },
   },
+  "Tahiti Mel": {
+    x: "4 6 3 5 5 1 5",
+    d: "Acolyte de Krusty à l'os dans les cheveux, au ton pompeux|Krusty's sidekick with a bone in his hair and a pompous tone|Ayudante de Krusty con un hueso en el pelo y tono pomposo",
+    f: {
+      sty: "Il porte un os planté dans sa coiffure verte.|He wears a bone stuck in his green hair.|Lleva un hueso clavado en su pelo verde.",
+      tal: "Il s'exprime avec emphase et grands mots.|He speaks grandly, with fancy words.|Se expresa con grandilocuencia y palabras rebuscadas.",
+      unl: "Il est l'éternel faire-valoir humilié de Krusty.|He's Krusty's eternally humiliated stooge.|Es el eterno comparsa humillado de Krusty.",
+    },
+  },
+  "L'Homme abeille": {
+    x: "3 6 6 2 8 3 3",
+    d: "Comédien mexicain déguisé en abeille dans une émission loufoque|Mexican comedian in a bee costume on a zany TV show|Cómico mexicano disfrazado de abeja en un programa disparatado",
+    f: {
+      unl: "Il enchaîne les catastrophes et s'écrie « Ay, ay, ay ! ».|He suffers mishap after mishap, crying \"Ay, ay, ay!\".|Sufre desgracia tras desgracia gritando \"¡Ay, ay, ay!\".",
+      sty: "Il ne quitte jamais son costume d'abeille.|He never takes off his bee costume.|Nunca se quita el disfraz de abeja.",
+      hum: "Il est une parodie du Chapulín Colorado.|He's a parody of El Chapulín Colorado.|Es una parodia del Chapulín Colorado.",
+    },
+  },
+  "Jimbo Jones": {
+    x: "4 7 2 3 6 1 2",
+    d: "Caïd de l'école de Springfield au bonnet violet|Springfield school bully in a purple beanie|Matón de la escuela de Springfield con gorro morado",
+    f: {
+      evi: "Il rackette les plus petits avec Kearney et Dolph.|He shakes down younger kids with Kearney and Dolph.|Extorsiona a los pequeños con Kearney y Dolph.",
+      sty: "Il porte un bonnet violet et un t-shirt à tête de mort.|He wears a purple beanie and a skull T-shirt.|Lleva un gorro morado y una camiseta de calavera.",
+      rom: "Il sort brièvement avec Lisa.|He briefly dates Lisa.|Sale brevemente con Lisa.",
+    },
+  },
+  "Hans Taupeman": {
+    x: "0 2 7 1 3 1 3",
+    d: "Vieillard fragile victime de toutes les catastrophes de Springfield|Frail old man who suffers every Springfield disaster|Anciano frágil víctima de todas las catástrofes de Springfield",
+    f: {
+      unl: "Il est écrasé, brûlé ou électrocuté dans de nombreux épisodes.|He's crushed, burned or electrocuted in many episodes.|Lo aplastan, queman o electrocutan en muchos episodios.",
+      tal: "Il raconte des souvenirs à voix chevrotante.|He shares memories in a quavering voice.|Cuenta recuerdos con voz temblorosa.",
+      hum: "Il réalise le court film « Man Getting Hit by Football ».|He makes the short film \"Man Getting Hit by Football\".|Rueda el corto \"Hombre recibiendo un pelotazo\".",
+    },
+  },
+  "Rainier Wolfcastle": {
+    x: "7 6 5 6 4 6 6",
+    d: "Star autrichienne de films d'action, interprète de McBain|Austrian action-movie star who plays McBain|Estrella austriaca del cine de acción, intérprete de McBain",
+    f: {
+      str: "Il joue le héros musclé McBain.|He plays the muscle-bound hero McBain.|Interpreta al musculoso héroe McBain.",
+      tal: "Son accent caricature celui d'Arnold Schwarzenegger.|His accent parodies Arnold Schwarzenegger's.|Su acento parodia el de Arnold Schwarzenegger.",
+      ric: "Il vit dans le luxe à Springfield.|He lives in luxury in Springfield.|Vive con lujo en Springfield.",
+    },
+  },
+  "Frank Grimes": {
+    x: "3 3 10 2 2 1 9",
+    d: "Employé travailleur rendu fou par la réussite d'Homer|Hard-working employee driven mad by Homer's success|Empleado trabajador enloquecido por el éxito de Homer",
+    f: {
+      tem: "Il déteste Homer, qu'il juge incompétent.|He hates Homer, whom he finds incompetent.|Odia a Homer, al que considera incompetente.",
+      unl: "Il a grandi sans parents et a enchaîné les malheurs.|He grew up without parents and suffered misfortune after misfortune.|Creció sin padres y sufrió una desgracia tras otra.",
+      int: "Il a obtenu un diplôme de physique nucléaire par correspondance.|He earned a nuclear physics degree by correspondence.|Obtuvo un título de física nuclear por correspondencia.",
+    },
+  },
+  "Révérend Lovejoy": {
+    x: "4 6 4 4 3 2 5",
+    d: "Pasteur blasé de Springfield aux sermons soporifiques|Jaded Springfield minister with sleep-inducing sermons|Pastor hastiado de Springfield con sermones soporíferos",
+    f: {
+      laz: "Il évite de s'occuper des problèmes de Ned Flanders.|He avoids dealing with Ned Flanders's problems.|Evita ocuparse de los problemas de Ned Flanders.",
+      tal: "Ses sermons endorment la congrégation.|His sermons put the congregation to sleep.|Sus sermones duermen a los feligreses.",
+      kin: "Il aime son train électrique plus que ses fidèles.|He loves his model train more than his flock.|Quiere más a su tren eléctrico que a sus fieles.",
+    },
+  },
+  "Helen Lovejoy": {
+    x: "4 6 2 4 7 2 5",
+    d: "Femme du pasteur et commère de Springfield|Minister's wife and Springfield gossip|Esposa del pastor y cotilla de Springfield",
+    f: {
+      tal: "Elle crie « Mais pensez donc aux enfants ! ».|She cries \"Won't somebody please think of the children!\".|Grita \"¡Que alguien piense en los niños!\".",
+      hon: "Elle répand des ragots sur les Simpson.|She spreads gossip about the Simpsons.|Difunde chismes sobre los Simpson.",
+      soc: "Elle se mêle de toutes les affaires de la ville.|She meddles in all the town's affairs.|Se mete en todos los asuntos del pueblo.",
+    },
+  },
+  "Mona Simpson": {
+    x: "6 5 7 6 4 5 4",
+    d: "Mère militante et fugitive d'Homer|Homer's activist, fugitive mother|Madre activista y fugitiva de Homer",
+    f: {
+      bra: "Elle sabote le laboratoire biologique de M. Burns.|She sabotages Mr. Burns's germ warfare lab.|Sabotea el laboratorio biológico del Sr. Burns.",
+      unl: "Elle vit en cavale loin de sa famille pendant des années.|She lives on the run, away from her family for years.|Vive huyendo, lejos de su familia, durante años.",
+      kin: "Elle aime profondément Homer malgré son absence.|She deeply loves Homer despite her absence.|Quiere profundamente a Homer pese a su ausencia.",
+    },
+  },
+  "Herb Powell": {
+    x: "4 6 6 7 4 3 5",
+    d: "Demi-frère d'Homer, magnat ruiné puis renfloué|Homer's half-brother, a tycoon ruined then back on his feet|Medio hermano de Homer, magnate arruinado y luego recuperado",
+    f: {
+      unl: "Homer le ruine en concevant une voiture catastrophique.|Homer ruins him by designing a disastrous car.|Homer lo arruina diseñando un coche desastroso.",
+      int: "Il invente un traducteur pour bébés.|He invents a baby translator.|Inventa un traductor de bebés.",
+      ric: "Il dirige une grande entreprise automobile.|He runs a big car company.|Dirige una gran empresa automovilística.",
+    },
+  },
+  "Disco Stu": {
+    x: "3 10 5 2 7 2 1",
+    d: "Fêtard nostalgique des années disco|Partygoer nostalgic for the disco era|Fiestero nostálgico de la época disco",
+    f: {
+      sty: "Il porte un costume disco et des cheveux bouffants.|He wears a disco suit and puffy hair.|Lleva traje disco y el pelo cardado.",
+      tal: "Il parle de lui à la troisième personne.|He talks about himself in the third person.|Habla de sí mismo en tercera persona.",
+      soc: "Il ne vit que pour danser.|He lives only to dance.|Solo vive para bailar.",
+    },
+  },
+  "Uter": {
+    x: "5 4 5 2 4 1 2",
+    d: "Élève d'échange allemand obsédé par les sucreries|German exchange student obsessed with sweets|Estudiante de intercambio alemán obsesionado con los dulces",
+    f: {
+      glu: "Il a toujours du chocolat ou des bonbons à la main.|He always has chocolate or candy in hand.|Siempre lleva chocolate o caramelos en la mano.",
+      unl: "Il est souvent la cible des moqueries des autres élèves.|He's often teased by the other kids.|Los otros niños se burlan de él a menudo.",
+      sty: "Il porte une culotte de peau bavaroise.|He wears Bavarian lederhosen.|Lleva pantalones de cuero bávaros.",
+    },
+  },
+  "Le Singe maléfique": {
+    x: "1 1 1 7 1 1 2",
+    d: "Singe menaçant caché dans le placard de Chris|Menacing monkey hiding in Chris's closet|Mono amenazante escondido en el armario de Chris",
+    f: {
+      scr: "Il pointe Chris du doigt d'un air menaçant.|He points menacingly at Chris.|Señala a Chris con aire amenazante.",
+      unl: "Il traverse une crise personnelle après une rupture.|He goes through a personal crisis after a breakup.|Pasa una crisis personal tras una ruptura.",
+      tal: "Il ne dit presque jamais rien.|He almost never says anything.|Casi nunca dice nada.",
+    },
+  },
+  "Carter Pewterschmidt": {
+    x: "2 7 1 8 3 1 8",
+    d: "Milliardaire méprisant, père de Lois et ennemi de Peter|Contemptuous billionaire, Lois's father and Peter's enemy|Multimillonario despectivo, padre de Lois y enemigo de Peter",
+    f: {
+      ric: "Il est l'un des hommes les plus riches de Rhode Island.|He's one of the richest men in Rhode Island.|Es uno de los hombres más ricos de Rhode Island.",
+      tem: "Il méprise Peter et le traite d'imbécile.|He despises Peter and calls him an idiot.|Desprecia a Peter y lo llama idiota.",
+      evi: "Il se moque des pauvres et exploite ses employés.|He mocks the poor and exploits his employees.|Se burla de los pobres y explota a sus empleados.",
+    },
+  },
+  "Bonnie Swanson": {
+    x: "6 4 6 3 3 5 4",
+    d: "Femme de Joe Swanson, longtemps enceinte|Joe Swanson's wife, pregnant for years|Esposa de Joe Swanson, embarazada durante años",
+    f: {
+      unl: "Elle reste enceinte pendant plusieurs saisons.|She stays pregnant for several seasons.|Sigue embarazada durante varias temporadas.",
+      soc: "Elle participe aux soirées entre voisins.|She takes part in the neighbors' parties.|Participa en las fiestas entre vecinos.",
+      rom: "Quagmire la courtise ouvertement.|Quagmire openly hits on her.|Quagmire la corteja abiertamente.",
+    },
+  },
+  "Abradolf Lincler": {
+    x: "2 4 6 5 2 3 3",
+    d: "Hybride génétique de Lincoln et Hitler créé par Rick|Genetic hybrid of Lincoln and Hitler created by Rick|Híbrido genético de Lincoln y Hitler creado por Rick",
+    f: {
+      unl: "Il est tiraillé entre deux personnalités opposées.|He's torn between two opposite personalities.|Está dividido entre dos personalidades opuestas.",
+      bra: "Il se sacrifie pour sauver Morty.|He sacrifices himself to save Morty.|Se sacrifica para salvar a Morty.",
+      tem: "Il en veut à Rick de l'avoir créé.|He resents Rick for creating him.|Le guarda rencor a Rick por haberlo creado.",
+    },
+  },
+  "M. Goldenfold": {
+    x: "3 3 4 2 4 3 3",
+    d: "Professeur de maths de Morty, souvent piégé par Rick|Morty's math teacher, often caught in Rick's schemes|Profesor de matemáticas de Morty, a menudo atrapado en los planes de Rick",
+    f: {
+      unl: "Il se retrouve piégé dans les rêves et les aventures de Rick.|He gets trapped in Rick's dreams and adventures.|Queda atrapado en los sueños y aventuras de Rick.",
+      clu: "Il perd souvent le contrôle de sa classe.|He often loses control of his class.|A menudo pierde el control de su clase.",
+      int: "Il enseigne les mathématiques au lycée.|He teaches math at the high school.|Enseña matemáticas en el instituto.",
+    },
+  },
+  "Morbo": {
+    x: "2 7 3 9 2 0 6",
+    d: "Présentateur extraterrestre qui annonce la fin de l'humanité|Alien news anchor who predicts humanity's doom|Presentador extraterrestre que anuncia el fin de la humanidad",
+    f: {
+      evi: "Il annonce en direct que son peuple anéantira la Terre.|He announces on air that his people will destroy Earth.|Anuncia en directo que su pueblo destruirá la Tierra.",
+      tal: "Il présente le journal télévisé avec Linda.|He anchors the TV news with Linda.|Presenta el telediario con Linda.",
+      tem: "Il méprise ouvertement les humains.|He openly despises humans.|Desprecia abiertamente a los humanos.",
+    },
+  },
+  "Le Père Noël robot": {
+    x: "2 6 0 4 5 2 7",
+    d: "Père Noël robot détraqué qui juge tout le monde méchant|Malfunctioning robot Santa who judges everyone naughty|Papá Noel robot averiado que juzga malo a todo el mundo",
+    f: {
+      evi: "Il juge tout le monde méchant à cause d'une erreur de programmation.|A programming error makes him find everyone naughty.|Un error de programación le hace ver malo a todo el mundo.",
+      scr: "Il terrorise la Terre chaque 25 décembre.|He terrorizes Earth every December 25.|Aterroriza la Tierra cada 25 de diciembre.",
+      str: "Il est armé de missiles et de mitrailleuses.|He's armed with missiles and machine guns.|Está armado con misiles y ametralladoras.",
+    },
+  },
+  "Elzar": {
+    x: "6 7 4 6 9 2 6",
+    d: "Chef cuisinier à quatre bras qui crie « Bam ! »|Four-armed celebrity chef who shouts \"Bam!\"|Chef de cocina de cuatro brazos que grita \"¡Bam!\"",
+    f: {
+      glu: "Il cuisine des plats extraterrestres dans son restaurant.|He cooks alien dishes in his restaurant.|Cocina platos alienígenas en su restaurante.",
+      tal: "Il ponctue ses recettes de « Bam ! ».|He punctuates his recipes with \"Bam!\".|Acompaña sus recetas con \"¡Bam!\".",
+      soc: "Il anime une émission de cuisine.|He hosts a cooking show.|Presenta un programa de cocina.",
+    },
+  },
+  "La Tête de Nixon": {
+    x: "1 3 1 8 5 1 3",
+    d: "Tête de Richard Nixon conservée en bocal, devenue président de la Terre|Richard Nixon's head in a jar, who becomes Earth's president|Cabeza de Richard Nixon en un frasco, convertida en presidente de la Tierra",
+    f: {
+      lea: "Il est élu président de la Terre en volant un corps de robot.|He's elected president of Earth after stealing a robot body.|Es elegido presidente de la Tierra robando un cuerpo de robot.",
+      hon: "Il manipule les élections.|He rigs elections.|Amaña elecciones.",
+      tal: "Il pousse des cris comme « Aroo ! ».|He makes noises like \"Aroo!\".|Hace ruidos como \"¡Aroo!\".",
+    },
+  },
+  "Hédonismbot": {
+    x: "3 5 4 1 10 9 1",
+    d: "Robot décadent qui ne vit que pour les plaisirs|Decadent robot who lives only for pleasure|Robot decadente que solo vive para el placer",
+    f: {
+      laz: "Il passe sa vie allongé à se faire nourrir.|He spends his life lying down being fed.|Pasa la vida tumbado mientras le dan de comer.",
+      glu: "Il se gave de raisins et de friandises.|He gorges on grapes and treats.|Se atiborra de uvas y golosinas.",
+      sty: "Il ressemble à une statue romaine dorée.|He looks like a golden Roman statue.|Parece una estatua romana dorada.",
+    },
+  },
+  "Luanne Platter": {
+    x: "8 7 6 2 6 5 2",
+    d: "Nièce naïve et pétillante de Hank, coiffeuse en herbe|Hank's naive, bubbly niece and aspiring hairdresser|Sobrina ingenua y alegre de Hank, aspirante a peluquera",
+    f: {
+      tal: "Elle crée un spectacle de marionnettes religieux.|She creates a religious puppet show.|Crea un espectáculo religioso de marionetas.",
+      unl: "Elle vit chez les Hill après les ennuis de ses parents.|She lives with the Hills after her parents' troubles.|Vive con los Hill tras los problemas de sus padres.",
+      rom: "Elle épouse Lucky Kleinschmidt.|She marries Lucky Kleinschmidt.|Se casa con Lucky Kleinschmidt.",
+    },
+  },
+  "Kahn Souphanousinphone": {
+    x: "4 7 6 4 2 1 8",
+    d: "Voisin laotien snob et ambitieux des Hill|The Hills' snobbish, ambitious Laotian neighbor|Vecino laosiano esnob y ambicioso de los Hill",
+    f: {
+      tem: "Il traite ses voisins de « péquenauds ».|He calls his neighbors \"rednecks\".|Llama \"paletos\" a sus vecinos.",
+      ric: "Il cherche sans cesse à grimper dans l'échelle sociale.|He's always trying to climb the social ladder.|Siempre intenta ascender socialmente.",
+      int: "Il travaille comme ingénieur.|He works as an engineer.|Trabaja como ingeniero.",
+    },
+  },
+  "Cotton Hill": {
+    x: "1 3 2 4 2 3 6",
+    d: "Père de Hank, vétéran colérique qui a perdu ses tibias|Hank's father, a hot-tempered veteran who lost his shins|Padre de Hank, veterano colérico que perdió las espinillas",
+    f: {
+      tem: "Il crie et rabaisse tout le monde.|He yells at and belittles everyone.|Grita y menosprecia a todo el mundo.",
+      tal: "Il se vante sans arrêt de ses exploits de guerre.|He constantly brags about his war exploits.|Presume sin parar de sus hazañas bélicas.",
+      unl: "Ses tibias ont été arrachés pendant la Seconde Guerre mondiale.|His shins were blown off in World War II.|Perdió las espinillas en la Segunda Guerra Mundial.",
+    },
+  },
+  "Teddy (Bob's Burgers)": {
+    x: "3 2 9 2 7 3 4",
+    d: "Client fidèle et bricoleur, meilleur ami autoproclamé de Bob|Loyal regular and handyman, Bob's self-appointed best friend|Cliente fiel y manitas, autoproclamado mejor amigo de Bob",
+    f: {
+      kin: "Il vient manger au restaurant presque tous les jours.|He eats at the restaurant almost every day.|Come en el restaurante casi todos los días.",
+      tal: "Il parle beaucoup et raconte sa vie.|He talks a lot and overshares.|Habla mucho y cuenta su vida.",
+      unl: "Il se sent souvent seul depuis son divorce.|He often feels lonely since his divorce.|A menudo se siente solo desde su divorcio.",
+    },
+  },
+  "Hugo Habercore": {
+    x: "2 3 3 8 2 1 7",
+    d: "Inspecteur sanitaire rancunier, ex-fiancé de Linda|Vengeful health inspector, Linda's ex-fiancé|Inspector de sanidad rencoroso, exprometido de Linda",
+    f: {
+      tem: "Il en veut à Bob de lui avoir pris Linda.|He resents Bob for taking Linda from him.|Le guarda rencor a Bob por quitarle a Linda.",
+      evi: "Il cherche toujours un prétexte pour fermer le restaurant.|He's always looking for an excuse to shut the restaurant.|Siempre busca una excusa para cerrar el restaurante.",
+      org: "Il applique le règlement à la lettre.|He enforces the rules to the letter.|Aplica las normas al pie de la letra.",
+    },
+  },
+  "Jeff Fischer": {
+    x: "5 3 3 3 8 6 1",
+    d: "Mari stoner et naïf de Hayley|Hayley's naive stoner husband|Marido fumeta e ingenuo de Hayley",
+    f: {
+      laz: "Il passe son temps à ne rien faire.|He spends his time doing nothing.|Pasa el tiempo sin hacer nada.",
+      unl: "Roger l'envoie dans l'espace par accident.|Roger accidentally sends him into space.|Roger lo envía al espacio por accidente.",
+      rom: "Il est fou amoureux de Hayley.|He's madly in love with Hayley.|Está locamente enamorado de Hayley.",
+    },
+  },
+  "Avery Bullock": {
+    x: "3 7 3 8 6 3 5",
+    d: "Directeur excentrique de la CIA et patron de Stan|Eccentric CIA director and Stan's boss|Director excéntrico de la CIA y jefe de Stan",
+    f: {
+      lea: "Il dirige la CIA de Langley Falls.|He runs the CIA in Langley Falls.|Dirige la CIA de Langley Falls.",
+      tal: "Il raconte des anecdotes bizarres avec sa voix grave.|He tells bizarre stories in his deep voice.|Cuenta anécdotas extrañas con su voz grave.",
+      cun: "Il manipule Stan pour ses missions secrètes.|He manipulates Stan for secret missions.|Manipula a Stan para sus misiones secretas.",
+    },
+  },
+  "Zurg": {
+    x: "3 6 2 9 4 1 6",
+    d: "Empereur maléfique ennemi juré de Buzz l'Éclair|Evil emperor and Buzz Lightyear's archenemy|Emperador malvado archienemigo de Buzz Lightyear",
+    f: {
+      evi: "Il veut détruire Buzz et dominer la galaxie.|He wants to destroy Buzz and rule the galaxy.|Quiere destruir a Buzz y dominar la galaxia.",
+      hum: "Il révèle à Buzz « Je suis ton père ».|He reveals to Buzz \"I am your father\".|Le revela a Buzz \"Yo soy tu padre\".",
+      str: "Il est armé d'un canon à ions.|He's armed with an ion blaster.|Va armado con un cañón de iones.",
+    },
+  },
+  "Papi Pépite": {
+    x: "5 3 1 6 2 0 6",
+    d: "Prospecteur en boîte qui veut finir dans un musée|Boxed prospector toy who wants to end up in a museum|Juguete buscador de oro en su caja que quiere acabar en un museo",
+    f: {
+      cun: "Il fait semblant d'être gentil pour piéger Woody.|He pretends to be kind to trap Woody.|Finge ser amable para atrapar a Woody.",
+      unl: "Il n'a jamais été vendu et est resté dans sa boîte.|He was never sold and stayed in his box.|Nunca lo vendieron y se quedó en su caja.",
+      tem: "Il déteste les jouets de l'espace comme Buzz.|He hates space toys like Buzz.|Odia a los juguetes espaciales como Buzz.",
+    },
+  },
+  "Siffli": {
+    x: "4 4 8 2 4 3 3",
+    d: "Pingouin en caoutchouc dont le sifflet est cassé|Rubber penguin with a broken squeaker|Pingüino de goma con el silbato roto",
+    f: {
+      unl: "Il reste oublié sur une étagère avec son sifflet cassé.|He's left forgotten on a shelf with a broken squeaker.|Lo dejan olvidado en una estantería con el silbato roto.",
+      tal: "Une fois réparé, il chante « You've Got a Friend in Me ».|Once fixed, he sings \"You've Got a Friend in Me\".|Una vez arreglado, canta \"Hay un amigo en mí\".",
+      kin: "Il est doux et attachant.|He's gentle and endearing.|Es dulce y entrañable.",
+    },
+  },
+  "Ken (Toy Story)": {
+    x: "8 10 4 4 9 8 3",
+    d: "Poupée vaniteuse obsédée par sa garde-robe|Vain doll obsessed with his wardrobe|Muñeco vanidoso obsesionado con su vestuario",
+    f: {
+      sty: "Il organise un défilé de ses tenues pour Barbie.|He puts on a fashion show of his outfits for Barbie.|Hace un desfile de su ropa para Barbie.",
+      rom: "Il tombe amoureux de Barbie au premier regard.|He falls for Barbie at first sight.|Se enamora de Barbie a primera vista.",
+      hon: "Il travaille d'abord pour Lotso avant de changer de camp.|He works for Lotso at first before switching sides.|Primero trabaja para Lotso antes de cambiar de bando.",
+    },
+  },
+  "Trixie (Toy Story)": {
+    x: "6 3 8 3 6 4 4",
+    d: "Tricératops en plastique passionnée de jeux vidéo|Plastic triceratops who loves video games|Triceratops de plástico apasionada por los videojuegos",
+    f: {
+      tal: "Elle joue en ligne sur l'ordinateur de Bonnie.|She plays online on Bonnie's computer.|Juega en línea en el ordenador de Bonnie.",
+      kin: "Elle accueille chaleureusement les jouets d'Andy.|She warmly welcomes Andy's toys.|Recibe con cariño a los juguetes de Andy.",
+      int: "Elle connaît bien la technologie.|She's tech-savvy.|Sabe mucho de tecnología.",
+    },
+  },
+  "Bonnie Anderson": {
+    x: "6 4 9 2 7 2 3",
+    d: "Fillette imaginative qui hérite des jouets d'Andy|Imaginative little girl who inherits Andy's toys|Niña imaginativa que hereda los juguetes de Andy",
+    f: {
+      int: "Elle invente des histoires élaborées avec ses jouets.|She invents elaborate stories with her toys.|Inventa historias elaboradas con sus juguetes.",
+      tal: "Elle fabrique Forky avec une fourchette en plastique.|She makes Forky out of a plastic spork.|Fabrica a Forky con un tenedor de plástico.",
+      kin: "Elle prend grand soin de ses jouets.|She takes great care of her toys.|Cuida mucho sus juguetes.",
+    },
+  },
+  "Andy Davis": {
+    x: "6 4 9 3 7 2 5",
+    d: "Garçon propriétaire de Woody et Buzz|Boy who owns Woody and Buzz|Niño dueño de Woody y Buzz",
+    f: {
+      kin: "Il donne ses jouets à Bonnie avant de partir à l'université.|He gives his toys to Bonnie before leaving for college.|Regala sus juguetes a Bonnie antes de irse a la universidad.",
+      sty: "Il écrit son nom sous les bottes de Woody.|He writes his name on the sole of Woody's boot.|Escribe su nombre en la suela de la bota de Woody.",
+      int: "Il invente des aventures de western avec ses jouets.|He makes up Western adventures with his toys.|Inventa aventuras del Oeste con sus juguetes.",
+    },
+  },
+  "Ducky et Bunny": {
+    x: "4 4 3 3 9 1 1",
+    d: "Duo de peluches de fête foraine à l'humour provocateur|Carnival plush duo with cheeky humor|Dúo de peluches de feria con humor provocador",
+    f: {
+      hum: "Ils imaginent des plans d'attaque absurdes contre les humains.|They imagine absurd attack plans against humans.|Imaginan planes de ataque absurdos contra los humanos.",
+      unl: "Ils attendent depuis longtemps d'être gagnés à la foire.|They've long waited to be won at the carnival.|Llevan mucho tiempo esperando que alguien los gane en la feria.",
+      kin: "Ils sont inséparables.|They're inseparable.|Son inseparables.",
+    },
+  },
+  "Madame Patate": {
+    x: "5 7 8 6 6 7 6",
+    d: "Épouse attentionnée de Monsieur Patate|Monsieur Patate's caring wife|Atenta esposa del Señor Cara de Papa",
+    f: {
+      int: "Elle voit à distance grâce à son œil perdu chez Andy.|She sees remotely through her eye lost at Andy's house.|Ve a distancia gracias al ojo que perdió en casa de Andy.",
+      rom: "Elle est tendrement mariée à Monsieur Patate.|She's lovingly married to Monsieur Patate.|Está tiernamente casada con el Señor Cara de Papa.",
+      kin: "Elle prend soin des Petits Hommes verts adoptés.|She cares for the adopted Little Green Men.|Cuida de los Marcianitos adoptados.",
+    },
+  },
+  "Zhen": {
+    x: "7 5 4 6 5 3 4",
+    d: "Renarde voleuse et rusée qui fait équipe avec Po|Cunning fox thief who teams up with Po|Zorra ladrona y astuta que se une a Po",
+    f: {
+      cun: "Elle vole et trompe avec habileté.|She steals and deceives skillfully.|Roba y engaña con habilidad.",
+      hon: "Elle trahit d'abord Po pour le Caméléon.|She first betrays Po for the Chameleon.|Primero traiciona a Po por la Camaleona.",
+      lea: "Elle devient l'élève de Po, futur Guerrier Dragon.|She becomes Po's student, the next Dragon Warrior.|Se convierte en alumna de Po y futura Guerrera Dragón.",
+    },
+  },
+  "Capitaine Chantel Dubois": {
+    x: "2 2 8 8 2 1 2",
+    d: "Agente de contrôle animalier implacable qui traque Alex|Relentless animal control officer hunting Alex|Implacable agente de control animal que persigue a Alex",
+    f: {
+      tal: "Elle chante « Non, je ne regrette rien » en pleine traque.|She sings \"Non, je ne regrette rien\" mid-hunt.|Canta \"Non, je ne regrette rien\" en plena persecución.",
+      str: "Elle se relève de toutes les chutes et blessures.|She bounces back from every fall and injury.|Se recupera de todas las caídas y heridas.",
+      evi: "Elle veut accrocher la tête d'Alex à son mur.|She wants to mount Alex's head on her wall.|Quiere colgar la cabeza de Alex en su pared.",
+    },
+  },
+  "Vitaly": {
+    x: "3 4 7 8 2 2 9",
+    d: "Tigre russe du cirque, ancien champion des sauts dans les cerceaux|Russian circus tiger, former hoop-jumping champion|Tigre ruso del circo, antiguo campeón de saltos por aros",
+    f: {
+      unl: "Il se brûle la fourrure lors d'un saut raté.|He burns his fur in a failed jump.|Se quema el pelaje en un salto fallido.",
+      bra: "Il reprend confiance et saute à travers un anneau minuscule.|He regains confidence and leaps through a tiny ring.|Recupera la confianza y salta por un aro diminuto.",
+      tem: "Il est d'abord froid et méfiant envers les nouveaux.|He's cold and distrustful toward newcomers at first.|Al principio es frío y desconfiado con los nuevos.",
+    },
+  },
+  "Gia": {
+    x: "8 7 5 6 7 7 5",
+    d: "Jaguar italienne trapéziste du cirque|Italian jaguar trapeze artist of the circus|Jaguar italiana trapecista del circo",
+    f: {
+      tal: "Elle est une trapéziste douée.|She's a gifted trapeze artist.|Es una trapecista talentosa.",
+      rom: "Elle tombe amoureuse d'Alex.|She falls in love with Alex.|Se enamora de Alex.",
+      soc: "Elle accueille les nouveaux avec enthousiasme.|She welcomes newcomers enthusiastically.|Recibe a los recién llegados con entusiasmo.",
+    },
+  },
+  "Grimmel": {
+    x: "4 7 1 6 2 0 8",
+    d: "Chasseur de dragons impitoyable qui a exterminé les Furies nocturnes|Ruthless dragon hunter who wiped out the Night Furies|Implacable cazador de dragones que exterminó a los Furia Nocturna",
+    f: {
+      evi: "Il se vante d'avoir tué toutes les Furies nocturnes sauf Krokmou.|He brags about killing every Night Fury but Toothless.|Presume de haber matado a todos los Furia Nocturna menos a Desdentado.",
+      cun: "Il utilise la Furie éclair comme appât.|He uses the Light Fury as bait.|Usa a la Furia Luminosa como cebo.",
+      unl: "Il chute dans le vide lors de son dernier combat.|He falls to his death in his final fight.|Cae al vacío en su último combate.",
+    },
+  },
+  "Dru": {
+    x: "8 9 3 4 10 7 1",
+    d: "Frère jumeau blond et riche de Gru|Gru's rich, blond twin brother|Hermano gemelo rubio y rico de Gru",
+    f: {
+      ric: "Il hérite de la fortune de leur père.|He inherits their father's fortune.|Hereda la fortuna de su padre.",
+      unl: "Il rêve d'être un méchant mais n'y arrive pas.|He dreams of being a villain but isn't any good at it.|Sueña con ser villano pero no lo consigue.",
+      sty: "Il a une chevelure blonde abondante.|He has a full head of blond hair.|Tiene una abundante melena rubia.",
+    },
+  },
+  "Maxime Le Mal": {
+    x: "6 8 3 9 3 3 6",
+    d: "Méchant français à l'allure de cafard, ancien camarade de Gru|French cockroach-like villain, Gru's old classmate|Villano francés con aspecto de cucaracha, antiguo compañero de Gru",
+    f: {
+      evi: "Il veut se venger de Gru qui l'avait humilié à l'école.|He seeks revenge on Gru, who humiliated him at school.|Quiere vengarse de Gru, que lo humilló en el colegio.",
+      str: "Il s'est transformé en cafard humanoïde.|He's turned himself into a humanoid cockroach.|Se ha transformado en una cucaracha humanoide.",
+      rom: "Il est accompagné de sa compagne Valentina.|He's accompanied by his girlfriend Valentina.|Va acompañado de su novia Valentina.",
+    },
+  },
+  "Flo (Cars)": {
+    x: "6 8 7 6 9 8 6",
+    d: "Gérante du café de Radiator Springs, épouse de Ramone|Owner of Radiator Springs' café, Ramone's wife|Dueña del café de Radiator Springs, esposa de Ramone",
+    f: {
+      soc: "Elle tient le V8 Café, lieu de rencontre de la ville.|She runs the V8 Café, the town's meeting place.|Lleva el V8 Café, punto de encuentro del pueblo.",
+      rom: "Elle est mariée à Ramone.|She's married to Ramone.|Está casada con Ramone.",
+      sty: "C'est une voiture de salon des années 1950.|She's a 1950s show car.|Es un coche de exposición de los años cincuenta.",
+    },
+  },
+  "Le Shérif (Cars)": {
+    x: "5 4 9 7 4 2 8",
+    d: "Voiture de police de Radiator Springs, gardien de l'ordre|Radiator Springs police car who keeps order|Coche patrulla de Radiator Springs, guardián del orden",
+    f: {
+      lea: "Il fait respecter la loi dans la ville.|He enforces the law in town.|Hace cumplir la ley en el pueblo.",
+      tal: "Il raconte des histoires de la Route 66.|He tells stories of Route 66.|Cuenta historias de la Ruta 66.",
+      org: "Il arrête Flash McQueen pour excès de vitesse.|He arrests Lightning McQueen for speeding.|Arresta a Rayo McQueen por exceso de velocidad.",
+    },
+  },
+  "Le Démolisseur": {
+    x: "1 3 1 9 2 0 5",
+    d: "Méchant taupe qui creuse sous la ville pour la piller|Mole villain who tunnels under the city to rob it|Villano topo que excava bajo la ciudad para saquearla",
+    f: {
+      evi: "Il déclare la guerre à la paix et au bonheur.|He declares war on peace and happiness.|Declara la guerra a la paz y la felicidad.",
+      str: "Il conduit une immense foreuse géante.|He drives a gigantic drilling machine.|Conduce una enorme máquina perforadora.",
+      unl: "Il s'échappe en laissant les héros réparer les dégâts.|He escapes, leaving the heroes to clean up the damage.|Escapa dejando que los héroes reparen los daños.",
+    },
+  },
+  "Evelyn Deavor": {
+    x: "6 8 0 4 4 1 8",
+    d: "Inventrice géniale qui cache l'identité de l'Hypnotiseur|Brilliant inventor secretly behind the Screenslaver|Inventora genial que oculta la identidad del Hipnotizador",
+    f: {
+      int: "Elle invente toutes les technologies de DevTech.|She invents all of DevTech's technology.|Inventa toda la tecnología de DevTech.",
+      hon: "Elle trahit Elastigirl après avoir gagné sa confiance.|She betrays Elastigirl after winning her trust.|Traiciona a Elastigirl tras ganarse su confianza.",
+      evi: "Elle hypnotise les super-héros pour les discréditer.|She hypnotizes superheroes to discredit them.|Hipnotiza a los superhéroes para desacreditarlos.",
+    },
+  },
+  "Squiz": {
+    x: "7 5 3 1 9 1 1",
+    d: "Bébé tortue de mer surexcité, fils de Crush|Hyper baby sea turtle, Crush's son|Bebé tortuga marina hiperactivo, hijo de Crush",
+    f: {
+      spd: "Il file dans le courant est-australien comme un surfeur.|He rides the East Australian Current like a surfer.|Recorre la corriente australiana oriental como un surfista.",
+      cut: "Il est minuscule et plein d'énergie.|He's tiny and full of energy.|Es diminuto y lleno de energía.",
+      soc: "Il raconte les exploits de Marin aux autres tortues.|He tells Marlin's exploits to the other turtles.|Cuenta las hazañas de Marlin a las otras tortugas.",
+    },
+  },
+  "Bailey": {
+    x: "5 3 4 3 4 1 3",
+    d: "Béluga hypocondriaque qui croit son sonar cassé|Hypochondriac beluga who thinks his sonar is broken|Beluga hipocondríaco que cree tener el sonar roto",
+    f: {
+      unl: "Il se croit blessé alors qu'il va bien.|He believes he's injured when he's fine.|Cree estar herido aunque está bien.",
+      int: "Il retrouve son écholocalisation pour guider Dory.|He regains his echolocation to guide Dory.|Recupera su ecolocalización para guiar a Dory.",
+      tem: "Il se dispute souvent avec Destiny.|He often bickers with Destiny.|Discute a menudo con Destiny.",
+    },
+  },
+  "Destiny": {
+    x: "6 4 9 3 7 2 3",
+    d: "Requin-baleine myope, amie d'enfance de Dory|Nearsighted whale shark, Dory's childhood friend|Tiburón ballena miope, amiga de infancia de Dory",
+    f: {
+      clu: "Elle se cogne contre les murs de son bassin à cause de sa myopie.|She bumps into her tank walls because she's nearsighted.|Se choca con las paredes de su tanque por su miopía.",
+      kin: "Elle aide Dory à retrouver ses parents.|She helps Dory find her parents.|Ayuda a Dory a encontrar a sus padres.",
+      tal: "Elle parlait à Dory par les tuyaux quand elles étaient petites.|She talked with Dory through the pipes when they were little.|Hablaba con Dory por las tuberías cuando eran pequeñas.",
+    },
+  },
+  "Yax": {
+    x: "2 1 10 2 8 1 0",
+    d: "Yack détendu qui dirige un club naturiste|Laid-back yak who runs a naturist club|Yak relajado que dirige un club nudista",
+    f: {
+      int: "Il se souvient de la plaque d'immatriculation que personne d'autre n'a retenue.|He remembers the license plate nobody else did.|Recuerda la matrícula que nadie más retuvo.",
+      laz: "Il est extrêmement décontracté.|He's extremely laid-back.|Es extremadamente relajado.",
+      sty: "Il tient le club de nudisme Mystic Spring Oasis.|He runs the Mystic Spring Oasis naturist club.|Dirige el club nudista Mystic Spring Oasis.",
+    },
+  },
+  "Grand Pabbie": {
+    x: "2 2 9 8 4 1 7",
+    d: "Sage troll de pierre qui soigne Anna enfant|Wise rock troll who heals young Anna|Sabio troll de piedra que cura a Anna de niña",
+    f: {
+      int: "Il efface les souvenirs de magie d'Anna pour la protéger.|He erases Anna's memories of magic to protect her.|Borra los recuerdos de magia de Anna para protegerla.",
+      lea: "Il guide la communauté des trolls.|He leads the troll community.|Guía a la comunidad de trolls.",
+      hon: "Il avertit que la peur sera l'ennemie d'Elsa.|He warns that fear will be Elsa's enemy.|Advierte que el miedo será el enemigo de Elsa.",
+    },
+  },
+  "Bruni": {
+    x: "7 1 9 1 5 1 1",
+    d: "Petite salamandre de feu adorable, esprit de l'élément feu|Adorable little fire salamander, spirit of fire|Pequeña salamandra de fuego adorable, espíritu del fuego",
+    f: {
+      cut: "Elle adore qu'Elsa la gratte sous le menton.|She loves when Elsa scratches her chin.|Le encanta que Elsa le rasque la barbilla.",
+      str: "Elle allume des incendies dans la forêt enchantée.|She sets fires in the enchanted forest.|Provoca incendios en el bosque encantado.",
+      spd: "Elle file à toute vitesse en laissant des flammes.|She darts off leaving flames behind.|Corre a toda velocidad dejando llamas.",
+    },
+  },
+  "Nokk": {
+    x: "9 1 7 1 1 1 3",
+    d: "Cheval d'eau sauvage, esprit de l'élément eau|Wild water horse, spirit of water|Caballo de agua salvaje, espíritu del agua",
+    f: {
+      spd: "Il galope sur la mer à toute vitesse.|He gallops across the sea at full speed.|Galopa sobre el mar a toda velocidad.",
+      tem: "Il tente de noyer Elsa avant de l'accepter.|He tries to drown Elsa before accepting her.|Intenta ahogar a Elsa antes de aceptarla.",
+      bra: "Il emmène Elsa jusqu'à Ahtohallan.|He carries Elsa to Ahtohallan.|Lleva a Elsa hasta Ahtohallan.",
+    },
+  },
+  "Chef Tui": {
+    x: "5 4 7 9 5 2 8",
+    d: "Chef protecteur de Motunui, père de Vaiana|Protective chief of Motunui, Moana's father|Jefe protector de Motunui, padre de Vaiana",
+    f: {
+      lea: "Il dirige l'île de Motunui.|He leads the island of Motunui.|Dirige la isla de Motunui.",
+      tem: "Il interdit à Vaiana d'aller au-delà du récif.|He forbids Moana from going beyond the reef.|Prohíbe a Vaiana ir más allá del arrecife.",
+      unl: "Il a perdu son meilleur ami en mer dans sa jeunesse.|He lost his best friend at sea in his youth.|Perdió a su mejor amigo en el mar en su juventud.",
+    },
+  },
+  "Les Kakamora": {
+    x: "2 7 1 7 4 0 8",
+    d: "Pirates noix de coco qui attaquent Vaiana en mer|Coconut pirates who attack Moana at sea|Piratas coco que atacan a Vaiana en el mar",
+    f: {
+      evi: "Ils veulent voler le cœur de Te Fiti.|They want to steal the heart of Te Fiti.|Quieren robar el corazón de Te Fiti.",
+      org: "Ils attaquent en flotte organisée.|They attack in an organized fleet.|Atacan en una flota organizada.",
+      cut: "Ils sont petits et portent des armures en noix de coco.|They're small and wear coconut armor.|Son pequeños y llevan armaduras de coco.",
+    },
+  },
+  "Le Crochet (Raiponce)": {
+    x: "3 3 6 5 8 3 3",
+    d: "Brigand à crochet qui rêve d'être pianiste|Hook-handed thug who dreams of being a pianist|Matón con garfio que sueña con ser pianista",
+    f: {
+      tal: "Il joue du piano avec son crochet.|He plays the piano with his hook.|Toca el piano con su garfio.",
+      soc: "Il chante « J'ai un rêve » à la taverne.|He sings \"I've Got a Dream\" at the tavern.|Canta \"Tengo un sueño\" en la taberna.",
+      kin: "Il aide Raiponce et Flynn à s'échapper.|He helps Rapunzel and Flynn escape.|Ayuda a Rapunzel y a Flynn a escapar.",
+    },
+  },
 };
