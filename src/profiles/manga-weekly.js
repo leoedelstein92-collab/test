@@ -2602,4 +2602,400 @@ module.exports = {
       tem: "Il déteste Loid, qu'il soupçonne d'être un espion.|He hates Loid, whom he suspects of being a spy.|Odia a Loid, al que sospecha que es un espía.",
     },
   },
+  "Flora (Pokémon)": {
+    x: "8 9 5 5 9 6 5",
+    d: "Dresseuse de Hoenn passionnée de concours Pokémon|Hoenn trainer passionate about Pokémon Contests|Entrenadora de Hoenn apasionada por los concursos Pokémon",
+    f: {
+      tal: "Elle participe aux concours Pokémon pour devenir coordinatrice.|She enters Pokémon Contests to become a Coordinator.|Participa en concursos Pokémon para ser coordinadora.",
+      glu: "Elle adore goûter la cuisine de chaque région.|She loves tasting each region's food.|Le encanta probar la comida de cada región.",
+      soc: "Elle voyage avec Sacha, Pierre et son petit frère Max.|She travels with Ash, Brock and her little brother Max.|Viaja con Ash, Brock y su hermano pequeño Max.",
+    },
+  },
+  "Aurore (Pokémon)": {
+    x: "8 9 6 5 8 5 6",
+    d: "Coordinatrice de Sinnoh optimiste qui répète « Pas de souci ! »|Upbeat Sinnoh Coordinator who keeps saying \"No need to worry!\"|Coordinadora de Sinnoh optimista que repite \"¡No hay problema!\"",
+    f: {
+      tal: "Elle répète « Pas de souci ! » même quand tout va mal.|She keeps saying \"No need to worry!\" even when things go wrong.|Repite \"¡No hay problema!\" aunque todo vaya mal.",
+      sty: "Elle soigne sa coiffure et ses tenues de concours.|She takes care of her hair and contest outfits.|Cuida su peinado y sus trajes de concurso.",
+      kin: "Elle est très proche de son Tiplouf.|She's very close to her Piplup.|Está muy unida a su Piplup.",
+    },
+  },
+  "Infirmière Joëlle": {
+    x: "8 6 10 3 6 3 9",
+    d: "Infirmière dévouée qui soigne les Pokémon dans chaque Centre|Devoted nurse who heals Pokémon at every Center|Enfermera entregada que cura a los Pokémon en cada Centro",
+    f: {
+      kin: "Elle soigne gratuitement tous les Pokémon des dresseurs.|She heals every trainer's Pokémon for free.|Cura gratis a todos los Pokémon de los entrenadores.",
+      hum: "Toutes ses cousines lui ressemblent trait pour trait.|All her cousins look exactly like her.|Todas sus primas son idénticas a ella.",
+      rom: "Pierre tombe amoureux d'elle à chaque rencontre.|Brock falls for her every time they meet.|Brock se enamora de ella cada vez que la ve.",
+    },
+  },
+  "Kazuha Toyama": {
+    x: "8 6 8 4 7 8 6",
+    d: "Amie d'enfance d'Heiji, experte en aïkido|Heiji's childhood friend and aikido expert|Amiga de la infancia de Heiji, experta en aikido",
+    f: {
+      rom: "Elle est amoureuse d'Heiji sans oser le lui dire.|She's in love with Heiji but doesn't dare tell him.|Está enamorada de Heiji sin atreverse a decírselo.",
+      str: "Elle pratique l'aïkido à haut niveau.|She practices aikido at a high level.|Practica aikido a alto nivel.",
+      tem: "Elle se dispute souvent avec Heiji.|She often bickers with Heiji.|Discute a menudo con Heiji.",
+    },
+  },
+  "Vermouth": {
+    x: "10 10 1 6 5 3 8",
+    d: "Membre mystérieuse de l'Organisation noire, maîtresse du déguisement|Mysterious Black Organization member and master of disguise|Miembro misteriosa de la Organización Negra, maestra del disfraz",
+    f: {
+      cun: "Elle prend l'apparence de n'importe qui grâce à ses masques.|She takes on anyone's appearance with her masks.|Adopta la apariencia de cualquiera gracias a sus máscaras.",
+      hon: "Elle protège secrètement Ran et Conan malgré son organisation.|She secretly protects Ran and Conan despite her organization.|Protege en secreto a Ran y a Conan pese a su organización.",
+      ric: "Elle mène une double vie d'actrice hollywoodienne célèbre.|She leads a double life as a famous Hollywood actress.|Lleva una doble vida como famosa actriz de Hollywood.",
+    },
+  },
+  "Shuichi Akai": {
+    x: "8 7 6 9 2 5 9",
+    d: "Tireur d'élite du FBI, ennemi juré de l'Organisation noire|FBI sharpshooter and sworn enemy of the Black Organization|Tirador de élite del FBI, enemigo jurado de la Organización Negra",
+    f: {
+      str: "Il est un sniper redoutable capable de tirs à très longue distance.|He's a formidable sniper capable of very long-range shots.|Es un francotirador temible capaz de disparos a gran distancia.",
+      cun: "Il simule sa mort et vit sous l'identité de Subaru Okiya.|He fakes his death and lives as Subaru Okiya.|Finge su muerte y vive como Subaru Okiya.",
+      soc: "Il est réservé et parle peu.|He's reserved and speaks little.|Es reservado y habla poco.",
+    },
+  },
+  "Sailor Neptune": {
+    x: "10 10 6 6 4 8 9",
+    d: "Guerrière élégante et violoniste, partenaire de Sailor Uranus|Elegant warrior and violinist, Sailor Uranus's partner|Guerrera elegante y violinista, compañera de Sailor Uranus",
+    f: {
+      tal: "Elle est une violoniste prodige.|She's a prodigy violinist.|Es una violinista prodigio.",
+      rom: "Elle forme un couple avec Haruka, Sailor Uranus.|She's in a relationship with Haruka, Sailor Uranus.|Forma pareja con Haruka, Sailor Uranus.",
+      int: "Son miroir magique lui révèle la vérité.|Her magic mirror reveals the truth to her.|Su espejo mágico le revela la verdad.",
+    },
+  },
+  "Sailor Saturn": {
+    x: "8 7 8 5 2 3 6",
+    d: "Guerrière de la destruction et de la renaissance, fragile et isolée|Warrior of destruction and rebirth, frail and isolated|Guerrera de la destrucción y el renacimiento, frágil y aislada",
+    f: {
+      str: "Elle peut détruire une planète d'un coup de sa faux.|She can destroy a planet with one blow of her glaive.|Puede destruir un planeta con un golpe de su guadaña.",
+      unl: "Elle est possédée par Mistress 9 dans son enfance.|She's possessed by Mistress 9 as a child.|Es poseída por Mistress 9 de niña.",
+      soc: "Elle est mise à l'écart par ses camarades.|She's shunned by her classmates.|Sus compañeros la marginan.",
+    },
+  },
+  "Artemis": {
+    x: "6 4 8 5 6 3 6",
+    d: "Chat blanc gardien de Sailor Venus|White cat guardian of Sailor Venus|Gato blanco guardián de Sailor Venus",
+    f: {
+      lea: "Il guide Minako, Sailor Venus.|He guides Minako, Sailor Venus.|Guía a Minako, Sailor Venus.",
+      rom: "Il est en couple avec Luna.|He's with Luna.|Es la pareja de Luna.",
+      sty: "Il porte un croissant de lune sur le front.|He bears a crescent moon on his forehead.|Lleva una luna creciente en la frente.",
+    },
+  },
+  "Koga": {
+    x: "7 6 5 9 6 7 4",
+    d: "Chef impétueux des loups démons, rival amoureux d'Inuyasha|Hot-headed wolf demon chief, Inuyasha's love rival|Impetuoso jefe de los demonios lobo, rival amoroso de Inuyasha",
+    f: {
+      spd: "Des fragments de Shikon dans ses jambes le rendent ultra-rapide.|Shikon shards in his legs make him super fast.|Fragmentos de Shikon en sus piernas lo hacen ultrarrápido.",
+      rom: "Il déclare que Kagome est sa femme.|He declares Kagome his woman.|Declara que Kagome es su mujer.",
+      tem: "Il se dispute sans arrêt avec Inuyasha.|He argues nonstop with Inuyasha.|Discute sin parar con Inuyasha.",
+    },
+  },
+  "Kirara": {
+    x: "6 1 10 1 4 1 3",
+    d: "Chat démon à deux queues qui se transforme en grand félin|Two-tailed demon cat that turns into a big cat|Gata demonio de dos colas que se transforma en un gran felino",
+    f: {
+      spd: "Elle porte ses amis dans les airs sous sa grande forme.|She carries her friends through the air in her large form.|Lleva a sus amigos por el aire en su forma grande.",
+      kin: "Elle est la fidèle compagne de Sango.|She's Sango's loyal companion.|Es la fiel compañera de Sango.",
+      cut: "Sous sa petite forme, elle ressemble à un chaton.|In her small form, she looks like a kitten.|En su forma pequeña parece un gatito.",
+    },
+  },
+  "Shampoo": {
+    x: "9 8 4 4 8 9 3",
+    d: "Guerrière chinoise qui se change en chat au contact de l'eau froide|Chinese warrior who turns into a cat in cold water|Guerrera china que se convierte en gata con agua fría",
+    f: {
+      rom: "Elle veut épouser Ranma selon la loi de son village.|She wants to marry Ranma by her village's law.|Quiere casarse con Ranma según la ley de su aldea.",
+      unl: "Elle se transforme en chat, la plus grande peur de Ranma.|She turns into a cat, Ranma's greatest fear.|Se convierte en gata, el mayor miedo de Ranma.",
+      soc: "Elle livre des ramen à vélo pour le restaurant de sa grand-mère.|She delivers ramen by bike for her grandmother's restaurant.|Reparte ramen en bici para el restaurante de su abuela.",
+    },
+  },
+  "Ukyo Kuonji": {
+    x: "8 6 7 5 7 8 7",
+    d: "Cheffe d'okonomiyaki et fiancée d'enfance de Ranma|Okonomiyaki chef and Ranma's childhood fiancée|Cocinera de okonomiyaki y prometida de infancia de Ranma",
+    f: {
+      glu: "Elle tient son propre restaurant d'okonomiyaki.|She runs her own okonomiyaki restaurant.|Dirige su propio restaurante de okonomiyaki.",
+      str: "Elle se bat avec une spatule géante.|She fights with a giant spatula.|Lucha con una espátula gigante.",
+      hon: "Elle s'est longtemps fait passer pour un garçon.|She posed as a boy for a long time.|Se hizo pasar por chico durante mucho tiempo.",
+    },
+  },
+  "Koenma": {
+    x: "6 6 6 8 5 2 6",
+    d: "Prince du monde des esprits à l'apparence de bébé|Prince of the Spirit World who looks like a baby|Príncipe del mundo espiritual con aspecto de bebé",
+    f: {
+      lea: "Il dirige les missions de Yusuke en tant que détective spirituel.|He directs Yusuke's missions as Spirit Detective.|Dirige las misiones de Yusuke como detective espiritual.",
+      cut: "Il garde une tétine en permanence dans la bouche.|He always has a pacifier in his mouth.|Siempre lleva un chupete en la boca.",
+      bra: "Il se rebelle contre son père, le roi Enma.|He rebels against his father, King Enma.|Se rebela contra su padre, el rey Enma.",
+    },
+  },
+  "Botan": {
+    x: "8 7 7 4 9 4 4",
+    d: "Guide joyeuse qui conduit les âmes dans l'au-delà|Cheerful ferry girl who guides souls to the afterlife|Guía alegre que conduce las almas al más allá",
+    f: {
+      spd: "Elle vole sur une rame.|She flies on an oar.|Vuela sobre un remo.",
+      soc: "Elle est enjouée et bavarde.|She's bubbly and chatty.|Es alegre y habladora.",
+      kin: "Elle accompagne Yusuke à son retour à la vie.|She guides Yusuke back to life.|Acompaña a Yusuke en su regreso a la vida.",
+    },
+  },
+  "Saga des Gémeaux": {
+    x: "9 8 2 9 2 1 9",
+    d: "Chevalier d'or au double visage, usurpateur du Sanctuaire|Gold Saint with a dual personality who usurps the Sanctuary|Caballero dorado de doble personalidad que usurpa el Santuario",
+    f: {
+      evi: "Il tue le Grand Pope et prend sa place.|He kills the Pope and takes his place.|Mata al Patriarca y ocupa su lugar.",
+      str: "Il est considéré comme l'un des chevaliers d'or les plus puissants.|He's considered one of the most powerful Gold Saints.|Se le considera uno de los caballeros dorados más poderosos.",
+      unl: "Il se donne la mort pour expier ses crimes.|He takes his own life to atone for his crimes.|Se quita la vida para expiar sus crímenes.",
+    },
+  },
+  "Shaka de la Vierge": {
+    x: "9 7 8 7 1 0 10",
+    d: "Chevalier d'or qui garde les yeux fermés, réputé le plus proche des dieux|Gold Saint who keeps his eyes closed, said to be closest to the gods|Caballero dorado que mantiene los ojos cerrados, el más cercano a los dioses",
+    f: {
+      str: "Il garde les yeux fermés pour concentrer son cosmos.|He keeps his eyes closed to concentrate his cosmos.|Mantiene los ojos cerrados para concentrar su cosmos.",
+      int: "Il médite comme un bouddha.|He meditates like a Buddha.|Medita como un buda.",
+      bra: "Il affronte seul trois chevaliers d'or.|He faces three Gold Saints alone.|Se enfrenta solo a tres caballeros dorados.",
+    },
+  },
+  "Haruko Akagi": {
+    x: "8 6 9 2 8 6 5",
+    d: "Lycéenne passionnée de basket qui inspire Hanamichi|Basketball-loving schoolgirl who inspires Hanamichi|Estudiante apasionada del baloncesto que inspira a Hanamichi",
+    f: {
+      rom: "Elle est secrètement amoureuse de Rukawa.|She has a secret crush on Rukawa.|Está secretamente enamorada de Rukawa.",
+      kin: "Elle encourage Hanamichi à jouer au basket.|She encourages Hanamichi to play basketball.|Anima a Hanamichi a jugar al baloncesto.",
+      soc: "Elle crée un fan-club pour l'équipe de Shohoku.|She starts a fan club for the Shohoku team.|Crea un club de fans para el equipo de Shohoku.",
+    },
+  },
+  "Shintaro Midorima": {
+    x: "6 6 8 5 2 2 10",
+    d: "Shooteur superstitieux de la Génération des Miracles|Superstitious shooter of the Generation of Miracles|Tirador supersticioso de la Generación de los Milagros",
+    f: {
+      tal: "Il marque des paniers à trois points depuis tout le terrain.|He scores three-pointers from anywhere on the court.|Encesta triples desde cualquier punto de la cancha.",
+      unl: "Il porte chaque jour l'objet porte-bonheur de son horoscope.|Every day he carries his horoscope's lucky item.|Cada día lleva el objeto de la suerte de su horóscopo.",
+      org: "Il se bande les doigts pour protéger son tir.|He tapes his fingers to protect his shot.|Se venda los dedos para proteger su tiro.",
+    },
+  },
+  "Daiki Aomine": {
+    x: "6 5 7 5 3 1 1",
+    d: "As arrogant de la Génération des Miracles, au jeu imprévisible|Arrogant ace of the Generation of Miracles with unpredictable play|As arrogante de la Generación de los Milagros, de juego imprevisible",
+    f: {
+      laz: "Il sèche les entraînements car personne ne peut le battre.|He skips practice because nobody can beat him.|Falta a los entrenamientos porque nadie puede vencerle.",
+      tal: "Il marque avec des tirs sans forme impossibles à prévoir.|He scores with formless shots that are impossible to predict.|Encesta con tiros sin forma imposibles de prever.",
+      kin: "Il était autrefois le partenaire de Kuroko.|He was once Kuroko's partner.|Fue compañero de Kuroko.",
+    },
+  },
+  "Himeno": {
+    x: "8 6 6 5 7 7 3",
+    d: "Chasseuse de démons borgne et protectrice d'Aki|One-eyed devil hunter who looks out for Aki|Cazadora de demonios tuerta que protege a Aki",
+    f: {
+      unl: "Elle meurt en sacrifiant tout son corps au démon fantôme.|She dies giving her entire body to the Ghost Devil.|Muere sacrificando todo su cuerpo al Demonio Fantasma.",
+      rom: "Elle est amoureuse d'Aki.|She's in love with Aki.|Está enamorada de Aki.",
+      soc: "Elle boit beaucoup lors des fêtes de la section.|She drinks heavily at the division's parties.|Bebe mucho en las fiestas de la división.",
+    },
+  },
+  "Hideyoshi Nagachika": {
+    x: "6 6 9 4 10 3 4",
+    d: "Meilleur ami joyeux de Kaneki, bien plus perspicace qu'il n'y paraît|Kaneki's cheerful best friend, far sharper than he looks|Alegre mejor amigo de Kaneki, mucho más perspicaz de lo que parece",
+    f: {
+      kin: "Il protège Kaneki même après avoir découvert qu'il est une goule.|He protects Kaneki even after learning he's a ghoul.|Protege a Kaneki incluso tras descubrir que es un ghoul.",
+      cun: "Il infiltre la CCG pour aider son ami.|He infiltrates the CCG to help his friend.|Se infiltra en la CCG para ayudar a su amigo.",
+      soc: "Il est sociable et toujours de bonne humeur.|He's sociable and always in a good mood.|Es sociable y siempre está de buen humor.",
+    },
+  },
+  "Mereoleona Vermillion": {
+    x: "8 5 7 9 2 2 6",
+    d: "Mage de feu sauvage et surpuissante de la famille royale|Wild, overpowering fire mage of the royal family|Maga de fuego salvaje y poderosísima de la familia real",
+    f: {
+      str: "Elle se bat à mains nues enflammées contre des démons.|She fights demons barehanded with blazing fists.|Lucha contra demonios con los puños en llamas.",
+      tem: "Elle frappe et hurle sur tout le monde.|She hits and yells at everyone.|Golpea y grita a todo el mundo.",
+      lea: "Elle entraîne durement Asta et les autres chevaliers mages.|She trains Asta and the other Magic Knights brutally hard.|Entrena con dureza a Asta y a los demás caballeros mágicos.",
+    },
+  },
+  "Secre Swallowtail": {
+    x: "8 6 9 4 2 5 9",
+    d: "Princesse de l'ancien royaume changée en oiseau, qui suit Asta|Princess of the old kingdom turned into a bird, following Asta|Princesa del antiguo reino convertida en pájaro, que sigue a Asta",
+    f: {
+      unl: "Elle reste coincée sous forme d'oiseau pendant 500 ans.|She's stuck as a bird for 500 years.|Queda atrapada en forma de pájaro durante 500 años.",
+      int: "Elle maîtrise la magie de sceau.|She masters sealing magic.|Domina la magia de sellado.",
+      kin: "Elle suit Asta partout sous le nom de Nero.|She follows Asta everywhere as Nero.|Sigue a Asta a todas partes con el nombre de Nero.",
+    },
+  },
+  "Ryusui Nanami": {
+    x: "8 10 5 9 10 6 7",
+    d: "Héritier milliardaire avide qui veut tout posséder, capitaine du Perseus|Greedy billionaire heir who wants to own everything, captain of the Perseus|Heredero multimillonario codicioso que lo quiere todo, capitán del Perseus",
+    f: {
+      ric: "Il est l'héritier du riche groupe Nanami.|He's the heir to the wealthy Nanami group.|Es el heredero del rico grupo Nanami.",
+      lea: "Il commande le navire Perseus.|He commands the ship Perseus.|Capitanea el barco Perseus.",
+      tal: "Il claque des doigts en criant qu'il veut tout.|He snaps his fingers, shouting that he wants everything.|Chasquea los dedos gritando que lo quiere todo.",
+    },
+  },
+  "Suika": {
+    x: "6 4 9 2 7 2 5",
+    d: "Petite fille myope qui porte un casque de pastèque|Nearsighted little girl wearing a watermelon helmet|Niña miope que lleva un casco de sandía",
+    f: {
+      unl: "Elle voit très mal avant que Senku lui fabrique des lunettes.|She sees very poorly until Senku makes her glasses.|Ve muy mal hasta que Senku le fabrica unas gafas.",
+      cun: "Elle sert d'espionne grâce à son déguisement de pastèque.|She acts as a spy with her watermelon disguise.|Hace de espía con su disfraz de sandía.",
+      bra: "Elle reste seule éveillée pendant sept ans pour réveiller le monde.|She stays awake alone for seven years to revive the world.|Pasa siete años sola despierta para revivir al mundo.",
+    },
+  },
+  "Sœur Krone": {
+    x: "4 5 2 4 4 1 7",
+    d: "Gardienne ambitieuse qui veut prendre la place d'Isabella|Ambitious caretaker who wants to replace Isabella|Cuidadora ambiciosa que quiere ocupar el puesto de Isabella",
+    f: {
+      cun: "Elle tente de s'allier aux enfants pour faire tomber Isabella.|She tries to ally with the kids to bring Isabella down.|Intenta aliarse con los niños para derrocar a Isabella.",
+      scr: "Ses grimaces et ses rires inquiètent les enfants.|Her faces and laughter frighten the children.|Sus muecas y risas asustan a los niños.",
+      unl: "Elle est éliminée par la Grand-Mère.|She's eliminated by Grandma.|La Abuela la elimina.",
+    },
+  },
+  "Fubuki": {
+    x: "9 9 5 8 6 4 7",
+    d: "Héroïne télékinésiste, petite sœur de Tatsumaki|Telekinetic heroine, Tatsumaki's little sister|Heroína telequinética, hermana pequeña de Tatsumaki",
+    f: {
+      lea: "Elle dirige le groupe Fubuki de héros de classe B.|She leads the Fubuki Group of B-Class heroes.|Dirige el grupo Fubuki de héroes de clase B.",
+      unl: "Elle vit dans l'ombre de sa sœur plus puissante.|She lives in the shadow of her more powerful sister.|Vive a la sombra de su hermana más poderosa.",
+      sty: "Elle porte une robe noire élégante.|She wears an elegant black dress.|Lleva un elegante vestido negro.",
+    },
+  },
+  "Metal Bat": {
+    x: "4 6 7 5 3 2 3",
+    d: "Héros délinquant à la batte qui se bat avec acharnement|Delinquent hero with a bat who fights relentlessly|Héroe delincuente con un bate que lucha sin rendirse",
+    f: {
+      bra: "Il continue de se battre même grièvement blessé.|He keeps fighting even when badly injured.|Sigue luchando aunque esté gravemente herido.",
+      kin: "Il obéit toujours à sa petite sœur Zenko.|He always obeys his little sister Zenko.|Siempre obedece a su hermana pequeña Zenko.",
+      sty: "Il porte une coiffure pompadour.|He wears a pompadour hairstyle.|Lleva un tupé pompadour.",
+    },
+  },
+  "Sein (Frieren)": {
+    x: "4 4 6 3 6 3 4",
+    d: "Prêtre talentueux mais blasé qui rejoint Frieren|Talented but jaded priest who joins Frieren|Sacerdote talentoso pero hastiado que se une a Frieren",
+    f: {
+      laz: "Il fume, boit et joue malgré ses vœux de prêtre.|He smokes, drinks and gambles despite his priestly vows.|Fuma, bebe y juega pese a sus votos de sacerdote.",
+      int: "Il maîtrise la magie de soin sans formation.|He masters healing magic without training.|Domina la magia curativa sin formación.",
+      kin: "Il part à la recherche de son ami d'enfance disparu.|He sets out to find his missing childhood friend.|Sale en busca de su amigo de la infancia desaparecido.",
+    },
+  },
+  "Zodd": {
+    x: "0 2 5 6 1 0 4",
+    d: "Apôtre immortel qui ne vit que pour affronter de puissants guerriers|Immortal Apostle who lives only to fight strong warriors|Apóstol inmortal que solo vive para enfrentarse a guerreros poderosos",
+    f: {
+      str: "Il prend la forme d'une bête cornue gigantesque.|He takes the form of a gigantic horned beast.|Adopta la forma de una gigantesca bestia con cuernos.",
+      bra: "Il cherche sans cesse un adversaire à sa mesure.|He constantly seeks an opponent worthy of him.|Busca sin cesar un rival a su altura.",
+      scr: "Il terrorise les champs de bataille depuis trois siècles.|He's terrorized battlefields for three centuries.|Aterroriza los campos de batalla desde hace tres siglos.",
+    },
+  },
+  "Kallen Kozuki": {
+    x: "8 6 7 7 6 6 7",
+    d: "Pilote de Knightmare de la résistance japonaise|Knightmare pilot of the Japanese resistance|Piloto de Knightmare de la resistencia japonesa",
+    f: {
+      hon: "Elle joue la lycéenne fragile pour cacher son rôle dans la résistance.|She plays a frail schoolgirl to hide her resistance role.|Finge ser una estudiante frágil para ocultar su papel en la resistencia.",
+      spd: "Elle pilote le Guren, l'un des meilleurs Knightmares.|She pilots the Guren, one of the best Knightmares.|Pilota el Guren, uno de los mejores Knightmares.",
+      rom: "Elle est attachée à Lelouch, alias Zero.|She's attached to Lelouch, alias Zero.|Siente apego por Lelouch, alias Zero.",
+    },
+  },
+  "Kaworu Nagisa": {
+    x: "10 6 6 3 8 8 4",
+    d: "Garçon mystérieux et souriant, dernier Ange|Mysterious, smiling boy who is the last Angel|Chico misterioso y sonriente, el último Ángel",
+    f: {
+      kin: "Il est le premier à dire à Shinji qu'il est digne d'être aimé.|He's the first to tell Shinji he's worthy of love.|Es el primero en decirle a Shinji que merece ser amado.",
+      unl: "Il demande à Shinji de le tuer.|He asks Shinji to kill him.|Le pide a Shinji que lo mate.",
+      tal: "Il adore la musique, qu'il appelle « le sommet de la culture lilienne ».|He loves music, calling it the pinnacle of Lilin culture.|Adora la música, a la que llama la cumbre de la cultura Lilin.",
+    },
+  },
+  "Vicious": {
+    x: "8 8 1 9 1 0 8",
+    d: "Rival froid et impitoyable de Spike au sein du syndicat|Spike's cold, ruthless rival within the syndicate|Rival frío y despiadado de Spike dentro del sindicato",
+    f: {
+      evi: "Il trahit et élimine les chefs du syndicat du Dragon rouge.|He betrays and kills the Red Dragon Syndicate's elders.|Traiciona y elimina a los jefes del sindicato del Dragón Rojo.",
+      str: "Il se bat au katana.|He fights with a katana.|Lucha con katana.",
+      sty: "Il est toujours accompagné d'un corbeau.|He's always accompanied by a cormorant.|Siempre le acompaña un cormorán.",
+    },
+  },
+  "Mai Valentine": {
+    x: "9 9 5 6 6 5 6",
+    d: "Duelliste séductrice et stratège, spécialiste des Harpies|Alluring, strategic duelist who specializes in Harpies|Duelista seductora y estratega, especialista en Arpías",
+    f: {
+      cun: "Elle parfume ses cartes pour les reconnaître les yeux fermés.|She perfumes her cards to recognize them blindfolded.|Perfuma sus cartas para reconocerlas con los ojos cerrados.",
+      kin: "Elle devient amie avec Joey.|She becomes friends with Joey.|Se hace amiga de Joey.",
+      soc: "Elle préfère d'abord jouer seule.|She prefers playing solo at first.|Al principio prefiere jugar sola.",
+    },
+  },
+  "Bakura": {
+    x: "6 6 2 8 4 2 6",
+    d: "Esprit maléfique de l'Anneau du millénium qui possède Ryo|Evil spirit of the Millennium Ring who possesses Ryo|Espíritu malvado del Anillo del Milenio que posee a Ryo",
+    f: {
+      evi: "Il enferme les âmes de ses adversaires dans des figurines.|He traps his opponents' souls in figurines.|Encierra las almas de sus rivales en figuras.",
+      cun: "Il manipule le doux Ryo pour arriver à ses fins.|He manipulates gentle Ryo to get his way.|Manipula al dulce Ryo para lograr sus fines.",
+      scr: "Il adore les jeux macabres comme Monster World.|He loves macabre games like Monster World.|Le encantan los juegos macabros como Monster World.",
+    },
+  },
+  "Medusa (Soul Eater)": {
+    x: "7 6 0 7 1 0 9",
+    d: "Sorcière serpent manipulatrice, mère de Crona|Manipulative snake witch, Crona's mother|Bruja serpiente manipuladora, madre de Crona",
+    f: {
+      cun: "Elle s'infiltre à l'école comme infirmière.|She infiltrates the school as a nurse.|Se infiltra en la escuela como enfermera.",
+      evi: "Elle fait de son enfant Crona une arme.|She turns her child Crona into a weapon.|Convierte a su hijo Crona en un arma.",
+      int: "Elle mène des expériences sur le sang noir.|She experiments with black blood.|Experimenta con la sangre negra.",
+    },
+  },
+  "Crona": {
+    x: "4 3 6 2 0 1 2",
+    d: "Enfant tourmenté lié à l'arme démoniaque Ragnarok|Tormented child bound to the demon weapon Ragnarok|Niño atormentado unido al arma demoníaca Ragnarok",
+    f: {
+      unl: "Medusa l'a élevé dans la cruauté.|Medusa raised them in cruelty.|Medusa lo crió con crueldad.",
+      tal: "Il répète qu'il ne sait pas comment gérer les choses.|They keep saying they don't know how to deal with things.|Repite que no sabe cómo afrontar las cosas.",
+      kin: "Il se lie d'amitié avec Maka.|They befriend Maka.|Se hace amigo de Maka.",
+    },
+  },
+  "Merlin (Seven Deadly Sins)": {
+    x: "10 9 2 7 5 5 7",
+    d: "Mage la plus puissante de Britannia, Péché de la gourmandise|Most powerful mage in Britannia, Sin of Gluttony|Maga más poderosa de Britannia, Pecado de la Gula",
+    f: {
+      int: "Elle est assoiffée de connaissance.|She thirsts for knowledge.|Tiene sed de conocimiento.",
+      cun: "Elle cache ses véritables objectifs à ses compagnons.|She hides her true goals from her companions.|Oculta sus verdaderos objetivos a sus compañeros.",
+      str: "Elle peut figer le temps.|She can freeze time.|Puede detener el tiempo.",
+    },
+  },
+  "Gowther": {
+    x: "8 7 6 4 3 3 7",
+    d: "Poupée créée par magie, Péché de la luxure|Doll created by magic, Sin of Lust|Muñeco creado por magia, Pecado de la Lujuria",
+    f: {
+      int: "Il lit et modifie les souvenirs des gens.|He reads and alters people's memories.|Lee y modifica los recuerdos de la gente.",
+      soc: "Il ne comprend pas les émotions humaines.|He doesn't understand human emotions.|No comprende las emociones humanas.",
+      hon: "Il cache qu'il est une poupée créée par un sorcier.|He hides that he's a doll created by a wizard.|Oculta que es un muñeco creado por un mago.",
+    },
+  },
+  "Keisuke Baji": {
+    x: "8 7 2 6 7 3 2",
+    d: "Fondateur fougueux de la Toman, fidèle à Mikey|Fiery Toman founder, loyal to Mikey|Impetuoso fundador de la Toman, leal a Mikey",
+    f: {
+      kin: "Il infiltre le gang Valhalla pour protéger Mikey.|He infiltrates Valhalla to protect Mikey.|Se infiltra en Valhalla para proteger a Mikey.",
+      unl: "Il se suicide pour sauver Kazutora.|He kills himself to protect Kazutora.|Se quita la vida para salvar a Kazutora.",
+      glu: "Il adore le peyoung yakisoba.|He loves Peyoung yakisoba.|Le encanta el yakisoba Peyoung.",
+    },
+  },
+  "Chifuyu Matsuno": {
+    x: "7 6 9 7 6 2 6",
+    d: "Vice-capitaine loyal qui aide Takemichi à changer le futur|Loyal vice-captain who helps Takemichi change the future|Vicecapitán leal que ayuda a Takemichi a cambiar el futuro",
+    f: {
+      kin: "Il est l'allié le plus fidèle de Takemichi.|He's Takemichi's most loyal ally.|Es el aliado más leal de Takemichi.",
+      hon: "Il est le seul à connaître le secret des voyages dans le temps.|He's the only one who knows about the time travel.|Es el único que conoce el secreto de los viajes en el tiempo.",
+      lea: "Il est vice-capitaine de la première division de la Toman.|He's vice-captain of Toman's First Division.|Es vicecapitán de la primera división de la Toman.",
+    },
+  },
+  "Ram (Re:Zero)": {
+    x: "8 8 6 6 2 5 7",
+    d: "Servante oni arrogante et paresseuse, sœur jumelle de Rem|Arrogant, lazy oni maid, Rem's twin sister|Sirvienta oni arrogante y perezosa, hermana gemela de Rem",
+    f: {
+      laz: "Elle laisse souvent le travail à sa sœur.|She often leaves the work to her sister.|Suele dejarle el trabajo a su hermana.",
+      tem: "Elle traite Subaru avec mépris.|She treats Subaru with contempt.|Trata a Subaru con desprecio.",
+      rom: "Elle est amoureuse de Roswaal.|She's in love with Roswaal.|Está enamorada de Roswaal.",
+    },
+  },
+  "Beatrice": {
+    x: "9 9 7 3 2 5 7",
+    d: "Esprit gardienne de la bibliothèque interdite, au ton hautain|Spirit guarding the forbidden library, with a haughty tone|Espíritu guardiana de la biblioteca prohibida, de tono altivo",
+    f: {
+      tal: "Elle termine ses phrases par « je suppose ».|She ends her sentences with \"I suppose\".|Termina sus frases con \"supongo\".",
+      unl: "Elle attend seule dans la bibliothèque pendant 400 ans.|She waits alone in the library for 400 years.|Espera sola en la biblioteca durante 400 años.",
+      kin: "Elle finit par faire un contrat avec Subaru.|She eventually forms a contract with Subaru.|Acaba firmando un contrato con Subaru.",
+    },
+  },
 };

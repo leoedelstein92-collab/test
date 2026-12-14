@@ -3754,4 +3754,544 @@ module.exports = {
       kin: "Il aide Raiponce et Flynn à s'échapper.|He helps Rapunzel and Flynn escape.|Ayuda a Rapunzel y a Flynn a escapar.",
     },
   },
+  "Le Roi Neptune": {
+    x: "7 8 6 9 3 1 6",
+    d: "Roi des océans vaniteux, père de la princesse Mindy|Vain king of the oceans, father of Princess Mindy|Vanidoso rey de los océanos, padre de la princesa Mindy",
+    f: {
+      tem: "Il menace de faire brûler Bob et Patrick vifs dans le film.|He threatens to fry SpongeBob and Patrick in the movie.|Amenaza con freír a Bob y Patricio en la película.",
+      sty: "Il cache sa calvitie sous sa couronne.|He hides his baldness under his crown.|Esconde su calvicie bajo la corona.",
+      lea: "Il règne sur Bikini Bottom et les mers.|He rules Bikini Bottom and the seas.|Gobierna Fondo de Bikini y los mares.",
+    },
+  },
+  "Bubble Bass": {
+    x: "2 3 2 2 1 0 6",
+    d: "Client tatillon et gourmand qui piège Bob au Crabe Croustillant|Fussy, greedy customer who tries to catch SpongeBob out|Cliente quisquilloso y glotón que intenta pillar a Bob",
+    f: {
+      glu: "Il commande des menus gigantesques.|He orders gigantic meals.|Pide menús gigantescos.",
+      cun: "Il cache les cornichons sous sa langue pour accuser Bob.|He hides the pickles under his tongue to blame SpongeBob.|Esconde los pepinillos bajo la lengua para culpar a Bob.",
+      tem: "Il est méprisant avec tout le monde.|He's condescending to everyone.|Es despectivo con todo el mundo.",
+    },
+  },
+  "Man Ray": {
+    x: "3 7 3 7 4 1 4",
+    d: "Super-vilain casqué de Bikini Bottom, ennemi de Super Héros Man|Helmeted Bikini Bottom supervillain, Mermaid Man's foe|Supervillano con casco de Fondo de Bikini, enemigo de Sirenoman",
+    f: {
+      evi: "Il est l'ennemi juré de Super Héros Man.|He's Mermaid Man's archenemy.|Es el archienemigo de Sirenoman.",
+      unl: "Il ne sait pas ouvrir un portefeuille, gag récurrent avec Bob.|He can't figure out how to open a wallet, a running gag with SpongeBob.|No sabe abrir una cartera, un chiste recurrente con Bob.",
+      kin: "Bob et Patrick tentent de le rendre gentil.|SpongeBob and Patrick try to make him good.|Bob y Patricio intentan volverlo bueno.",
+    },
+  },
+  "Dirty Bubble": {
+    x: "2 1 2 6 3 0 3",
+    d: "Bulle géante et sale, super-vilaine de Bikini Bottom|Giant dirty bubble, a Bikini Bottom supervillain|Burbuja gigante y sucia, supervillana de Fondo de Bikini",
+    f: {
+      evi: "Elle avale ses ennemis à l'intérieur d'elle.|She swallows her enemies inside her.|Se traga a sus enemigos.",
+      unl: "Une simple piqûre la fait éclater.|A single poke makes her pop.|Un simple pinchazo la hace estallar.",
+      tal: "Elle parle d'une voix grave et menaçante.|She speaks in a deep, menacing voice.|Habla con voz grave y amenazante.",
+    },
+  },
+  "DoodleBob": {
+    x: "0 0 1 5 1 0 0",
+    d: "Dessin maléfique de Bob né d'un crayon magique|Evil doodle of SpongeBob drawn with a magic pencil|Garabato malvado de Bob creado con un lápiz mágico",
+    f: {
+      tal: "Il ne dit que des onomatopées comme « Me hoy minoy ! ».|He only speaks gibberish like \"Me hoy minoy!\".|Solo dice cosas sin sentido como \"¡Me hoy minoy!\".",
+      evi: "Il poursuit Bob pour lui voler son crayon.|He chases SpongeBob to steal his pencil.|Persigue a Bob para robarle el lápiz.",
+      unl: "Il est effacé par une simple feuille de papier.|He's erased by a simple sheet of paper.|Lo borra una simple hoja de papel.",
+    },
+  },
+  "Butch (Tom et Jerry)": {
+    x: "3 3 2 6 6 2 3",
+    d: "Chat de gouttière noir, rival de Tom|Black alley cat, Tom's rival|Gato callejero negro, rival de Tom",
+    f: {
+      rom: "Il dispute à Tom l'attention de Toodles.|He competes with Tom for Toodles's attention.|Compite con Tom por la atención de Toodles.",
+      cun: "Il essaie de voler la place de Tom dans la maison.|He tries to steal Tom's place in the house.|Intenta quitarle a Tom su sitio en la casa.",
+      soc: "Il traîne avec une bande de chats de gouttière.|He hangs out with a gang of alley cats.|Va con una pandilla de gatos callejeros.",
+    },
+  },
+  "Toodles Galore": {
+    x: "10 9 4 2 4 3 3",
+    d: "Chatte élégante que Tom et Butch tentent de séduire|Elegant cat that Tom and Butch try to woo|Gata elegante a la que Tom y Butch intentan conquistar",
+    f: {
+      bea: "Elle fait tourner la tête de tous les chats.|She turns every cat's head.|Hace que todos los gatos se giren.",
+      rom: "Tom tente sans cesse de la séduire.|Tom keeps trying to win her over.|Tom intenta conquistarla sin parar.",
+      tal: "Elle ne parle presque jamais.|She almost never speaks.|Casi nunca habla.",
+    },
+  },
+  "Tyke": {
+    x: "8 2 9 1 4 1 2",
+    d: "Chiot de Spike que son père protège farouchement|Spike's puppy, whom his father fiercely protects|Cachorro de Spike al que su padre protege con fiereza",
+    f: {
+      cut: "Il est minuscule et adorable.|He's tiny and adorable.|Es diminuto y adorable.",
+      unl: "Tom se fait corriger chaque fois qu'il dérange Tyke.|Tom gets beaten up every time he bothers Tyke.|Tom recibe una paliza cada vez que molesta a Tyke.",
+      kin: "Il est très proche de son père Spike.|He's very close to his father Spike.|Está muy unido a su padre Spike.",
+    },
+  },
+  "Zaza Vanderquack": {
+    x: "6 5 9 3 9 3 5",
+    d: "Petite-fille de Mme Beakley passionnée d'aventures|Mrs. Beakley's adventure-loving granddaughter|Nieta de la señora Beakley apasionada por la aventura",
+    f: {
+      bra: "Elle fonce dans toutes les aventures avec les neveux de Donald.|She dives into every adventure with Donald's nephews.|Se lanza a todas las aventuras con los sobrinos de Donald.",
+      int: "Elle connaît par cœur les mystères de la famille Picsou.|She knows the Duck family's mysteries by heart.|Se sabe de memoria los misterios de la familia McPato.",
+      soc: "Elle rêve d'avoir des amis et adore Riri, Fifi et Loulou.|She longs for friends and adores Huey, Dewey and Louie.|Sueña con tener amigos y adora a Juanito, Jorgito y Jaimito.",
+    },
+  },
+  "Mme Beakley": {
+    x: "5 6 9 8 3 1 10",
+    d: "Gouvernante de Picsou et ancienne espionne d'élite|Scrooge's housekeeper and former elite spy|Ama de llaves de McPato y antigua espía de élite",
+    f: {
+      str: "Elle met K.-O. des ennemis bien plus grands qu'elle.|She knocks out enemies much bigger than her.|Noquea a enemigos mucho más grandes que ella.",
+      org: "Elle tient le manoir de Picsou d'une main de fer.|She runs Scrooge's mansion with an iron hand.|Dirige la mansión de McPato con mano de hierro.",
+      hon: "Elle a été agente secrète pour l'organisation S.H.U.S.H.|She was a secret agent for S.H.U.S.H.|Fue agente secreta de la organización S.H.U.S.H.",
+    },
+  },
+  "Gripsou": {
+    x: "2 5 2 8 3 1 6",
+    d: "Milliardaire écossais rival de Picsou, prêt à tout tricher|Scottish billionaire rival of Scrooge who'll cheat at anything|Multimillonario escocés rival de McPato, capaz de hacer trampa en todo",
+    f: {
+      ric: "Il est le deuxième canard le plus riche du monde.|He's the second-richest duck in the world.|Es el segundo pato más rico del mundo.",
+      tem: "Il enrage d'être toujours battu par Picsou.|He rages at always being beaten by Scrooge.|Se enfurece por perder siempre contra McPato.",
+      hon: "Il ment même sur ses origines écossaises.|He even lies about his Scottish origins.|Miente incluso sobre su origen escocés.",
+    },
+  },
+  "Professeur Chen": {
+    x: "3 4 6 7 6 3 6",
+    d: "Professeur Pokémon de Bourg Palette qui offre le premier Pokémon|Pokémon professor of Pallet Town who gives the first Pokémon|Profesor Pokémon de Pueblo Paleta que entrega el primer Pokémon",
+    f: {
+      int: "Il est un grand spécialiste de la recherche Pokémon.|He's a leading Pokémon researcher.|Es un gran especialista en investigación Pokémon.",
+      kin: "Il remet Pikachu à Sacha.|He gives Pikachu to Ash.|Le entrega Pikachu a Ash.",
+      tal: "Il compose des haïkus sur les Pokémon.|He writes haiku about Pokémon.|Escribe haikus sobre Pokémon.",
+    },
+  },
+  "Régis": {
+    x: "6 8 4 6 5 3 5",
+    d: "Rival arrogant de Sacha et petit-fils du Professeur Chen|Ash's arrogant rival and Professor Oak's grandson|Rival arrogante de Ash y nieto del Profesor Oak",
+    f: {
+      tem: "Il se moque de Sacha à chaque rencontre.|He mocks Ash at every meeting.|Se burla de Ash cada vez que se ven.",
+      soc: "Il se déplace entouré de pom-pom girls au début.|He travels with a cheerleader squad at first.|Al principio viaja con un grupo de animadoras.",
+      int: "Il devient chercheur Pokémon comme son grand-père.|He becomes a Pokémon researcher like his grandfather.|Se convierte en investigador Pokémon como su abuelo.",
+    },
+  },
+  "Lucario": {
+    x: "8 5 9 7 2 2 8",
+    d: "Pokémon loyal qui maîtrise l'aura et parle par télépathie|Loyal Pokémon who masters aura and speaks telepathically|Pokémon leal que domina el aura y habla por telepatía",
+    f: {
+      int: "Il communique par télépathie.|He communicates telepathically.|Se comunica por telepatía.",
+      kin: "Il reste fidèle à son ancien maître Sir Aaron.|He stays loyal to his former master Sir Aaron.|Sigue fiel a su antiguo maestro Sir Aaron.",
+      bra: "Il donne son aura pour sauver l'Arbre du commencement.|He gives his aura to save the Tree of Beginning.|Da su aura para salvar el Árbol del Origen.",
+    },
+  },
+  "Ectoplasma": {
+    x: "3 2 5 2 7 1 2",
+    d: "Pokémon spectre farceur au grand sourire|Prankster ghost Pokémon with a big grin|Pokémon fantasma bromista de gran sonrisa",
+    f: {
+      cun: "Il adore effrayer et jouer des tours.|He loves scaring people and playing tricks.|Le encanta asustar y gastar bromas.",
+      scr: "Il se cache dans les ombres.|He hides in shadows.|Se esconde en las sombras.",
+      hum: "Il fait rire Sacha et ses amis à Lavanville.|He makes Ash and his friends laugh in Lavender Town.|Hace reír a Ash y sus amigos en Pueblo Lavanda.",
+    },
+  },
+  "Togepi": {
+    x: "9 2 9 1 7 1 1",
+    d: "Bébé Pokémon dans une coquille d'œuf, protégé d'Ondine|Baby Pokémon in an eggshell, cared for by Misty|Pokémon bebé en una cáscara de huevo, cuidado por Misty",
+    f: {
+      cut: "Il sort de son œuf et prend Ondine pour sa mère.|He hatches and thinks Misty is his mother.|Sale del huevo y cree que Misty es su madre.",
+      tal: "Il ne dit que « Togepi ».|He only says \"Togepi\".|Solo dice \"Togepi\".",
+      kin: "Il apporte la joie autour de lui.|He spreads joy around him.|Contagia alegría a su alrededor.",
+    },
+  },
+  "Aurore (Pokémon)": {
+    x: "8 9 7 5 7 4 6",
+    d: "Coordinatrice Pokémon qui voyage avec Sacha à Sinnoh|Pokémon Coordinator who travels with Ash in Sinnoh|Coordinadora Pokémon que viaja con Ash en Sinnoh",
+    f: {
+      tal: "Elle participe aux concours Pokémon.|She competes in Pokémon Contests.|Compite en los Concursos Pokémon.",
+      sty: "Elle prend grand soin de sa coiffure.|She takes great care of her hair.|Cuida mucho su peinado.",
+      tem: "Elle répète « Pas de souci ! » même quand elle est inquiète.|She says \"No need to worry!\" even when worried.|Repite \"¡No hay de qué preocuparse!\" aunque esté preocupada.",
+    },
+  },
+  "Flora (Pokémon)": {
+    x: "8 8 7 5 7 5 6",
+    d: "Coordinatrice Pokémon qui découvre l'aventure à Hoenn|Pokémon Coordinator discovering adventure in Hoenn|Coordinadora Pokémon que descubre la aventura en Hoenn",
+    f: {
+      tal: "Elle se lance dans les concours Pokémon.|She takes up Pokémon Contests.|Se inicia en los Concursos Pokémon.",
+      glu: "Elle adore goûter la cuisine de chaque ville.|She loves tasting each town's food.|Le encanta probar la comida de cada ciudad.",
+      rom: "Elle a une rivalité amicale avec Drew.|She has a friendly rivalry with Drew.|Tiene una rivalidad amistosa con Drew.",
+    },
+  },
+  "Niffty": {
+    x: "6 6 6 3 7 3 10",
+    d: "Petite femme de ménage cyclope obsédée par la propreté|Tiny one-eyed housekeeper obsessed with cleanliness|Pequeña limpiadora cíclope obsesionada con la limpieza",
+    f: {
+      org: "Elle nettoie l'hôtel avec frénésie.|She cleans the hotel frantically.|Limpia el hotel con frenesí.",
+      scr: "Elle devient violente face aux insectes.|She turns violent when she sees bugs.|Se vuelve violenta ante los insectos.",
+      tal: "Elle parle vite et sans arrêt.|She talks fast and nonstop.|Habla rápido y sin parar.",
+    },
+  },
+  "Sir Pentious": {
+    x: "4 8 4 5 6 5 3",
+    d: "Démon serpent inventeur qui veut conquérir l'enfer|Snake demon inventor who wants to conquer Hell|Demonio serpiente inventor que quiere conquistar el infierno",
+    f: {
+      int: "Il construit des dirigeables et des machines steampunk.|He builds airships and steampunk machines.|Construye dirigibles y máquinas steampunk.",
+      unl: "Ses plans échouent face à Alastor.|His plans fail against Alastor.|Sus planes fracasan ante Alastor.",
+      rom: "Il a le béguin pour Cherri Bomb.|He has a crush on Cherri Bomb.|Le gusta Cherri Bomb.",
+    },
+  },
+  "Batgirl": {
+    x: "8 7 8 5 6 5 8",
+    d: "Fille du commissaire Gordon qui combat le crime masquée|Commissioner Gordon's daughter who fights crime masked|Hija del comisario Gordon que combate el crimen enmascarada",
+    f: {
+      hon: "Elle cache son identité à son père.|She hides her identity from her father.|Oculta su identidad a su padre.",
+      int: "Elle est douée en informatique et en enquête.|She's skilled in computers and detective work.|Es experta en informática e investigación.",
+      bra: "Elle affronte les criminels de Gotham sans pouvoirs.|She takes on Gotham's criminals without superpowers.|Se enfrenta a los criminales de Gotham sin superpoderes.",
+    },
+  },
+  "Le Sphinx": {
+    x: "3 8 1 6 5 2 6",
+    d: "Criminel obsédé par les énigmes qu'il laisse sur ses crimes|Criminal obsessed with leaving riddles at his crimes|Criminal obsesionado con dejar acertijos en sus crímenes",
+    f: {
+      int: "Il défie Batman avec des énigmes complexes.|He challenges Batman with complex riddles.|Desafía a Batman con acertijos complejos.",
+      sty: "Il porte un costume vert couvert de points d'interrogation.|He wears a green suit covered in question marks.|Lleva un traje verde lleno de signos de interrogación.",
+      tem: "Il ne supporte pas qu'on résolve ses énigmes.|He can't stand his riddles being solved.|No soporta que resuelvan sus acertijos.",
+    },
+  },
+  "Killer Croc": {
+    x: "0 1 2 4 1 0 1",
+    d: "Criminel à peau de crocodile qui vit dans les égouts de Gotham|Crocodile-skinned criminal living in Gotham's sewers|Criminal con piel de cocodrilo que vive en las alcantarillas de Gotham",
+    f: {
+      str: "Il possède une force et une peau écailleuse surhumaines.|He has superhuman strength and scaly skin.|Tiene una fuerza sobrehumana y piel escamosa.",
+      scr: "Son apparence terrifie les habitants de Gotham.|His appearance terrifies Gotham's people.|Su aspecto aterra a los habitantes de Gotham.",
+      unl: "Il est rejeté à cause de sa maladie de peau.|He's an outcast because of his skin condition.|Es rechazado por su enfermedad de piel.",
+    },
+  },
+  "Ra's al Ghul": {
+    x: "4 7 3 9 2 4 10",
+    d: "Chef immortel de la Ligue des ombres qui veut purifier la Terre|Immortal leader of the League of Shadows who wants to purify Earth|Líder inmortal de la Liga de las Sombras que quiere purificar la Tierra",
+    f: {
+      lea: "Il commande la Ligue des assassins.|He commands the League of Assassins.|Comanda la Liga de Asesinos.",
+      str: "Il vit des siècles grâce aux puits de Lazare.|He lives for centuries thanks to the Lazarus Pits.|Vive siglos gracias a los Pozos de Lázaro.",
+      rom: "Il veut que Batman épouse sa fille Talia.|He wants Batman to marry his daughter Talia.|Quiere que Batman se case con su hija Talia.",
+    },
+  },
+  "Gueule d'argile": {
+    x: "4 3 4 6 4 3 2",
+    d: "Acteur transformé en monstre d'argile capable de prendre toutes les formes|Actor turned into a shapeshifting clay monster|Actor convertido en un monstruo de barro que cambia de forma",
+    f: {
+      unl: "Un produit chimique le transforme en masse d'argile.|A chemical turns him into a mass of clay.|Un producto químico lo convierte en una masa de barro.",
+      cun: "Il imite n'importe qui pour tromper Batman.|He impersonates anyone to fool Batman.|Imita a cualquiera para engañar a Batman.",
+      tal: "Il était une star de cinéma avant son accident.|He was a movie star before his accident.|Era una estrella de cine antes de su accidente.",
+    },
+  },
+  "Le Chapelier fou (Batman)": {
+    x: "3 6 2 6 2 7 4",
+    d: "Scientifique obsédé par Alice qui contrôle les esprits|Alice-obsessed scientist who controls minds|Científico obsesionado con Alicia que controla las mentes",
+    f: {
+      cun: "Il contrôle les gens avec des puces cachées dans des chapeaux.|He controls people with chips hidden in hats.|Controla a la gente con chips escondidos en sombreros.",
+      rom: "Il est obsédé par sa collègue Alice.|He's obsessed with his colleague Alice.|Está obsesionado con su compañera Alice.",
+      sty: "Il s'habille comme le Chapelier d'Alice au pays des merveilles.|He dresses like the Hatter from Alice in Wonderland.|Se viste como el Sombrerero de Alicia.",
+    },
+  },
+  "Darkseid": {
+    x: "0 5 2 10 2 0 9",
+    d: "Tyran d'Apokolips qui cherche l'équation d'anti-vie|Tyrant of Apokolips seeking the Anti-Life Equation|Tirano de Apokolips que busca la Ecuación de la Antivida",
+    f: {
+      evi: "Il veut asservir toute la galaxie.|He wants to enslave the whole galaxy.|Quiere esclavizar a toda la galaxia.",
+      str: "Il lance des rayons Oméga de ses yeux.|He fires Omega Beams from his eyes.|Dispara Rayos Omega por los ojos.",
+      lea: "Il règne sur Apokolips d'une main de fer.|He rules Apokolips with an iron fist.|Gobierna Apokolips con mano de hierro.",
+    },
+  },
+  "Brainiac": {
+    x: "2 2 0 8 0 0 10",
+    d: "Intelligence artificielle qui collectionne les savoirs avant de détruire les planètes|AI that collects knowledge before destroying planets|Inteligencia artificial que recopila conocimientos antes de destruir planetas",
+    f: {
+      int: "Il stocke toute la connaissance de chaque planète.|He stores all the knowledge of each planet.|Almacena todo el conocimiento de cada planeta.",
+      evi: "Il a détruit Krypton après en avoir copié les données.|He destroyed Krypton after copying its data.|Destruyó Krypton tras copiar sus datos.",
+      soc: "Il considère les êtres vivants comme insignifiants.|He considers living beings insignificant.|Considera insignificantes a los seres vivos.",
+    },
+  },
+  "Hawkgirl": {
+    x: "8 7 3 7 4 7 6",
+    d: "Guerrière ailée de Thanagar armée d'une masse|Winged Thanagarian warrior with a mace|Guerrera alada de Thanagar armada con una maza",
+    f: {
+      str: "Elle se bat avec une masse de métal Nth.|She fights with an Nth metal mace.|Lucha con una maza de metal Nth.",
+      hon: "Elle était une espionne pour l'invasion de Thanagar.|She was a spy for the Thanagarian invasion.|Era una espía para la invasión thanagariana.",
+      rom: "Elle vit une histoire d'amour avec Green Lantern John Stewart.|She has a romance with Green Lantern John Stewart.|Tiene un romance con Green Lantern John Stewart.",
+    },
+  },
+  "Trixie Tang": {
+    x: "9 9 3 6 2 4 4",
+    d: "Fille la plus populaire de l'école, objet de l'amour de Timmy|Most popular girl at school, the object of Timmy's crush|Chica más popular del colegio, amor platónico de Timmy",
+    f: {
+      ric: "Elle vient d'une famille très riche.|She comes from a very rich family.|Viene de una familia muy rica.",
+      soc: "Elle ne fréquente que les enfants populaires.|She only hangs out with the popular kids.|Solo se junta con los niños populares.",
+      hon: "Elle cache qu'elle aime les bandes dessinées.|She hides that she loves comic books.|Oculta que le encantan los cómics.",
+    },
+  },
+  "Phoebe Heyerdahl": {
+    x: "5 4 9 2 3 4 9",
+    d: "Meilleure amie studieuse et loyale de Helga|Helga's studious, loyal best friend|Mejor amiga estudiosa y leal de Helga",
+    f: {
+      int: "Elle est la meilleure élève de la classe.|She's the top student in class.|Es la mejor alumna de la clase.",
+      kin: "Elle reste fidèle à Helga malgré son caractère.|She stays loyal to Helga despite her temper.|Sigue fiel a Helga pese a su carácter.",
+      rom: "Elle a un faible pour Gérald.|She has a soft spot for Gerald.|Le gusta Gerald.",
+    },
+  },
+  "Grand-papa Phil": {
+    x: "2 3 7 4 8 5 3",
+    d: "Grand-père excentrique d'Arnold qui tient une pension|Arnold's eccentric grandfather who runs a boarding house|Abuelo excéntrico de Arnold que regenta una pensión",
+    f: {
+      hum: "Il joue des tours et raconte des histoires invraisemblables.|He plays tricks and tells tall tales.|Gasta bromas y cuenta historias inverosímiles.",
+      kin: "Il élève Arnold avec sa femme Gertie.|He raises Arnold with his wife Gertie.|Cría a Arnold con su esposa Gertie.",
+      rom: "Il adore sa femme excentrique, Grand-maman.|He adores his eccentric wife, Grandma.|Adora a su excéntrica esposa, la abuela.",
+    },
+  },
+  "Harold Berman": {
+    x: "3 3 5 3 7 2 2",
+    d: "Grand costaud gourmand et pleurnichard de la classe d'Arnold|Big, greedy, whiny kid in Arnold's class|Grandullón glotón y llorón de la clase de Arnold",
+    f: {
+      glu: "Il mange tout le temps.|He eats all the time.|Come todo el tiempo.",
+      tem: "Il menace les autres mais pleure facilement.|He threatens others but cries easily.|Amenaza a los demás pero llora con facilidad.",
+      tal: "Il prépare sa bar-mitzvah sans enthousiasme.|He reluctantly prepares for his bar mitzvah.|Prepara su bar mitzvá sin entusiasmo.",
+    },
+  },
+  "Susie Carmichael": {
+    x: "7 7 8 8 7 3 6",
+    d: "Voisine courageuse des bébés, la seule qui tienne tête à Angelica|The babies' brave neighbor, the only one who stands up to Angelica|Vecina valiente de los bebés, la única que planta cara a Angelica",
+    f: {
+      bra: "Elle défend les bébés contre Angelica.|She defends the babies against Angelica.|Defiende a los bebés de Angelica.",
+      tal: "Elle adore chanter.|She loves to sing.|Le encanta cantar.",
+      kin: "Elle aide ses amis à résoudre leurs problèmes.|She helps her friends solve their problems.|Ayuda a sus amigos a resolver sus problemas.",
+    },
+  },
+  "Grand-père Lou": {
+    x: "2 3 6 3 9 2 2",
+    d: "Grand-père bougon qui s'endort en gardant les bébés|Grumpy grandpa who falls asleep while babysitting|Abuelo gruñón que se duerme cuidando a los bebés",
+    f: {
+      laz: "Il s'endort dès qu'il garde les enfants.|He nods off whenever he's watching the kids.|Se queda dormido cada vez que cuida a los niños.",
+      tal: "Il raconte sans fin ses souvenirs de guerre.|He endlessly tells his war stories.|Cuenta sin fin sus recuerdos de guerra.",
+      rom: "Il se remarie avec Lulu.|He remarries, to Lulu.|Se vuelve a casar con Lulu.",
+    },
+  },
+  "Dil Pickles": {
+    x: "8 3 6 1 6 0 2",
+    d: "Petit frère de Tommy, bébé étrange et capricieux|Tommy's little brother, an odd and fussy baby|Hermano pequeño de Tommy, un bebé raro y caprichoso",
+    f: {
+      unl: "Sa naissance pousse Tommy à vouloir le ramener à l'hôpital.|His birth makes Tommy want to take him back to the hospital.|Su nacimiento hace que Tommy quiera devolverlo al hospital.",
+      tem: "Il pleure et réclame toute l'attention.|He cries and demands all the attention.|Llora y exige toda la atención.",
+      int: "Plus tard, il devient passionné d'extraterrestres.|Later, he becomes obsessed with aliens.|Más tarde se obsesiona con los extraterrestres.",
+    },
+  },
+  "Kevin (Ed, Edd et Eddy)": {
+    x: "6 7 4 6 5 2 5",
+    d: "Sportif du quartier qui traite les trois Ed de « crétins »|Cul-de-sac jock who calls the Eds \"dorks\"|Deportista del barrio que llama \"bobos\" a los Ed",
+    f: {
+      tem: "Il méprise les Ed et leurs arnaques.|He despises the Eds and their scams.|Desprecia a los Ed y sus estafas.",
+      sty: "Il porte toujours sa casquette à l'envers.|He always wears his cap backwards.|Siempre lleva la gorra al revés.",
+      soc: "Il est populaire auprès des enfants du quartier.|He's popular with the cul-de-sac kids.|Es popular entre los niños del barrio.",
+    },
+  },
+  "Les Sœurs Kanker": {
+    x: "2 3 3 6 6 9 2",
+    d: "Trois sœurs terribles qui harcèlent les Ed par amour|Three terrible sisters who chase the Eds out of love|Tres hermanas terribles que acosan a los Ed por amor",
+    f: {
+      rom: "Elles poursuivent les trois Ed pour les embrasser.|They chase the three Eds to kiss them.|Persiguen a los tres Ed para besarlos.",
+      tem: "Elles se battent entre elles sans arrêt.|They fight each other nonstop.|Se pelean entre ellas sin parar.",
+      scr: "Les Ed sont terrifiés par elles.|The Eds are terrified of them.|Los Ed les tienen pánico.",
+    },
+  },
+  "Jean Grey": {
+    x: "9 7 9 7 6 8 8",
+    d: "Télépathe des X-Men habitée par la Force Phénix|X-Men telepath possessed by the Phoenix Force|Telépata de los X-Men poseída por la Fuerza Fénix",
+    f: {
+      str: "Elle devient le Phénix, d'une puissance cosmique.|She becomes the Phoenix, with cosmic power.|Se convierte en Fénix, con un poder cósmico.",
+      rom: "Elle est l'amour de Cyclope, convoitée par Wolverine.|She's Cyclops's love, coveted by Wolverine.|Es el amor de Cíclope, deseada por Lobezno.",
+      unl: "Le Phénix noir la pousse à se sacrifier.|The Dark Phoenix drives her to sacrifice herself.|El Fénix Oscuro la empuja a sacrificarse.",
+    },
+  },
+  "Malicia": {
+    x: "8 8 5 4 5 7 4",
+    d: "Mutante du Sud qui absorbe les pouvoirs au toucher|Southern mutant who absorbs powers by touch|Mutante sureña que absorbe poderes al tocar",
+    f: {
+      unl: "Elle ne peut toucher personne sans lui voler son énergie.|She can't touch anyone without draining them.|No puede tocar a nadie sin robarle la energía.",
+      rom: "Elle vit une histoire compliquée avec Gambit.|She has a complicated romance with Gambit.|Vive un romance complicado con Gambit.",
+      str: "Elle a absorbé la force et le vol de Miss Marvel.|She absorbed Ms. Marvel's strength and flight.|Absorbió la fuerza y el vuelo de Ms. Marvel.",
+    },
+  },
+  "Gambit": {
+    x: "8 8 4 4 7 9 4",
+    d: "Voleur cajun qui charge les cartes d'énergie explosive|Cajun thief who charges playing cards with explosive energy|Ladrón cajún que carga las cartas con energía explosiva",
+    f: {
+      str: "Il lance des cartes chargées d'énergie cinétique.|He throws cards charged with kinetic energy.|Lanza cartas cargadas de energía cinética.",
+      rom: "Il drague Malicia sans relâche.|He relentlessly flirts with Rogue.|Coquetea con Pícara sin descanso.",
+      sty: "Il porte un long manteau et appelle Malicia « chérie ».|He wears a long coat and calls Rogue \"chère\".|Lleva un abrigo largo y llama \"chère\" a Pícara.",
+    },
+  },
+  "Diablo (X-Men)": {
+    x: "4 6 8 2 7 6 5",
+    d: "Mutant à l'apparence démoniaque qui se téléporte|Demonic-looking mutant who teleports|Mutante de aspecto demoníaco que se teletransporta",
+    f: {
+      spd: "Il se téléporte dans un nuage de fumée.|He teleports in a puff of smoke.|Se teletransporta en una nube de humo.",
+      kin: "Il est profondément croyant et bienveillant.|He's deeply religious and kind-hearted.|Es profundamente creyente y bondadoso.",
+      unl: "Son apparence lui vaut d'être rejeté.|His appearance gets him rejected.|Su aspecto hace que lo rechacen.",
+    },
+  },
+  "Mystique": {
+    x: "7 7 1 7 2 2 8",
+    d: "Mutante métamorphe à la peau bleue, mère de Diablo|Blue-skinned shapeshifting mutant, Nightcrawler's mother|Mutante metamorfa de piel azul, madre de Rondador Nocturno",
+    f: {
+      cun: "Elle prend l'apparence de n'importe qui.|She can take anyone's appearance.|Adopta la apariencia de cualquiera.",
+      kin: "Elle a abandonné son fils Kurt.|She abandoned her son Kurt.|Abandonó a su hijo Kurt.",
+      lea: "Elle dirige la Confrérie des mauvais mutants.|She leads the Brotherhood of Evil Mutants.|Dirige la Hermandad de Mutantes Malvados.",
+    },
+  },
+  "Le Fauve": {
+    x: "3 5 9 6 5 3 7",
+    d: "Mutant scientifique à fourrure bleue qui cite les poètes|Blue-furred mutant scientist who quotes poets|Mutante científico de pelaje azul que cita a los poetas",
+    f: {
+      int: "Il est un scientifique et médecin de génie.|He's a brilliant scientist and doctor.|Es un científico y médico genial.",
+      tal: "Il cite la littérature classique en combattant.|He quotes classic literature mid-fight.|Cita literatura clásica en pleno combate.",
+      unl: "Une expérience ratée lui a donné une fourrure bleue.|A failed experiment gave him blue fur.|Un experimento fallido le dio el pelaje azul.",
+    },
+  },
+  "Cecil Stedman": {
+    x: "2 3 4 9 2 0 10",
+    d: "Directeur de l'Agence de défense globale, pragmatique jusqu'au cynisme|Director of the Global Defense Agency, pragmatic to the point of cynicism|Director de la Agencia de Defensa Global, pragmático hasta el cinismo",
+    f: {
+      cun: "Il se téléporte et a des plans de secours pour tout.|He teleports and has a contingency plan for everything.|Se teletransporta y tiene planes de emergencia para todo.",
+      hon: "Il manipule Mark pour servir l'agence.|He manipulates Mark to serve the agency.|Manipula a Mark para que sirva a la agencia.",
+      org: "Il gère les super-héros comme une armée.|He runs superheroes like an army.|Dirige a los superhéroes como un ejército.",
+    },
+  },
+  "Mamie Pig": {
+    x: "5 6 8 5 6 4 7",
+    d: "Grand-mère de Peppa qui adore son jardin et ses poules|Peppa's grandmother who loves her garden and hens|Abuela de Peppa que adora su jardín y sus gallinas",
+    f: {
+      glu: "Elle prépare des gâteaux et des confitures.|She makes cakes and jams.|Prepara pasteles y mermeladas.",
+      kin: "Elle accueille souvent Peppa et George chez elle.|She often has Peppa and George over.|Recibe a menudo a Peppa y George en su casa.",
+      org: "Elle s'occupe avec soin de son potager.|She carefully tends her vegetable garden.|Cuida con esmero su huerto.",
+    },
+  },
+  "La Veuve Noire": {
+    x: "9 8 4 8 4 5 9",
+    d: "Espionne russe experte en combat devenue Avenger|Russian spy and combat expert turned Avenger|Espía rusa experta en combate convertida en Vengadora",
+    f: {
+      cun: "Elle infiltre et manipule ses ennemis avec aisance.|She infiltrates and manipulates enemies with ease.|Se infiltra y manipula a sus enemigos con facilidad.",
+      str: "Elle maîtrise de nombreux arts martiaux.|She's mastered many martial arts.|Domina numerosas artes marciales.",
+      hon: "Elle cache un passé d'espionne du KGB.|She hides a past as a KGB spy.|Oculta un pasado de espía del KGB.",
+    },
+  },
+  "Loki": {
+    x: "8 8 0 4 6 3 4",
+    d: "Dieu nordique de la malice, frère adoptif de Thor|Norse god of mischief, Thor's adoptive brother|Dios nórdico del engaño, hermano adoptivo de Thor",
+    f: {
+      cun: "Il trompe ses ennemis avec illusions et métamorphoses.|He fools enemies with illusions and shapeshifting.|Engaña a sus enemigos con ilusiones y metamorfosis.",
+      evi: "Il complote sans cesse pour prendre le trône d'Asgard.|He constantly schemes to seize Asgard's throne.|Conspira sin cesar para hacerse con el trono de Asgard.",
+      tem: "Il jalouse son frère Thor.|He's jealous of his brother Thor.|Tiene celos de su hermano Thor.",
+    },
+  },
+  "Thanos": {
+    x: "0 4 3 10 1 4 9",
+    d: "Titan fou qui veut rassembler les Pierres d'infinité|Mad Titan who wants to gather the Infinity Stones|Titán loco que quiere reunir las Gemas del Infinito",
+    f: {
+      evi: "Il veut anéantir la moitié de l'univers.|He wants to wipe out half the universe.|Quiere aniquilar a la mitad del universo.",
+      str: "Le Gant de l'infini le rend presque tout-puissant.|The Infinity Gauntlet makes him nearly all-powerful.|El Guantelete del Infinito le hace casi omnipotente.",
+      rom: "Il est amoureux de la Mort personnifiée.|He's in love with Death personified.|Está enamorado de la Muerte personificada.",
+    },
+  },
+  "Black Panther": {
+    x: "9 9 9 10 4 4 9",
+    d: "Roi du Wakanda et super-héros en costume de vibranium|King of Wakanda and superhero in a vibranium suit|Rey de Wakanda y superhéroe con traje de vibranio",
+    f: {
+      lea: "Il règne sur le Wakanda, nation la plus avancée du monde.|He rules Wakanda, the world's most advanced nation.|Gobierna Wakanda, la nación más avanzada del mundo.",
+      int: "Il est un génie scientifique et stratège.|He's a scientific genius and strategist.|Es un genio científico y estratega.",
+      ric: "Son pays possède tout le vibranium.|His country owns all the vibranium.|Su país posee todo el vibranio.",
+    },
+  },
+  "Jet (Avatar)": {
+    x: "8 7 2 8 7 6 5",
+    d: "Chef charismatique des Combattants de la liberté, prêt à tout|Charismatic leader of the Freedom Fighters, willing to do anything|Líder carismático de los Luchadores por la Libertad, capaz de todo",
+    f: {
+      lea: "Il dirige une bande d'orphelins rebelles dans la forêt.|He leads a band of rebel orphans in the forest.|Dirige una banda de huérfanos rebeldes en el bosque.",
+      hon: "Il ment à Aang et ses amis pour inonder un village.|He lies to Aang and his friends to flood a village.|Miente a Aang y a sus amigos para inundar una aldea.",
+      sty: "Il mâchonne toujours un brin de paille.|He's always chewing a piece of wheat.|Siempre mastica una brizna de trigo.",
+    },
+  },
+  "Roi Bumi": {
+    x: "3 3 4 9 9 4 3",
+    d: "Vieux roi d'Omashu fantasque et maître de la terre surpuissant|Whimsical old king of Omashu and mighty earthbender|Viejo rey excéntrico de Omashu y poderoso maestro tierra",
+    f: {
+      hum: "Il éclate d'un rire fou à tout propos.|He bursts into mad laughter at everything.|Suelta carcajadas locas por cualquier cosa.",
+      str: "Il libère Omashu seul pendant l'éclipse.|He liberates Omashu single-handedly during the eclipse.|Libera Omashu él solo durante el eclipse.",
+      kin: "Il est un vieil ami d'enfance d'Aang.|He's Aang's old childhood friend.|Es un viejo amigo de infancia de Aang.",
+    },
+  },
+  "Le Vieux McGucket": {
+    x: "1 1 6 3 9 3 1",
+    d: "Inventeur génial devenu fou à cause de son effaceur de mémoire|Brilliant inventor driven mad by his memory eraser|Inventor genial enloquecido por su borrador de memoria",
+    f: {
+      int: "Il a cofondé les recherches de Ford sur l'étrange.|He co-founded Ford's research into the weird.|Cofundó las investigaciones de Ford sobre lo extraño.",
+      unl: "Il a effacé ses propres souvenirs jusqu'à la folie.|He erased his own memories until he went mad.|Borró sus propios recuerdos hasta volverse loco.",
+      ric: "Il devient riche à la fin grâce à ses inventions.|He ends up rich thanks to his inventions.|Al final se hace rico gracias a sus inventos.",
+    },
+  },
+  "Agent Barbrady": {
+    x: "2 3 9 1 6 1 1",
+    d: "Policier incompétent de South Park, longtemps illettré|South Park's incompetent cop, illiterate for years|Policía incompetente de South Park, analfabeto durante años",
+    f: {
+      clu: "Il ne résout aucune enquête.|He never solves a case.|No resuelve ningún caso.",
+      unl: "Il apprend à lire à l'âge adulte.|He learns to read as an adult.|Aprende a leer de adulto.",
+      tal: "Il répète « Circulez, il n'y a rien à voir ».|He repeats \"Move along, nothing to see here\".|Repite \"Circulen, aquí no hay nada que ver\".",
+    },
+  },
+  "Mortimer Mouse": {
+    x: "6 8 1 5 7 6 5",
+    d: "Rival vantard et charmeur de Mickey qui drague Minnie|Mickey's boastful, smooth rival who flirts with Minnie|Rival fanfarrón y seductor de Mickey que coquetea con Minnie",
+    f: {
+      rom: "Il tente de séduire Minnie devant Mickey.|He tries to woo Minnie in front of Mickey.|Intenta seducir a Minnie delante de Mickey.",
+      cun: "Il triche pour l'emporter sur Mickey.|He cheats to beat Mickey.|Hace trampa para ganar a Mickey.",
+      tal: "Il se vante sans cesse.|He brags constantly.|Presume constantemente.",
+    },
+  },
+  "Terra (Teen Titans)": {
+    x: "8 6 2 6 5 7 2",
+    d: "Adolescente géokinésiste qui trahit les Titans pour Slade|Teenage geokinetic who betrays the Titans for Slade|Adolescente geoquinética que traiciona a los Titanes por Slade",
+    f: {
+      hon: "Elle espionne les Titans pour le compte de Slade.|She spies on the Titans for Slade.|Espía a los Titanes para Slade.",
+      rom: "Elle vit une romance avec Beast Boy.|She has a romance with Beast Boy.|Vive un romance con Chico Bestia.",
+      unl: "Elle finit pétrifiée après s'être sacrifiée.|She ends up turned to stone after sacrificing herself.|Acaba petrificada tras sacrificarse.",
+    },
+  },
+  "Sevika": {
+    x: "4 5 4 7 2 1 8",
+    d: "Bras droit de Silco au bras mécanique, redoutable combattante|Silco's mechanical-armed right hand, a fearsome fighter|Mano derecha de Silco con brazo mecánico, temible luchadora",
+    f: {
+      str: "Son bras mécanique injecte du Shimmer.|Her mechanical arm injects Shimmer.|Su brazo mecánico inyecta Shimmer.",
+      unl: "Jinx lui fait perdre son bras lors d'une attaque.|Jinx costs her her arm in an attack.|Jinx le hace perder el brazo en un ataque.",
+      soc: "Elle joue aux cartes dans les bars de Zaun.|She plays cards in Zaun's bars.|Juega a las cartas en los bares de Zaun.",
+    },
+  },
+  "Adam (Hazbin Hotel)": {
+    x: "4 5 2 7 9 1 2",
+    d: "Premier homme devenu chef arrogant des exterminateurs angéliques|First man turned arrogant leader of the angelic Exorcists|Primer hombre convertido en arrogante líder de los exterminadores",
+    f: {
+      tem: "Il est grossier et colérique avec tout le monde.|He's rude and hot-tempered with everyone.|Es grosero y colérico con todo el mundo.",
+      lea: "Il dirige les exterminations annuelles en enfer.|He leads the yearly exterminations in Hell.|Dirige los exterminios anuales en el infierno.",
+      tal: "Il chante et joue de la guitare électrique.|He sings and plays electric guitar.|Canta y toca la guitarra eléctrica.",
+    },
+  },
+  "Dents-de-Sabre": {
+    x: "1 3 1 10 2 0 2",
+    d: "Mutant sauvage aux griffes acérées, ennemi juré de Wolverine|Feral mutant with sharp claws, Wolverine's archenemy|Mutante salvaje de garras afiladas, archienemigo de Lobezno",
+    f: {
+      evi: "Il traque et tue sans aucune pitié.|He hunts and kills without mercy.|Caza y mata sin piedad.",
+      str: "Il possède un facteur de guérison comme Wolverine.|He has a healing factor like Wolverine.|Tiene un factor curativo como Lobezno.",
+      tem: "Il hait Wolverine depuis des décennies.|He's hated Wolverine for decades.|Odia a Lobezno desde hace décadas.",
+    },
+  },
+  "Señor Senior Senior": {
+    x: "2 10 4 4 6 2 5",
+    d: "Milliardaire retraité qui devient méchant par ennui|Retired billionaire who becomes a villain out of boredom|Multimillonario retirado que se vuelve villano por aburrimiento",
+    f: {
+      ric: "Il possède une île entière.|He owns an entire island.|Es dueño de una isla entera.",
+      laz: "Il apprend la méchanceté comme un passe-temps.|He takes up villainy as a hobby.|Se dedica a la maldad como pasatiempo.",
+      kin: "Il essaie de faire de son fils un vrai méchant.|He tries to make his son a real villain.|Intenta convertir a su hijo en un auténtico villano.",
+    },
+  },
 };
