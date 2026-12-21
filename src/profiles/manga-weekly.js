@@ -2998,4 +2998,409 @@ module.exports = {
       kin: "Elle finit par faire un contrat avec Subaru.|She eventually forms a contract with Subaru.|Acaba firmando un contrato con Subaru.",
     },
   },
+  "Kawaki": {
+    x: "7 5 5 6 3 4 6",
+    d: "Garçon recueilli par Naruto, porteur du sceau Karma|Boy taken in by Naruto who bears the Karma seal|Chico acogido por Naruto, portador del sello Karma",
+    f: {
+      unl: "Il a été maltraité par son père puis transformé en réceptacle par Kara.|He was abused by his father, then turned into a vessel by Kara.|Su padre lo maltrató y luego Kara lo convirtió en recipiente.",
+      kin: "Il voue une loyauté absolue à Naruto, qui l'a accueilli.|He is fiercely loyal to Naruto, who took him in.|Es ferozmente leal a Naruto, que lo acogió.",
+      tem: "Il est froid et brusque avec presque tout le monde.|He is cold and blunt with almost everyone.|Es frío y brusco con casi todo el mundo.",
+    },
+  },
+  "Himawari Uzumaki": {
+    x: "8 6 8 2 7 2 5",
+    d: "Petite sœur de Boruto, douce mais redoutable quand elle s'énerve|Boruto's little sister, sweet but fearsome when angry|Hermana pequeña de Boruto, dulce pero temible cuando se enfada",
+    f: {
+      str: "Elle met Naruto K.-O. d'un coup de Hakke quand on abîme sa peluche.|She knocks Naruto out with a Gentle Fist strike when her plush toy gets damaged.|Deja K.O. a Naruto con un golpe de Puño Suave cuando le rompen su peluche.",
+      kin: "Elle adore sa famille et veut que son père soit à la maison.|She loves her family and wants her father to be home.|Adora a su familia y quiere que su padre esté en casa.",
+      cut: "Elle a hérité du Byakugan de sa mère Hinata.|She inherited the Byakugan from her mother Hinata.|Heredó el Byakugan de su madre Hinata.",
+    },
+  },
+  "Kaku": {
+    x: "6 6 5 5 5 1 8",
+    d: "Agent du CP9 au long nez qui se change en girafe|Long-nosed CP9 agent who turns into a giraffe|Agente del CP9 de nariz larga que se convierte en jirafa",
+    f: {
+      hon: "Il s'infiltre comme charpentier à Water Seven avant de trahir ses collègues.|He infiltrates Water Seven as a shipwright before betraying his coworkers.|Se infiltra como carpintero en Water Seven antes de traicionar a sus compañeros.",
+      str: "Il mange le fruit du Zoan de la girafe.|He eats the giraffe Zoan Devil Fruit.|Come la fruta Zoan de la jirafa.",
+      hum: "Son nez carré fait rire Zoro pendant leur combat.|His square nose makes Zoro laugh during their fight.|Su nariz cuadrada hace reír a Zoro durante su combate.",
+    },
+  },
+  "Dr Hiluluk": {
+    x: "2 3 10 3 8 3 1",
+    d: "Médecin charlatan au grand cœur qui adopte Chopper|Big-hearted quack doctor who adopts Chopper|Médico charlatán de gran corazón que adopta a Chopper",
+    f: {
+      kin: "Il recueille Chopper, rejeté par tous, et lui donne son nom.|He takes in Chopper, rejected by all, and gives him his name.|Acoge a Chopper, rechazado por todos, y le da su nombre.",
+      unl: "Il mange par erreur un champignon empoisonné apporté par Chopper.|He mistakenly eats a poisonous mushroom Chopper brought him.|Come por error una seta venenosa que le trae Chopper.",
+      rom: "Il rêve de faire fleurir des cerisiers sur l'île enneigée de Drum.|He dreams of making cherry trees bloom on snowy Drum Island.|Sueña con hacer florecer cerezos en la isla nevada de Drum.",
+    },
+  },
+  "Kukaku Shiba": {
+    x: "8 7 8 7 8 2 5",
+    d: "Spécialiste des feux d'artifice manchote qui fait entrer Ichigo au Seireitei|One-armed fireworks expert who launches Ichigo into the Seireitei|Experta en fuegos artificiales manca que lanza a Ichigo al Seireitei",
+    f: {
+      tal: "Elle propulse Ichigo et ses amis au Seireitei avec un canon.|She fires Ichigo and his friends into the Seireitei with a cannon.|Dispara a Ichigo y sus amigos al Seireitei con un cañón.",
+      tem: "Elle frappe son frère Ganju pour un rien.|She hits her brother Ganju over nothing.|Golpea a su hermano Ganju por nada.",
+      sty: "Elle porte une prothèse de bras et un bandeau.|She wears a prosthetic arm and a headband.|Lleva una prótesis de brazo y una cinta.",
+    },
+  },
+  "Coyote Starrk": {
+    x: "7 5 7 6 3 2 2",
+    d: "Espada numéro un, paresseux et rongé par la solitude|Espada number one, lazy and haunted by loneliness|Espada número uno, perezoso y atormentado por la soledad",
+    f: {
+      laz: "Il passe son temps à dormir, même en plein combat.|He spends his time sleeping, even mid-battle.|Se pasa el tiempo durmiendo, incluso en pleno combate.",
+      soc: "Il s'est scindé en deux pour échapper à la solitude.|He split himself in two to escape loneliness.|Se dividió en dos para escapar de la soledad.",
+      unl: "Sa seule présence tuait ceux qui l'approchaient.|His mere presence killed anyone near him.|Su sola presencia mataba a quien se le acercaba.",
+    },
+  },
+  "Dabura": {
+    x: "4 8 2 6 5 1 6",
+    d: "Roi des démons au service de Babidi|Demon King serving Babidi|Rey de los demonios al servicio de Babidi",
+    f: {
+      evi: "Il change ses ennemis en pierre en les crachant dessus.|He turns enemies to stone by spitting on them.|Convierte a sus enemigos en piedra escupiéndoles.",
+      lea: "Il règne sur le monde des démons.|He rules the Demon Realm.|Gobierna el reino de los demonios.",
+      unl: "Majin Boo le transforme en cookie et le mange.|Majin Buu turns him into a cookie and eats him.|Majin Boo lo convierte en galleta y se lo come.",
+    },
+  },
+  "Caulifla": {
+    x: "7 7 3 7 5 3 2",
+    d: "Saiyan de l'univers 6, cheffe de bande au talent brut|Universe 6 Saiyan gang leader with raw talent|Saiyan del universo 6, líder de banda con talento innato",
+    f: {
+      spd: "Elle devient Super Saiyan en quelques minutes.|She becomes a Super Saiyan within minutes.|Se convierte en Super Saiyan en pocos minutos.",
+      lea: "Elle dirige une bande de voyous dans l'univers 6.|She leads a gang of thugs in Universe 6.|Dirige una banda de matones en el universo 6.",
+      str: "Elle fusionne avec Kale pour former Kefla.|She fuses with Kale to form Kefla.|Se fusiona con Kale para formar Kefla.",
+    },
+  },
+  "Mirko": {
+    x: "9 7 6 5 5 2 3",
+    d: "Héroïne lapin numéro cinq, qui fonce seule au combat|Rabbit hero ranked number five who charges into battle alone|Heroína conejo número cinco que se lanza sola al combate",
+    f: {
+      bra: "Elle continue à se battre après avoir perdu un bras.|She keeps fighting after losing an arm.|Sigue luchando tras perder un brazo.",
+      soc: "Elle préfère agir seule, sans acolytes.|She prefers working alone, without sidekicks.|Prefiere actuar sola, sin ayudantes.",
+      spd: "Ses jambes de lapin lui donnent des coups de pied dévastateurs.|Her rabbit legs give her devastating kicks.|Sus piernas de conejo le dan patadas devastadoras.",
+    },
+  },
+  "Gran Torino": {
+    x: "2 3 6 6 4 1 6",
+    d: "Vieux héros minuscule, ancien mentor d'All Might|Tiny old hero, All Might's former mentor|Viejo héroe diminuto, antiguo mentor de All Might",
+    f: {
+      spd: "Il rebondit sur les murs à une vitesse fulgurante.|He bounces off walls at blinding speed.|Rebota en las paredes a una velocidad vertiginosa.",
+      glu: "Il adore les taiyaki.|He loves taiyaki.|Le encantan los taiyaki.",
+      tal: "Il fait semblant d'être sénile pour tester Deku.|He pretends to be senile to test Deku.|Finge estar senil para poner a prueba a Deku.",
+    },
+  },
+  "Gyokko": {
+    x: "1 6 1 8 3 0 4",
+    d: "Lune supérieure qui se prend pour un artiste avec ses vases|Upper Moon who thinks himself an artist with his vases|Luna superior que se cree un artista con sus jarrones",
+    f: {
+      tal: "Il exige qu'on admire ses vases monstrueux.|He demands that people admire his monstrous vases.|Exige que admiren sus jarrones monstruosos.",
+      scr: "Il crée des œuvres macabres avec des corps humains.|He makes macabre art from human bodies.|Crea obras macabras con cuerpos humanos.",
+      tem: "Il s'emporte dès qu'on critique son art.|He flies into a rage when his art is criticized.|Se enfurece cuando critican su arte.",
+    },
+  },
+  "Hantengu": {
+    x: "1 2 0 3 2 0 3",
+    d: "Lune supérieure lâche qui se divise en démons émotionnels|Cowardly Upper Moon who splits into emotion demons|Luna superior cobarde que se divide en demonios emocionales",
+    f: {
+      cun: "Il se scinde en clones incarnant la colère, la joie ou la tristesse.|He splits into clones embodying anger, joy or sorrow.|Se divide en clones que encarnan la ira, la alegría o la pena.",
+      bra: "Il se cache et fuit dès qu'il est menacé.|He hides and flees whenever threatened.|Se esconde y huye en cuanto se siente amenazado.",
+      hon: "Il se présente toujours comme une victime.|He always presents himself as the victim.|Siempre se presenta como víctima.",
+    },
+  },
+  "Daichi Sawamura": {
+    x: "6 4 8 9 6 3 8",
+    d: "Capitaine solide et rassurant de Karasuno|Steady, reassuring captain of Karasuno|Capitán sólido y tranquilizador de Karasuno",
+    f: {
+      lea: "Il soude l'équipe de Karasuno.|He holds the Karasuno team together.|Mantiene unido al equipo de Karasuno.",
+      str: "Il est le pilier défensif de l'équipe en réception.|He's the team's defensive pillar in receiving.|Es el pilar defensivo del equipo en recepción.",
+      tem: "Son sourire calme terrifie les joueurs qui se disputent.|His calm smile terrifies players who argue.|Su sonrisa tranquila aterra a los jugadores que discuten.",
+    },
+  },
+  "Asahi Azumane": {
+    x: "6 4 7 4 5 4 5",
+    d: "As de Karasuno au physique imposant mais très anxieux|Karasuno's ace, imposing-looking but very anxious|As de Karasuno de físico imponente pero muy ansioso",
+    f: {
+      bra: "Il quitte un temps le club après un échec face à un contre.|He briefly quits the club after being stuffed by a block.|Deja un tiempo el club tras ser bloqueado.",
+      scr: "Les gens le prennent pour un voyou à cause de son allure.|People take him for a thug because of his looks.|La gente lo toma por un matón por su aspecto.",
+      str: "Il est l'attaquant le plus puissant de l'équipe.|He's the team's most powerful attacker.|Es el atacante más potente del equipo.",
+    },
+  },
+  "Koshi Sugawara": {
+    x: "7 5 8 5 8 3 7",
+    d: "Passeur remplaçant bienveillant qui soutient toute l'équipe|Kind backup setter who supports the whole team|Colocador suplente amable que apoya a todo el equipo",
+    f: {
+      kin: "Il accepte de céder sa place de titulaire à Kageyama.|He accepts giving his starting spot to Kageyama.|Acepta ceder su puesto de titular a Kageyama.",
+      int: "Il analyse le jeu adverse depuis le banc.|He reads the opponents' play from the bench.|Analiza el juego rival desde el banquillo.",
+      soc: "Il remonte le moral de ses coéquipiers.|He lifts his teammates' spirits.|Levanta el ánimo de sus compañeros.",
+    },
+  },
+  "Hyoma Chigiri": {
+    x: "9 7 5 5 3 2 5",
+    d: "Ailier ultrarapide de Blue Lock qui avait peur de courir|Lightning-fast Blue Lock winger who was afraid to run|Extremo ultrarrápido de Blue Lock que tenía miedo de correr",
+    f: {
+      spd: "Il est le joueur le plus rapide de Blue Lock.|He's the fastest player in Blue Lock.|Es el jugador más rápido de Blue Lock.",
+      unl: "Une grave blessure au genou l'a longtemps freiné.|A serious knee injury held him back for a long time.|Una grave lesión de rodilla lo frenó durante mucho tiempo.",
+      sty: "Il prend grand soin de ses longs cheveux rouges.|He takes great care of his long red hair.|Cuida mucho su larga melena roja.",
+    },
+  },
+  "Rensuke Kunigami": {
+    x: "7 4 7 4 4 2 5",
+    d: "Attaquant au tir puissant qui rêve d'être un héros|Powerful striker who dreams of being a hero|Delantero de tiro potente que sueña con ser un héroe",
+    f: {
+      kin: "Il veut devenir un héros du football juste et loyal.|He wants to become a fair, honest football hero.|Quiere ser un héroe del fútbol justo y leal.",
+      str: "Il possède l'une des frappes du gauche les plus puissantes.|He has one of the most powerful left-foot shots.|Tiene uno de los disparos de zurda más potentes.",
+      unl: "Il est éliminé avant de revenir transformé par la Wild Card.|He's eliminated before returning transformed through the Wild Card.|Es eliminado antes de volver transformado por la Wild Card.",
+    },
+  },
+  "Becky Blackbell": {
+    x: "7 9 5 2 9 8 4",
+    d: "Fille de riche industriel, meilleure amie d'Anya|Wealthy industrialist's daughter and Anya's best friend|Hija de un rico industrial, mejor amiga de Anya",
+    f: {
+      rom: "Elle est éperdument amoureuse de Loid Forger.|She's head over heels for Loid Forger.|Está perdidamente enamorada de Loid Forger.",
+      ric: "Son père dirige une grande entreprise d'armement.|Her father runs a major arms company.|Su padre dirige una gran empresa de armamento.",
+      kin: "Elle défend Anya contre les moqueries.|She defends Anya against teasing.|Defiende a Anya de las burlas.",
+    },
+  },
+  "Kishibe": {
+    x: "3 2 5 5 2 0 7",
+    d: "Chasseur de démons vétéran, alcoolique et plus fort de tous|Veteran devil hunter, alcoholic and the strongest of all|Cazador de demonios veterano, alcohólico y el más fuerte de todos",
+    f: {
+      str: "Il est considéré comme le chasseur de démons le plus fort.|He's considered the strongest devil hunter.|Se le considera el cazador de demonios más fuerte.",
+      tal: "Il entraîne Denji et Power en les tuant à répétition.|He trains Denji and Power by killing them over and over.|Entrena a Denji y Power matándolos una y otra vez.",
+      glu: "Il boit de l'alcool en permanence.|He drinks constantly.|Bebe alcohol todo el tiempo.",
+    },
+  },
+  "Angel Devil": {
+    x: "9 4 5 2 2 4 2",
+    d: "Démon à l'apparence d'ange, paresseux et désabusé|Angel-looking devil, lazy and jaded|Demonio con aspecto de ángel, perezoso y desencantado",
+    f: {
+      laz: "Il refuse de travailler et se plaint sans cesse.|He refuses to work and constantly complains.|Se niega a trabajar y se queja sin parar.",
+      scr: "Son toucher aspire la durée de vie des humains.|His touch drains human lifespan.|Su contacto absorbe la vida de los humanos.",
+      kin: "Il se lie d'amitié avec Aki Hayakawa.|He befriends Aki Hayakawa.|Se hace amigo de Aki Hayakawa.",
+    },
+  },
+  "Aira Shiratori": {
+    x: "9 8 4 5 4 9 3",
+    d: "Lycéenne qui se croit élue et tombe sous le charme d'Okarun|Schoolgirl who thinks she's the chosen one and falls for Okarun|Estudiante que se cree la elegida y se enamora de Okarun",
+    f: {
+      rom: "Elle tombe amoureuse d'Okarun après qu'il l'a sauvée.|She falls for Okarun after he saves her.|Se enamora de Okarun después de que él la salve.",
+      str: "Elle hérite des pouvoirs de l'Acrobatique Soyeuse.|She inherits the Acrobatic Silky's powers.|Hereda los poderes de la Acrobática Sedosa.",
+      sty: "Elle se prend pour une héroïne destinée à sauver le monde.|She thinks she's a heroine destined to save the world.|Se cree una heroína destinada a salvar el mundo.",
+    },
+  },
+  "Jiji (Dandadan)": {
+    x: "7 5 4 6 8 6 2",
+    d: "Ami d'enfance de Momo, enthousiaste et possédé par un esprit|Momo's cheerful childhood friend, possessed by a spirit|Amigo de infancia de Momo, entusiasta y poseído por un espíritu",
+    f: {
+      unl: "Sa famille et lui sont victimes d'une maison hantée.|He and his family fall victim to a haunted house.|Él y su familia son víctimas de una casa encantada.",
+      soc: "Il est sociable et à l'aise avec tout le monde.|He's sociable and at ease with everyone.|Es sociable y está a gusto con todo el mundo.",
+      rom: "Il reste très attaché à Momo.|He stays very attached to Momo.|Sigue muy unido a Momo.",
+    },
+  },
+  "Gen Narumi": {
+    x: "4 1 5 9 2 1 1",
+    d: "Capitaine le plus puissant des forces anti-kaiju, otaku et paresseux|Strongest captain of the anti-kaiju force, lazy otaku|Capitán más poderoso de las fuerzas antikaiju, otaku y perezoso",
+    f: {
+      laz: "Il passe ses journées à jouer aux jeux vidéo dans un bureau en désordre.|He spends his days gaming in a messy office.|Pasa los días jugando a videojuegos en un despacho desordenado.",
+      str: "Il est le combattant le plus fort de la 1re division.|He's the strongest fighter of the 1st Division.|Es el luchador más fuerte de la 1.ª división.",
+      tal: "Il se vante en ligne sous un pseudo.|He brags online under a handle.|Presume en internet con un seudónimo.",
+    },
+  },
+  "Akane Kurokawa": {
+    x: "8 5 7 3 4 7 9",
+    d: "Actrice studieuse capable d'incarner Ai Hoshino à la perfection|Studious actress who can portray Ai Hoshino perfectly|Actriz estudiosa capaz de interpretar a Ai Hoshino a la perfección",
+    f: {
+      int: "Elle analyse les personnes pour les imiter parfaitement.|She analyzes people to imitate them perfectly.|Analiza a las personas para imitarlas a la perfección.",
+      unl: "Elle est victime d'une campagne de harcèlement en ligne.|She becomes the target of an online harassment campaign.|Es víctima de una campaña de acoso en línea.",
+      rom: "Elle sort avec Aqua dans une émission de télé-réalité.|She dates Aqua on a reality show.|Sale con Aqua en un reality.",
+    },
+  },
+  "MEM-cho": {
+    x: "8 8 7 5 9 4 7",
+    d: "Influenceuse joyeuse qui ment sur son âge|Cheerful influencer who lies about her age|Influencer alegre que miente sobre su edad",
+    f: {
+      hon: "Elle cache qu'elle a plusieurs années de plus qu'elle ne le prétend.|She hides that she's years older than she claims.|Oculta que tiene varios años más de los que dice.",
+      soc: "Elle maîtrise parfaitement les réseaux sociaux.|She's a master of social media.|Domina perfectamente las redes sociales.",
+      tal: "Elle rejoint le nouveau groupe B Komachi.|She joins the new B Komachi group.|Se une al nuevo grupo B Komachi.",
+    },
+  },
+  "Einar": {
+    x: "4 3 9 5 5 5 6",
+    d: "Esclave anglais devenu frère d'armes de Thorfinn|English slave who becomes Thorfinn's brother in arms|Esclavo inglés convertido en hermano de armas de Thorfinn",
+    f: {
+      unl: "Sa famille est massacrée et il est réduit en esclavage.|His family is massacred and he is enslaved.|Masacran a su familia y lo esclavizan.",
+      kin: "Il aide Thorfinn à retrouver le goût de vivre.|He helps Thorfinn find the will to live again.|Ayuda a Thorfinn a recuperar las ganas de vivir.",
+      org: "Il travaille dur aux champs du domaine de Ketil.|He works hard in the fields of Ketil's farm.|Trabaja duro en los campos de la granja de Ketil.",
+    },
+  },
+  "Ten (Kingdom)": {
+    x: "7 3 9 3 9 1 7",
+    d: "Petite créature à cape d'oiseau, stratège de l'unité de Shin|Small creature in a bird cloak, strategist of Shin's unit|Pequeña criatura con capa de pájaro, estratega de la unidad de Shin",
+    f: {
+      tal: "Elle commente tout et répète qu'elle n'est pas un enfant.|She comments on everything and insists she's not a child.|Lo comenta todo y repite que no es una niña.",
+      int: "Elle devient la stratège de l'unité Hi Shin.|She becomes the Hi Shin unit's strategist.|Se convierte en la estratega de la unidad Hi Shin.",
+      glu: "Elle mange dès qu'elle en a l'occasion.|She eats whenever she gets the chance.|Come siempre que puede.",
+    },
+  },
+  "Kyou Kai": {
+    x: "9 6 8 7 2 3 7",
+    d: "Ancienne assassin du clan Shiyuu devenue cheffe de guerre|Former Shiyuu clan assassin turned war commander|Antigua asesina del clan Shiyuu convertida en comandante",
+    f: {
+      spd: "Elle se bat avec une danse mortelle à l'épée.|She fights with a deadly sword dance.|Lucha con una danza mortal de espada.",
+      rom: "Elle finit par épouser Shin.|She eventually marries Shin.|Acaba casándose con Shin.",
+      soc: "Elle parle peu et cache ses émotions.|She speaks little and hides her emotions.|Habla poco y oculta sus emociones.",
+    },
+  },
+  "Toshizo Hijikata (Golden Kamuy)": {
+    x: "8 9 5 10 4 2 9",
+    d: "Ancien samouraï du Shinsengumi qui veut fonder une république à Hokkaido|Former Shinsengumi samurai seeking to found a republic in Hokkaido|Antiguo samurái del Shinsengumi que quiere fundar una república en Hokkaido",
+    f: {
+      lea: "Il rassemble des évadés de prison pour son projet de république.|He gathers prison escapees for his republic plan.|Reúne a presos fugados para su proyecto de república.",
+      str: "Il manie encore l'épée avec maîtrise à plus de soixante-dix ans.|He still wields a sword masterfully past seventy.|Sigue manejando la espada con maestría pasados los setenta.",
+      unl: "On le croyait mort à la bataille de Hakodate.|He was believed to have died at the Battle of Hakodate.|Se le creía muerto en la batalla de Hakodate.",
+    },
+  },
+  "Lieutenant Tsurumi": {
+    x: "3 7 2 10 9 3 8",
+    d: "Officier charismatique et instable au front protégé par une plaque|Charismatic, unstable officer with a plate protecting his forehead|Oficial carismático e inestable con una placa en la frente",
+    f: {
+      cun: "Il manipule ses soldats par l'affection et les mensonges.|He manipulates his soldiers through affection and lies.|Manipula a sus soldados con afecto y mentiras.",
+      scr: "Un liquide suinte de sa blessure au crâne quand il s'excite.|Fluid leaks from his head wound when he gets excited.|Le gotea líquido de la herida de la cabeza cuando se excita.",
+      lea: "Il commande la 7e division de l'armée impériale.|He commands the Imperial Army's 7th Division.|Comanda la 7.ª división del ejército imperial.",
+    },
+  },
+  "Kaede Kayano": {
+    x: "7 5 2 4 9 6 6",
+    d: "Élève de la classe 3-E qui cache un projet de vengeance|Class 3-E student hiding a revenge plan|Alumna de la clase 3-E que oculta un plan de venganza",
+    f: {
+      hon: "Elle cache sa véritable identité d'actrice, Akari Yukimura.|She hides her true identity as actress Akari Yukimura.|Oculta su verdadera identidad de actriz, Akari Yukimura.",
+      cun: "Elle porte en secret des tentacules pour tuer Koro-sensei.|She secretly carries tentacles to kill Koro-sensei.|Lleva tentáculos en secreto para matar a Koro-sensei.",
+      glu: "Elle adore les puddings.|She loves pudding.|Le encanta el pudin.",
+    },
+  },
+  "Tadaomi Karasuma": {
+    x: "8 7 8 9 2 3 10",
+    d: "Agent du ministère de la Défense qui forme la classe 3-E au combat|Defense Ministry agent who trains Class 3-E in combat|Agente del Ministerio de Defensa que entrena a la clase 3-E",
+    f: {
+      tal: "Il enseigne l'éducation physique et les techniques d'assassinat.|He teaches PE and assassination techniques.|Enseña educación física y técnicas de asesinato.",
+      str: "Il est un combattant d'élite redoutable.|He's a formidable elite fighter.|Es un temible luchador de élite.",
+      org: "Il reste sérieux et professionnel en toutes circonstances.|He stays serious and professional at all times.|Se mantiene serio y profesional en todo momento.",
+    },
+  },
+  "Shigure Soma": {
+    x: "7 7 2 6 8 3 3",
+    d: "Écrivain malicieux de la famille Soma, possédé par le chien|Mischievous Soma family writer, possessed by the Dog|Escritor travieso de la familia Soma, poseído por el Perro",
+    f: {
+      cun: "Il manipule les événements en coulisses.|He manipulates events behind the scenes.|Manipula los acontecimientos entre bastidores.",
+      laz: "Il repousse sans cesse ses délais d'écriture.|He keeps missing his writing deadlines.|Retrasa sin cesar sus plazos de escritura.",
+      rom: "Il aime Akito depuis toujours.|He has always loved Akito.|Siempre ha amado a Akito.",
+    },
+  },
+  "Akito Soma": {
+    x: "9 4 1 8 2 6 3",
+    d: "Cheffe tyrannique de la famille Soma, élevée comme un homme|Tyrannical head of the Soma family, raised as a man|Cabeza tiránica de la familia Soma, criada como un hombre",
+    f: {
+      evi: "Elle maltraite les membres maudits du zodiaque.|She abuses the cursed zodiac members.|Maltrata a los miembros malditos del zodiaco.",
+      hon: "Elle cache qu'elle est une femme depuis l'enfance.|She has hidden that she's a woman since childhood.|Oculta desde niña que es mujer.",
+      unl: "Sa mère l'a élevée dans la peur et le mensonge.|Her mother raised her in fear and lies.|Su madre la crió en el miedo y la mentira.",
+    },
+  },
+  "Megumi Tadokoro": {
+    x: "7 4 10 1 3 3 5",
+    d: "Cuisinière timide de Totsuki au talent pour l'hospitalité|Shy Totsuki cook with a gift for hospitality|Cocinera tímida de Totsuki con talento para la hospitalidad",
+    f: {
+      tal: "Elle cuisine des plats chaleureux venus de son village de pêcheurs.|She cooks warm dishes from her fishing village.|Cocina platos cálidos de su pueblo pesquero.",
+      kin: "Elle met tout son cœur à faire plaisir à ceux qu'elle nourrit.|She puts her heart into pleasing those she feeds.|Pone todo su corazón en agradar a quienes alimenta.",
+      bra: "Elle est très anxieuse avant chaque épreuve.|She's very anxious before every challenge.|Está muy nerviosa antes de cada prueba.",
+    },
+  },
+  "Ren Tao": {
+    x: "8 8 6 6 2 3 7",
+    d: "Héritier fier de la famille Tao, maître de la lance|Proud heir of the Tao family, master of the spear|Orgulloso heredero de la familia Tao, maestro de la lanza",
+    f: {
+      ric: "Il vient d'une puissante et riche famille de chamans chinois.|He comes from a powerful, wealthy family of Chinese shamans.|Viene de una poderosa y rica familia de chamanes chinos.",
+      tem: "Il est arrogant et méprisant au début.|He's arrogant and contemptuous at first.|Al principio es arrogante y despectivo.",
+      glu: "Il boit du lait pour grandir.|He drinks milk to grow taller.|Bebe leche para crecer.",
+    },
+  },
+  "Horohoro": {
+    x: "4 4 4 4 9 3 3",
+    d: "Chaman aïnou qui rêve d'un grand champ de pétasites|Ainu shaman who dreams of a vast field of butterbur|Chamán ainu que sueña con un gran campo de petasitas",
+    f: {
+      rom: "Il rêve de créer un champ de pétasites pour les Koropokkurs.|He dreams of making a butterbur field for the Koropokkur.|Sueña con crear un campo de petasitas para los Koropokkur.",
+      tal: "Il parle fort et se vante volontiers.|He talks loudly and loves to brag.|Habla alto y presume a menudo.",
+      kin: "Il est un ami fidèle de Yoh.|He's a loyal friend to Yoh.|Es un amigo fiel de Yoh.",
+    },
+  },
+  "Hidetoshi Dekisugi": {
+    x: "7 6 10 3 5 3 8",
+    d: "Élève parfait, rival involontaire de Nobita|Perfect student, Nobita's unwitting rival|Alumno perfecto, rival involuntario de Nobita",
+    f: {
+      int: "Il obtient toujours la note maximale.|He always gets top marks.|Siempre saca la nota máxima.",
+      kin: "Il est gentil avec tout le monde, même avec Nobita.|He's kind to everyone, even Nobita.|Es amable con todo el mundo, incluso con Nobita.",
+      rom: "Shizuka l'apprécie beaucoup, au grand désespoir de Nobita.|Shizuka likes him a lot, to Nobita's despair.|A Shizuka le cae muy bien, para desesperación de Nobita.",
+    },
+  },
+  "Mammouth (Umibozu)": {
+    x: "2 3 9 3 2 3 7",
+    d: "Mercenaire géant presque aveugle, rival et ami de Nicky|Giant, nearly blind mercenary, Ryo's rival and friend|Mercenario gigante casi ciego, rival y amigo de Ryo",
+    f: {
+      str: "Il manie des armes lourdes comme des bazookas.|He wields heavy weapons like bazookas.|Maneja armas pesadas como bazucas.",
+      unl: "Il a perdu presque toute sa vue.|He has lost almost all his sight.|Ha perdido casi toda la vista.",
+      cut: "Ce colosse est terrifié par les chats.|This giant is terrified of cats.|Este coloso tiene pánico a los gatos.",
+    },
+  },
+  "Julia (Ken le survivant)": {
+    x: "9 5 10 6 3 9 6",
+    d: "Fiancée de Kenshiro, symbole d'espoir dans un monde dévasté|Kenshiro's fiancée, a symbol of hope in a ruined world|Prometida de Kenshiro, símbolo de esperanza en un mundo devastado",
+    f: {
+      rom: "Elle reste l'amour de la vie de Kenshiro.|She remains the love of Kenshiro's life.|Sigue siendo el amor de la vida de Kenshiro.",
+      unl: "Shin l'enlève et elle tombe gravement malade.|Shin kidnaps her and she falls gravely ill.|Shin la secuestra y cae gravemente enferma.",
+      kin: "Elle est vénérée comme la dernière étoile de Nanto.|She's revered as the Last General of Nanto.|Es venerada como la última estrella de Nanto.",
+    },
+  },
+  "Shin (Ken le survivant)": {
+    x: "5 8 2 7 4 9 6",
+    d: "Maître du Nanto Seiken qui enlève Julia par amour obsessionnel|Nanto master who kidnaps Yuria out of obsessive love|Maestro del Nanto que secuestra a Yuria por amor obsesivo",
+    f: {
+      evi: "Il grave sept cicatrices sur la poitrine de Kenshiro.|He carves seven scars into Kenshiro's chest.|Graba siete cicatrices en el pecho de Kenshiro.",
+      rom: "Il construit une ville entière pour Julia.|He builds an entire city for Yuria.|Construye una ciudad entera para Yuria.",
+      unl: "Il se jette du haut de son palais après sa défaite.|He throws himself from his palace after his defeat.|Se lanza desde lo alto de su palacio tras su derrota.",
+    },
+  },
+  "Ichiro Miyata": {
+    x: "7 6 7 7 2 3 9",
+    d: "Boxeur contreur talentueux, rival éternel d'Ippo|Talented counterpuncher, Ippo's eternal rival|Boxeador contragolpeador talentoso, rival eterno de Ippo",
+    f: {
+      spd: "Il est réputé pour sa vitesse et son jeu de jambes.|He's renowned for his speed and footwork.|Es conocido por su velocidad y su juego de piernas.",
+      tem: "Il est froid et fier.|He's cold and proud.|Es frío y orgulloso.",
+      unl: "Son combat contre Ippo n'arrive jamais à se concrétiser.|His bout with Ippo never manages to happen.|Su combate contra Ippo nunca llega a celebrarse.",
+    },
+  },
+  "Megumi Takani": {
+    x: "8 7 6 5 7 4 7",
+    d: "Médecin rusée qui fabriquait de l'opium avant de se racheter|Cunning doctor who made opium before redeeming herself|Médica astuta que fabricaba opio antes de redimirse",
+    f: {
+      unl: "Elle a été forcée de fabriquer de l'opium pour Kanryu.|She was forced to make opium for Kanryu.|Fue obligada a fabricar opio para Kanryu.",
+      int: "Elle est une médecin très compétente.|She's a highly skilled doctor.|Es una médica muy competente.",
+      hum: "Elle taquine Kaoru en se transformant en renarde.|She teases Kaoru by turning into a fox.|Provoca a Kaoru convirtiéndose en zorra.",
+    },
+  },
+  "Aoshi Shinomori": {
+    x: "8 7 6 8 1 2 9",
+    d: "Chef des Oniwabanshu froid et obsédé par le titre du plus fort|Cold Oniwabanshu leader obsessed with being the strongest|Frío líder de los Oniwabanshu obsesionado con ser el más fuerte",
+    f: {
+      lea: "Il dirige les espions Oniwabanshu.|He leads the Oniwabanshu spies.|Dirige a los espías Oniwabanshu.",
+      str: "Il se bat avec deux kodachi.|He fights with two kodachi.|Lucha con dos kodachi.",
+      soc: "Il parle très peu.|He speaks very little.|Habla muy poco.",
+    },
+  },
+  "Yukito Tsukishiro": {
+    x: "9 6 9 4 7 7 5",
+    d: "Lycéen doux et gourmand qui cache le gardien Yue|Gentle, greedy teen who hides the guardian Yue|Estudiante dulce y glotón que oculta al guardián Yue",
+    f: {
+      glu: "Il mange des quantités énormes.|He eats enormous amounts.|Come cantidades enormes.",
+      hon: "Il ignore longtemps qu'il est la forme humaine de Yue.|He long doesn't know he's Yue's human form.|Durante mucho tiempo ignora que es la forma humana de Yue.",
+      rom: "Sakura a le béguin pour lui.|Sakura has a crush on him.|Sakura está enamorada de él.",
+    },
+  },
 };

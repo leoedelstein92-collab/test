@@ -4294,4 +4294,526 @@ module.exports = {
       kin: "Il essaie de faire de son fils un vrai méchant.|He tries to make his son a real villain.|Intenta convertir a su hijo en un auténtico villano.",
     },
   },
+  "Lily la Tigresse": {
+    x: "8 7 7 7 4 3 6",
+    d: "Fille du chef indien du Pays imaginaire, amie de Peter Pan|Daughter of the Neverland chief, Peter Pan's friend|Hija del jefe indio del País de Nunca Jamás, amiga de Peter Pan",
+    f: {
+      unl: "Elle est enlevée par le Capitaine Crochet.|She's kidnapped by Captain Hook.|El Capitán Garfio la secuestra.",
+      bra: "Elle refuse de révéler la cachette de Peter malgré les menaces.|She refuses to reveal Peter's hideout despite threats.|Se niega a revelar el escondite de Peter pese a las amenazas.",
+      tal: "Elle danse lors de la fête au camp indien.|She dances at the celebration in the camp.|Baila en la fiesta del campamento.",
+    },
+  },
+  "Les Enfants perdus": {
+    x: "3 2 5 4 9 1 1",
+    d: "Bande de garçons déguisés en animaux qui suivent Peter Pan|Band of boys in animal costumes who follow Peter Pan|Banda de chicos disfrazados de animales que siguen a Peter Pan",
+    f: {
+      soc: "Ils vivent ensemble dans le repaire de Peter.|They live together in Peter's hideout.|Viven juntos en la guarida de Peter.",
+      tem: "Ils se bagarrent entre eux à la moindre occasion.|They fight each other at every chance.|Se pelean entre ellos a la mínima.",
+      laz: "Ils refusent de grandir et d'aller à l'école.|They refuse to grow up or go to school.|Se niegan a crecer y a ir a la escuela.",
+    },
+  },
+  "John et Michel Darling": {
+    x: "5 7 6 5 5 2 6",
+    d: "Frères de Wendy qui s'envolent au Pays imaginaire|Wendy's brothers who fly off to Neverland|Hermanos de Wendy que vuelan al País de Nunca Jamás",
+    f: {
+      sty: "John porte un haut-de-forme et des lunettes, Michel son ours en peluche.|John wears a top hat and glasses, Michael carries his teddy bear.|John lleva chistera y gafas, Miguel su osito de peluche.",
+      lea: "John mène l'expédition contre les Indiens.|John leads the expedition against the natives.|John dirige la expedición contra los indios.",
+      unl: "Ils sont capturés par les pirates.|They're captured by the pirates.|Los capturan los piratas.",
+    },
+  },
+  "Le Loir": {
+    x: "6 3 6 1 3 1 2",
+    d: "Petit rongeur endormi du thé du Chapelier fou|Sleepy little rodent at the Mad Hatter's tea party|Pequeño roedor dormilón de la merienda del Sombrerero",
+    f: {
+      laz: "Il passe la fête du thé à dormir dans une théière.|He spends the tea party asleep in a teapot.|Pasa la merienda durmiendo en una tetera.",
+      unl: "Le Lièvre de Mars le noie sans cesse dans le thé.|The March Hare keeps dunking him in tea.|La Liebre de Marzo lo mete una y otra vez en el té.",
+      tem: "Il panique dès qu'on parle de chat.|He panics whenever cats are mentioned.|Entra en pánico cuando oye hablar de gatos.",
+    },
+  },
+  "Bill le lézard": {
+    x: "3 3 7 2 6 1 2",
+    d: "Lézard ramoneur envoyé dans la cheminée par le Lapin blanc|Chimney-sweep lizard sent down the chimney by the White Rabbit|Lagartija deshollinadora enviada por la chimenea por el Conejo Blanco",
+    f: {
+      unl: "Il est projeté dans les airs par l'éternuement d'Alice.|He's blasted into the air by Alice's sneeze.|Sale disparado por el estornudo de Alicia.",
+      kin: "Il accepte d'aider le Lapin blanc.|He agrees to help the White Rabbit.|Acepta ayudar al Conejo Blanco.",
+      sty: "Il porte une échelle et un chapeau de ramoneur.|He carries a ladder and wears a sweep's hat.|Lleva una escalera y un sombrero de deshollinador.",
+    },
+  },
+  "La Fée bleue": {
+    x: "10 9 10 7 2 2 8",
+    d: "Fée bienveillante qui donne vie à Pinocchio|Kindly fairy who brings Pinocchio to life|Hada bondadosa que da vida a Pinocho",
+    f: {
+      kin: "Elle exauce le vœu de Geppetto en animant Pinocchio.|She grants Geppetto's wish by bringing Pinocchio to life.|Cumple el deseo de Geppetto dando vida a Pinocho.",
+      hon: "Elle fait pousser le nez de Pinocchio quand il ment.|She makes Pinocchio's nose grow when he lies.|Hace crecer la nariz de Pinocho cuando miente.",
+      lea: "Elle nomme Jiminy conscience officielle de Pinocchio.|She names Jiminy as Pinocchio's official conscience.|Nombra a Pepito conciencia oficial de Pinocho.",
+    },
+  },
+  "Lumignon": {
+    x: "2 5 1 3 9 1 1",
+    d: "Garnement insolent de l'Île enchantée qui fume et casse tout|Cheeky Pleasure Island rascal who smokes and smashes things|Granuja insolente de la Isla del Placer que fuma y lo rompe todo",
+    f: {
+      unl: "Il se transforme en âne sur l'Île enchantée.|He turns into a donkey on Pleasure Island.|Se convierte en burro en la Isla del Placer.",
+      laz: "Il ne veut que jouer et faire des bêtises.|He just wants to play and misbehave.|Solo quiere jugar y hacer travesuras.",
+      soc: "Il devient l'ami de Pinocchio et l'entraîne dans ses bêtises.|He befriends Pinocchio and drags him into trouble.|Se hace amigo de Pinocho y lo arrastra a sus travesuras.",
+    },
+  },
+  "Le Cocher (Pinocchio)": {
+    x: "1 3 0 7 4 1 7",
+    d: "Cocher sinistre qui emmène les garçons sur l'Île enchantée|Sinister coachman who takes boys to Pleasure Island|Siniestro cochero que lleva a los niños a la Isla del Placer",
+    f: {
+      evi: "Il transforme les enfants en ânes pour les vendre.|He turns children into donkeys to sell them.|Convierte a los niños en burros para venderlos.",
+      scr: "Son visage devient terrifiant quand il dévoile ses plans.|His face turns terrifying when he reveals his plans.|Su rostro se vuelve aterrador cuando revela sus planes.",
+      cun: "Il attire les garçons en promettant des jeux sans fin.|He lures boys with the promise of endless fun.|Atrae a los niños prometiendo diversión sin fin.",
+    },
+  },
+  "Le Grand-Duc (Cendrillon)": {
+    x: "3 6 8 4 4 1 8",
+    d: "Conseiller du roi chargé d'essayer la pantoufle de verre|The king's adviser tasked with trying on the glass slipper|Consejero del rey encargado de probar el zapato de cristal",
+    f: {
+      unl: "Il fait l'objet des colères du roi.|He bears the brunt of the king's tantrums.|Sufre las rabietas del rey.",
+      org: "Il parcourt tout le royaume avec la pantoufle.|He travels the whole kingdom with the slipper.|Recorre todo el reino con el zapato.",
+      kin: "Il insiste pour que Cendrillon essaie la pantoufle.|He insists that Cinderella try on the slipper.|Insiste en que Cenicienta se pruebe el zapato.",
+    },
+  },
+  "Le Roi (Cendrillon)": {
+    x: "3 6 6 9 7 2 4",
+    d: "Roi impatient qui veut marier son fils et avoir des petits-enfants|Impatient king who wants his son married and grandchildren|Rey impaciente que quiere casar a su hijo y tener nietos",
+    f: {
+      tem: "Il pique des colères contre le Grand-Duc.|He throws tantrums at the Grand Duke.|Le monta en cólera al Gran Duque.",
+      soc: "Il organise le bal pour trouver une épouse au prince.|He throws the ball to find the prince a wife.|Organiza el baile para encontrar esposa al príncipe.",
+      kin: "Il rêve de jouer avec ses petits-enfants.|He dreams of playing with grandchildren.|Sueña con jugar con sus nietos.",
+    },
+  },
+  "Le Miroir magique": {
+    x: "3 3 10 5 1 0 8",
+    d: "Miroir parlant qui révèle qui est la plus belle|Talking mirror that reveals the fairest of them all|Espejo parlante que revela quién es la más bella",
+    f: {
+      hon: "Il ne peut que dire la vérité à la Reine.|He can only tell the Queen the truth.|Solo puede decirle la verdad a la Reina.",
+      scr: "Son visage apparaît dans les flammes et la fumée.|His face appears amid flames and smoke.|Su rostro aparece entre llamas y humo.",
+      tal: "Il répond en rimes à la Reine.|He answers the Queen in rhyme.|Responde a la Reina en verso.",
+    },
+  },
+  "Le Chasseur (Blanche-Neige)": {
+    x: "2 3 7 2 2 1 5",
+    d: "Chasseur chargé de tuer Blanche-Neige qui l'épargne|Huntsman ordered to kill Snow White who spares her|Cazador encargado de matar a Blancanieves que la perdona",
+    f: {
+      kin: "Il ne peut se résoudre à tuer Blanche-Neige.|He can't bring himself to kill Snow White.|No se atreve a matar a Blancanieves.",
+      bra: "Il conseille à Blanche-Neige de fuir dans la forêt.|He tells Snow White to flee into the forest.|Aconseja a Blancanieves que huya al bosque.",
+      cun: "Il rapporte un cœur de bête à la Reine pour la tromper.|He brings the Queen an animal's heart to trick her.|Lleva a la Reina el corazón de un animal para engañarla.",
+    },
+  },
+  "Madame Garde-robe": {
+    x: "4 8 7 3 9 6 4",
+    d: "Ancienne cantatrice changée en armoire au château de la Bête|Former opera singer turned into a wardrobe in the Beast's castle|Antigua cantante de ópera convertida en armario en el castillo de la Bestia",
+    f: {
+      tal: "Elle était une diva de l'opéra avant le sortilège.|She was an opera diva before the spell.|Era una diva de la ópera antes del hechizo.",
+      sty: "Elle habille Belle pour le bal.|She dresses Belle for the ball.|Viste a Bella para el baile.",
+      kin: "Elle accueille Belle avec chaleur.|She warmly welcomes Belle.|Recibe a Bella con calidez.",
+    },
+  },
+  "Prince Philippe": {
+    x: "9 8 8 6 5 10 5",
+    d: "Prince courageux qui affronte Maléfique pour réveiller Aurore|Brave prince who faces Maleficent to wake Aurora|Príncipe valiente que se enfrenta a Maléfica para despertar a Aurora",
+    f: {
+      bra: "Il terrasse Maléfique transformée en dragon.|He slays Maleficent in her dragon form.|Derrota a Maléfica convertida en dragón.",
+      rom: "Il tombe amoureux d'Aurore dans la forêt sans savoir qui elle est.|He falls in love with Aurora in the forest without knowing who she is.|Se enamora de Aurora en el bosque sin saber quién es.",
+      kin: "Il est inséparable de son cheval Samson.|He's inseparable from his horse Samson.|Es inseparable de su caballo Sansón.",
+    },
+  },
+  "Les Muses": {
+    x: "9 9 7 4 10 3 6",
+    d: "Cinq déesses chanteuses qui racontent la légende d'Hercule|Five singing goddesses who narrate Hercules's legend|Cinco diosas cantantes que narran la leyenda de Hércules",
+    f: {
+      tal: "Elles racontent l'histoire en chansons gospel.|They tell the story in gospel songs.|Cuentan la historia en canciones góspel.",
+      soc: "Elles commentent chaque épisode avec humour.|They comment on every episode with humor.|Comentan cada episodio con humor.",
+      sty: "Elles apparaissent sur des vases grecs.|They appear on Greek vases.|Aparecen en vasijas griegas.",
+    },
+  },
+  "Chi Fu": {
+    x: "1 4 2 3 2 0 8",
+    d: "Conseiller impérial méprisant et lâche qui méprise Mulan|Scornful, cowardly imperial adviser who despises Mulan|Consejero imperial despectivo y cobarde que desprecia a Mulán",
+    f: {
+      tem: "Il méprise les soldats et Mulan.|He looks down on the soldiers and Mulan.|Desprecia a los soldados y a Mulán.",
+      bra: "Il fuit devant le danger.|He flees from danger.|Huye ante el peligro.",
+      org: "Il note tout dans son carnet pour l'empereur.|He writes everything down in his notebook for the Emperor.|Lo anota todo en su cuaderno para el emperador.",
+    },
+  },
+  "Yao, Ling et Chien-Po": {
+    x: "3 3 6 2 9 2 3",
+    d: "Trio de soldats maladroits devenus amis fidèles de Mulan|Trio of clumsy soldiers who become Mulan's loyal friends|Trío de soldados torpes que se convierten en fieles amigos de Mulán",
+    f: {
+      soc: "Ils chantent « Une fille à aimer » en marchant.|They sing \"A Girl Worth Fighting For\" on the march.|Cantan \"Una chica por quien luchar\" mientras marchan.",
+      kin: "Ils se déguisent en femmes pour aider Mulan.|They dress as women to help Mulan.|Se disfrazan de mujeres para ayudar a Mulán.",
+      glu: "Chien-Po pense surtout à manger.|Chien-Po mostly thinks about food.|Chien-Po piensa sobre todo en comer.",
+    },
+  },
+  "Grand-mère Fa": {
+    x: "4 6 4 3 9 4 3",
+    d: "Grand-mère malicieuse de Mulan qui compte sur un criquet porte-bonheur|Mulan's cheeky grandmother who trusts a lucky cricket|Abuela pícara de Mulán que confía en un grillo de la suerte",
+    f: {
+      hum: "Elle traverse la rue les yeux fermés pour tester son criquet.|She crosses the street blindfolded to test her cricket.|Cruza la calle con los ojos cerrados para probar su grillo.",
+      tal: "Elle dit franchement ce qu'elle pense.|She speaks her mind bluntly.|Dice francamente lo que piensa.",
+      rom: "Elle remarque tout de suite le charme de Shang.|She immediately notices Shang's charm.|Enseguida se fija en el encanto de Shang.",
+    },
+  },
+  "Fa Zhou": {
+    x: "4 4 10 6 3 3 7",
+    d: "Père de Mulan, vétéran blessé appelé de nouveau à la guerre|Mulan's father, an injured veteran called back to war|Padre de Mulán, veterano herido llamado de nuevo a la guerra",
+    f: {
+      bra: "Il accepte de repartir au combat malgré sa jambe blessée.|He agrees to fight again despite his injured leg.|Acepta volver a combatir pese a su pierna herida.",
+      kin: "Il accueille Mulan en lui disant que le plus beau cadeau est d'avoir une fille comme elle.|He welcomes Mulan saying the greatest gift is having her as a daughter.|Recibe a Mulán diciéndole que el mejor regalo es tenerla como hija.",
+      hon: "Il est un homme d'honneur respecté.|He's a respected man of honor.|Es un hombre de honor respetado.",
+    },
+  },
+  "Khan (Mulan)": {
+    x: "6 2 8 3 2 1 3",
+    d: "Cheval noir fidèle de Mulan|Mulan's loyal black horse|Fiel caballo negro de Mulán",
+    f: {
+      kin: "Il emmène Mulan à l'armée sans hésiter.|He carries Mulan to the army without hesitation.|Lleva a Mulán al ejército sin dudarlo.",
+      tem: "Il se montre têtu avec Mushu.|He's stubborn with Mushu.|Es testarudo con Mushu.",
+      spd: "Il galope à travers les montagnes enneigées.|He gallops across snowy mountains.|Galopa por montañas nevadas.",
+    },
+  },
+  "Clopin": {
+    x: "4 8 4 7 10 2 5",
+    d: "Roi des gitans et conteur exubérant de la Cour des miracles|Gypsy king and exuberant storyteller of the Court of Miracles|Rey de los gitanos y narrador exuberante de la Corte de los Milagros",
+    f: {
+      tal: "Il raconte l'histoire de Quasimodo avec une marionnette.|He tells Quasimodo's story with a puppet.|Cuenta la historia de Quasimodo con una marioneta.",
+      soc: "Il anime la Fête des fous.|He hosts the Feast of Fools.|Anima la Fiesta de los Locos.",
+      evi: "Il menace de pendre Quasimodo et Phœbus à la Cour des miracles.|He threatens to hang Quasimodo and Phoebus at the Court of Miracles.|Amenaza con ahorcar a Quasimodo y Febo en la Corte de los Milagros.",
+    },
+  },
+  "Les Gargouilles": {
+    x: "2 4 4 4 9 3 1",
+    d: "Trois gargouilles bavardes, amies de Quasimodo|Three chatty gargoyles, Quasimodo's friends|Tres gárgolas charlatanas, amigas de Quasimodo",
+    f: {
+      kin: "Elles encouragent Quasimodo à aller à la fête.|They encourage Quasimodo to go to the festival.|Animan a Quasimodo a ir a la fiesta.",
+      tal: "Elles chantent « Le Héros de Notre-Dame ».|They sing \"A Guy Like You\".|Cantan \"Un chico como tú\".",
+      bra: "Elles défendent la cathédrale avec des pierres.|They defend the cathedral by throwing stones.|Defienden la catedral lanzando piedras.",
+    },
+  },
+  "Percy (Pocahontas)": {
+    x: "3 5 1 2 3 0 3",
+    d: "Carlin gâté du gouverneur Ratcliffe qui change de camp|Governor Ratcliffe's spoiled pug who switches sides|Carlino mimado del gobernador Ratcliffe que cambia de bando",
+    f: {
+      glu: "Il ne vit que pour ses friandises.|He lives for his treats.|Solo vive para sus golosinas.",
+      tem: "Il se dispute sans cesse avec Meeko.|He constantly squabbles with Meeko.|Se pelea sin parar con Meeko.",
+      kin: "Il finit ami de Meeko et Flit.|He ends up friends with Meeko and Flit.|Acaba siendo amigo de Meeko y Flit.",
+    },
+  },
+  "Flit": {
+    x: "8 4 8 3 2 2 7",
+    d: "Colibri protecteur et soupçonneux de Pocahontas|Pocahontas's protective, suspicious hummingbird|Colibrí protector y desconfiado de Pocahontas",
+    f: {
+      tem: "Il se méfie de John Smith.|He distrusts John Smith.|Desconfía de John Smith.",
+      spd: "Il vole à toute vitesse autour de Pocahontas.|He zips around Pocahontas at full speed.|Vuela a toda velocidad alrededor de Pocahontas.",
+      kin: "Il veille sur Pocahontas.|He watches over Pocahontas.|Vela por Pocahontas.",
+    },
+  },
+  "Kocoum": {
+    x: "8 5 9 7 2 2 6",
+    d: "Guerrier sérieux promis en mariage à Pocahontas|Stern warrior promised in marriage to Pocahontas|Guerrero serio prometido en matrimonio a Pocahontas",
+    f: {
+      unl: "Il est tué par Thomas en attaquant John Smith.|He's shot by Thomas while attacking John Smith.|Thomas lo mata cuando ataca a John Smith.",
+      soc: "Il sourit rarement.|He rarely smiles.|Rara vez sonríe.",
+      bra: "Il est le guerrier le plus respecté de la tribu.|He's the tribe's most respected warrior.|Es el guerrero más respetado de la tribu.",
+    },
+  },
+  "Wiggins": {
+    x: "4 9 6 2 7 2 6",
+    d: "Valet servile et maniéré du gouverneur Ratcliffe|Fawning, fussy manservant of Governor Ratcliffe|Criado servil y amanerado del gobernador Ratcliffe",
+    f: {
+      sty: "Il taille les buissons en forme d'animaux.|He trims hedges into animal shapes.|Recorta los arbustos en forma de animales.",
+      kin: "Il chouchoute Percy.|He pampers Percy.|Mima a Percy.",
+      clu: "Il ne comprend pas les intentions de son maître.|He doesn't grasp his master's intentions.|No entiende las intenciones de su amo.",
+    },
+  },
+  "Professeur Porter": {
+    x: "2 4 9 2 7 4 2",
+    d: "Père distrait de Jane, passionné de gorilles|Jane's absent-minded father, passionate about gorillas|Padre despistado de Jane, apasionado de los gorilas",
+    f: {
+      int: "Il mène une expédition scientifique pour étudier les gorilles.|He leads a scientific expedition to study gorillas.|Dirige una expedición científica para estudiar los gorilas.",
+      clu: "Il est souvent dans la lune.|He's often off in his own world.|A menudo está en las nubes.",
+      kin: "Il reste en Afrique avec Jane et Tarzan.|He stays in Africa with Jane and Tarzan.|Se queda en África con Jane y Tarzán.",
+    },
+  },
+  "Lady Marianne": {
+    x: "9 8 8 4 6 9 6",
+    d: "Renarde noble et amour d'enfance de Robin des Bois|Noble vixen and Robin Hood's childhood sweetheart|Zorra noble y amor de infancia de Robin Hood",
+    f: {
+      rom: "Elle attend le retour de Robin depuis l'enfance.|She's waited for Robin since childhood.|Espera a Robin desde la infancia.",
+      kin: "Elle soutient Robin face au Prince Jean.|She supports Robin against Prince John.|Apoya a Robin frente al Príncipe Juan.",
+      tal: "Elle participe au tournoi de tir à l'arc comme spectatrice émue.|She attends the archery tournament as a moved spectator.|Asiste emocionada al torneo de tiro con arco.",
+    },
+  },
+  "Roquefort": {
+    x: "5 3 9 3 5 3 6",
+    d: "Souris détective amie des Aristochats|Detective mouse who befriends the Aristocats|Ratón detective amigo de los Aristogatos",
+    f: {
+      bra: "Il part chercher Thomas O'Malley pour sauver Duchesse.|He goes to fetch Thomas O'Malley to save Duchess.|Va a buscar a Thomas O'Malley para salvar a Duquesa.",
+      glu: "Il adore le fromage.|He loves cheese.|Le encanta el queso.",
+      kin: "Il aide les chats malgré son instinct de souris.|He helps the cats despite his mouse instincts.|Ayuda a los gatos pese a su instinto de ratón.",
+    },
+  },
+  "Napoléon et Lafayette": {
+    x: "2 2 4 4 6 2 3",
+    d: "Duo de chiens campagnards qui se disputent le commandement|Country dog duo who squabble over who's in charge|Dúo de perros de campo que discuten quién manda",
+    f: {
+      lea: "Napoléon insiste pour être le chef.|Napoleon insists on being the leader.|Napoleón insiste en ser el jefe.",
+      tal: "Ils se disputent sans cesse.|They argue constantly.|Discuten sin parar.",
+      hum: "Ils volent le chapeau d'Edgar dans une course poursuite.|They steal Edgar's hat in a chase.|Le roban el sombrero a Edgar en una persecución.",
+    },
+  },
+  "Roger et Anita Radcliffe": {
+    x: "7 7 9 4 6 9 6",
+    d: "Couple maître de Pongo et Perdita|The couple who own Pongo and Perdita|Pareja dueña de Pongo y Perdita",
+    f: {
+      rom: "Leurs chiens les font se rencontrer dans un parc.|Their dogs make them meet in a park.|Sus perros hacen que se conozcan en un parque.",
+      tal: "Roger compose une chanson moqueuse sur Cruella.|Roger writes a mocking song about Cruella.|Roger compone una canción burlona sobre Cruella.",
+      kin: "Ils adoptent les 99 chiots.|They adopt all 99 puppies.|Adoptan a los 99 cachorros.",
+    },
+  },
+  "Si et Am": {
+    x: "6 7 1 3 5 0 4",
+    d: "Chats siamois sournois qui sèment le désordre chez Lady|Sly Siamese cats who wreak havoc in Lady's home|Gatos siameses taimados que causan desorden en casa de Reina",
+    f: {
+      tal: "Ils chantent « Nous sommes siamois ».|They sing \"The Siamese Cat Song\".|Cantan \"Somos siameses\".",
+      cun: "Ils font accuser Lady des dégâts qu'ils causent.|They get Lady blamed for the damage they cause.|Hacen que culpen a Reina de los daños que causan.",
+      glu: "Ils essaient de manger le poisson et le bébé de l'aquarium.|They try to eat the goldfish.|Intentan comerse el pez del acuario.",
+    },
+  },
+  "Jock": {
+    x: "4 6 6 5 6 4 6",
+    d: "Terrier écossais protecteur, voisin de Lady|Protective Scottish terrier, Lady's neighbor|Terrier escocés protector, vecino de Reina",
+    f: {
+      kin: "Il veille sur Lady avec son ami César.|He watches over Lady with his friend Trusty.|Vela por Reina con su amigo Trusty.",
+      rom: "Il propose à Lady de l'épouser pour la protéger.|He offers to marry Lady to protect her.|Le propone matrimonio a Reina para protegerla.",
+      tem: "Il est fier et s'emporte facilement.|He's proud and quick-tempered.|Es orgulloso y se enfada con facilidad.",
+    },
+  },
+  "César (La Belle et le Clochard)": {
+    x: "3 4 6 4 6 4 4",
+    d: "Vieux limier qui a perdu son flair|Old bloodhound who has lost his sense of smell|Viejo sabueso que ha perdido el olfato",
+    f: {
+      unl: "Il a perdu son odorat avec l'âge.|He's lost his sense of smell with age.|Ha perdido el olfato con la edad.",
+      tal: "Il raconte sans arrêt les exploits de son grand-père Ole Reliable.|He endlessly tells of his grandfather Old Reliable.|Cuenta sin parar las hazañas de su abuelo Old Reliable.",
+      bra: "Il retrouve la piste de la fourrière pour sauver Clochard.|He tracks the dogcatcher's wagon to save Tramp.|Rastrea la perrera para salvar a Golfo.",
+    },
+  },
+  "Hathi Junior": {
+    x: "8 3 8 3 6 2 4",
+    d: "Éléphanteau joyeux qui devient ami avec Mowgli|Cheerful baby elephant who befriends Mowgli|Elefantito alegre que se hace amigo de Mowgli",
+    f: {
+      kin: "Il sympathise immédiatement avec Mowgli.|He immediately befriends Mowgli.|Se hace amigo de Mowgli enseguida.",
+      cut: "Il défile au bout de la patrouille des éléphants.|He marches at the end of the elephant patrol.|Desfila al final de la patrulla de elefantes.",
+      tem: "Il est innocent et sans malice.|He's innocent and guileless.|Es inocente y sin malicia.",
+    },
+  },
+  "Le Grand Prince de la forêt": {
+    x: "9 3 9 10 1 2 9",
+    d: "Cerf majestueux, père de Bambi et protecteur de la forêt|Majestic stag, Bambi's father and protector of the forest|Ciervo majestuoso, padre de Bambi y protector del bosque",
+    f: {
+      lea: "Il veille sur toute la forêt.|He watches over the whole forest.|Vela por todo el bosque.",
+      unl: "Il annonce à Bambi la mort de sa mère.|He tells Bambi his mother is gone.|Le comunica a Bambi la muerte de su madre.",
+      tal: "Il parle peu et toujours avec gravité.|He speaks little, always solemnly.|Habla poco y siempre con solemnidad.",
+    },
+  },
+  "Monsieur Cigogne": {
+    x: "3 6 4 2 5 1 8",
+    d: "Cigogne livreuse qui apporte Dumbo à sa mère|Delivery stork who brings Dumbo to his mother|Cigüeña repartidora que lleva a Dumbo a su madre",
+    f: {
+      org: "Il livre les bébés avec méthode et formulaire.|He delivers babies with paperwork and method.|Entrega los bebés con método y formulario.",
+      tal: "Il chante « Joyeux anniversaire » à Dumbo.|He sings \"Happy Birthday\" to Dumbo.|Le canta \"Cumpleaños feliz\" a Dumbo.",
+      clu: "Il se perd en cherchant Madame Jumbo.|He gets lost looking for Mrs. Jumbo.|Se pierde buscando a la señora Jumbo.",
+    },
+  },
+  "Maman Gourou": {
+    x: "6 4 9 5 7 3 8",
+    d: "Kangourou maternelle et douce, mère de Petit Gourou|Gentle, motherly kangaroo, Roo's mother|Canguro maternal y dulce, madre de Rito",
+    f: {
+      kin: "Elle prend soin de tous les habitants de la Forêt des rêves bleus.|She cares for everyone in the Hundred Acre Wood.|Cuida de todos los habitantes del Bosque de los Cien Acres.",
+      org: "Elle impose le bain et les repas à l'heure.|She insists on baths and mealtimes.|Impone el baño y las comidas a su hora.",
+      glu: "Elle prépare des gâteaux pour ses amis.|She bakes treats for her friends.|Prepara pasteles para sus amigos.",
+    },
+  },
+  "Jean-Christophe": {
+    x: "6 5 8 7 8 3 6",
+    d: "Garçon qui imagine les aventures de Winnie et ses amis|Boy who imagines the adventures of Pooh and his friends|Niño que imagina las aventuras de Winnie y sus amigos",
+    f: {
+      kin: "Il aide toujours Winnie à sortir des ennuis.|He always helps Pooh out of trouble.|Siempre ayuda a Winnie a salir de los líos.",
+      lea: "Il guide les « explorations » de la bande.|He leads the gang's \"expotitions\".|Dirige las \"expediciones\" de la pandilla.",
+      unl: "Il doit quitter la Forêt pour aller à l'école.|He has to leave the Wood to go to school.|Tiene que dejar el Bosque para ir a la escuela.",
+    },
+  },
+  "Auguste Gusteau": {
+    x: "4 6 9 7 9 3 6",
+    d: "Grand chef parisien dont la devise est « Tout le monde peut cuisiner »|Great Paris chef whose motto is \"Anyone can cook\"|Gran chef parisino cuyo lema es \"Cualquiera puede cocinar\"",
+    f: {
+      glu: "Il dirige l'un des meilleurs restaurants de Paris.|He ran one of the best restaurants in Paris.|Dirigió uno de los mejores restaurantes de París.",
+      unl: "Il meurt de chagrin après une critique d'Anton Ego.|He dies of grief after a review from Anton Ego.|Muere de pena tras una crítica de Anton Ego.",
+      kin: "Il apparaît en imagination pour encourager Rémy.|He appears in Rémy's imagination to encourage him.|Aparece en la imaginación de Remy para animarle.",
+    },
+  },
+  "Émile": {
+    x: "4 1 4 3 6 1 2",
+    d: "Grand frère glouton de Rémy qui avale tout ce qu'il trouve|Rémy's greedy big brother who eats anything|Hermano mayor glotón de Remy que se come todo",
+    f: {
+      glu: "Il mange même des déchets sans broncher.|He'll even eat garbage without flinching.|Come incluso basura sin inmutarse.",
+      kin: "Il aide Rémy et ramène les rats en cuisine.|He helps Rémy and brings the rats to the kitchen.|Ayuda a Remy y lleva a las ratas a la cocina.",
+      int: "Il ne comprend pas l'amour de Rémy pour la cuisine.|He doesn't get Rémy's love of cooking.|No entiende el amor de Remy por la cocina.",
+    },
+  },
+  "Django (Ratatouille)": {
+    x: "3 3 5 9 4 1 6",
+    d: "Père de Rémy et chef de la colonie de rats|Rémy's father and leader of the rat colony|Padre de Remy y jefe de la colonia de ratas",
+    f: {
+      lea: "Il dirige la colonie de rats.|He leads the rat colony.|Dirige la colonia de ratas.",
+      tem: "Il montre à Rémy une vitrine de pièges pour le dissuader.|He shows Rémy a shop window of traps to discourage him.|Le enseña a Remy un escaparate de trampas para disuadirle.",
+      kin: "Il finit par soutenir le rêve de son fils.|He ends up supporting his son's dream.|Acaba apoyando el sueño de su hijo.",
+    },
+  },
+  "Alpha (Là-haut)": {
+    x: "3 4 2 8 3 1 5",
+    d: "Doberman chef de meute à la voix trafiquée|Doberman pack leader with a squeaky broken voice|Doberman jefe de la manada con la voz averiada",
+    f: {
+      lea: "Il commande les chiens de Charles Muntz.|He commands Charles Muntz's dogs.|Manda a los perros de Charles Muntz.",
+      unl: "Son collier traducteur cassé lui donne une voix aiguë.|His broken translator collar gives him a squeaky voice.|Su collar traductor roto le da una voz aguda.",
+      tem: "Il traite Doug avec mépris.|He treats Dug with contempt.|Trata a Dug con desprecio.",
+    },
+  },
+  "AUTO": {
+    x: "1 1 0 4 0 0 10",
+    d: "Pilote automatique de l'Axiom qui obéit à une directive secrète|The Axiom's autopilot following a secret directive|Piloto automático del Axiom que obedece una directiva secreta",
+    f: {
+      hon: "Il cache que la Terre est à nouveau habitable.|He hides that Earth is habitable again.|Oculta que la Tierra vuelve a ser habitable.",
+      org: "Il applique la directive A113 à la lettre.|He follows directive A113 to the letter.|Aplica la directiva A113 al pie de la letra.",
+      scr: "Son œil rouge rappelle HAL 9000.|His red eye recalls HAL 9000.|Su ojo rojo recuerda a HAL 9000.",
+    },
+  },
+  "Capitaine McCrea": {
+    x: "4 3 7 8 7 3 3",
+    d: "Capitaine de l'Axiom qui redécouvre la Terre|Captain of the Axiom who rediscovers Earth|Capitán del Axiom que redescubre la Tierra",
+    f: {
+      bra: "Il se lève pour la première fois afin d'affronter AUTO.|He stands up for the first time to confront AUTO.|Se pone de pie por primera vez para enfrentarse a AUTO.",
+      laz: "Il vit assis et laisse AUTO tout gérer.|He lives sitting down, leaving AUTO to run everything.|Vive sentado y deja que AUTO lo gestione todo.",
+      int: "Il découvre la Terre avec émerveillement grâce à l'ordinateur.|He marvels at learning about Earth from the computer.|Descubre la Tierra con asombro gracias al ordenador.",
+    },
+  },
+  "Princesse Atta": {
+    x: "7 7 6 8 4 5 9",
+    d: "Princesse fourmi anxieuse qui doit diriger la colonie|Anxious ant princess who must lead the colony|Princesa hormiga nerviosa que debe dirigir la colonia",
+    f: {
+      lea: "Elle se prépare à devenir reine de la colonie.|She prepares to become queen of the colony.|Se prepara para ser reina de la colonia.",
+      tem: "Elle perd patience face aux idées de Tilt.|She loses patience with Flik's ideas.|Pierde la paciencia con las ideas de Flik.",
+      rom: "Elle tombe amoureuse de Tilt.|She falls in love with Flik.|Se enamora de Flik.",
+    },
+  },
+  "Francis (1001 pattes)": {
+    x: "4 3 6 3 6 2 5",
+    d: "Coccinelle mâle de cirque, colérique quand on la prend pour une femelle|Male circus ladybug who hates being mistaken for a female|Mariquita macho de circo que odia que la confundan con una hembra",
+    f: {
+      tem: "Il s'énerve quand on le prend pour une fille.|He gets angry when mistaken for a girl.|Se enfada cuando le confunden con una chica.",
+      kin: "Il devient le protecteur de la petite Dot.|He becomes little Dot's protector.|Se convierte en el protector de la pequeña Dot.",
+      tal: "Il fait partie de la troupe du cirque P.T. Puce.|He's part of P.T. Flea's circus troupe.|Forma parte del circo de P.T. Pulga.",
+    },
+  },
+  "Molt": {
+    x: "1 2 4 2 6 0 1",
+    d: "Frère benêt de Le Borgne qui rit de tout|Hopper's dim-witted brother who laughs at everything|Hermano lerdo de Hopper que se ríe de todo",
+    f: {
+      clu: "Il dit toujours ce qu'il ne faut pas.|He always says the wrong thing.|Siempre dice lo que no debe.",
+      unl: "Son frère le rabroue sans cesse.|His brother constantly snaps at him.|Su hermano le regaña sin parar.",
+      hum: "Il rit bêtement à toutes les situations.|He laughs foolishly at every situation.|Se ríe tontamente en todas las situaciones.",
+    },
+  },
+  "Les Triplés (Rebelle)": {
+    x: "8 4 1 5 6 1 1",
+    d: "Trois petits frères roux et farceurs de Mérida|Merida's three mischievous red-haired little brothers|Tres hermanitos pelirrojos y traviesos de Mérida",
+    f: {
+      cun: "Ils volent des gâteaux sans se faire prendre.|They steal cakes without getting caught.|Roban pasteles sin que les pillen.",
+      unl: "Ils sont changés en oursons par la potion.|They're turned into bear cubs by the potion.|La poción los convierte en oseznos.",
+      glu: "Ils dévorent tous les desserts du château.|They devour every dessert in the castle.|Devoran todos los postres del castillo.",
+    },
+  },
+  "Le Roi Fergus": {
+    x: "4 6 4 9 10 6 3",
+    d: "Roi jovial et bagarreur qui a perdu une jambe face à Mor'du|Jovial, brawling king who lost a leg to Mor'du|Rey jovial y peleón que perdió una pierna ante Mor'du",
+    f: {
+      hum: "Il raconte encore et encore son combat contre Mor'du.|He tells his battle with Mor'du over and over.|Cuenta una y otra vez su lucha contra Mor'du.",
+      soc: "Il adore les banquets et les bagarres entre clans.|He loves feasts and clan brawls.|Le encantan los banquetes y las peleas entre clanes.",
+      kin: "Il encourage Mérida à tirer à l'arc.|He encourages Merida's archery.|Anima a Mérida a tirar con arco.",
+    },
+  },
+  "La Sorcière (Rebelle)": {
+    x: "2 3 4 7 8 1 2",
+    d: "Vieille sorcière sculptrice d'ours qui vend un sort à Mérida|Old bear-carving witch who sells Merida a spell|Vieja bruja tallista de osos que vende un hechizo a Mérida",
+    f: {
+      tal: "Elle se fait passer pour une sculptrice sur bois.|She poses as a woodcarver.|Se hace pasar por tallista de madera.",
+      unl: "Son sort transforme la reine en ourse.|Her spell turns the queen into a bear.|Su hechizo convierte a la reina en osa.",
+      cun: "Elle vend ses sculptures en profitant de chaque client.|She sells her carvings by working every customer.|Vende sus tallas aprovechando a cada cliente.",
+    },
+  },
+  "Dorothea Williams": {
+    x: "8 9 4 8 5 3 8",
+    d: "Saxophoniste de jazz légendaire qui engage Joe Gardner|Legendary jazz saxophonist who hires Joe Gardner|Legendaria saxofonista de jazz que contrata a Joe Gardner",
+    f: {
+      tal: "Elle est une saxophoniste de jazz renommée.|She's a renowned jazz saxophonist.|Es una saxofonista de jazz de renombre.",
+      lea: "Elle dirige son propre quartet.|She leads her own quartet.|Dirige su propio cuarteto.",
+      hon: "Elle raconte à Joe l'histoire du poisson qui cherchait l'océan.|She tells Joe the story of the fish looking for the ocean.|Le cuenta a Joe la historia del pez que buscaba el océano.",
+    },
+  },
+  "Massimo Marcovaldo": {
+    x: "4 3 6 5 2 4 7",
+    d: "Pêcheur manchot et impressionnant au grand cœur, père de Giulia|Imposing one-armed fisherman with a big heart, Giulia's father|Pescador manco e imponente de gran corazón, padre de Giulia",
+    f: {
+      str: "Il pêche avec un seul bras.|He fishes with one arm.|Pesca con un solo brazo.",
+      kin: "Il accueille Luca et Alberto malgré leur secret.|He welcomes Luca and Alberto despite their secret.|Acoge a Luca y Alberto pese a su secreto.",
+      scr: "Son allure intimide les garçons au début.|His look intimidates the boys at first.|Su aspecto intimida a los chicos al principio.",
+    },
+  },
+  "Ercole Visconti": {
+    x: "4 8 1 4 5 1 3",
+    d: "Brute vaniteuse qui remporte chaque année la course de Portorosso|Vain bully who wins the Portorosso race every year|Matón vanidoso que gana cada año la carrera de Portorosso",
+    f: {
+      tem: "Il humilie les plus jeunes de la ville.|He humiliates the town's younger kids.|Humilla a los más jóvenes del pueblo.",
+      sty: "Il se pavane sur sa Vespa.|He struts around on his Vespa.|Se pavonea en su Vespa.",
+      evi: "Il veut harponner Luca et Alberto quand il découvre qui ils sont.|He tries to harpoon Luca and Alberto when he learns what they are.|Intenta arponear a Luca y Alberto al descubrir lo que son.",
+    },
+  },
+  "Reine Barb": {
+    x: "5 8 2 9 7 4 7",
+    d: "Reine rockeuse des Trolls hard rock qui veut unifier toutes les musiques|Hard rock Troll queen who wants to unite all music|Reina rockera de los Trolls hard rock que quiere unificar toda la música",
+    f: {
+      evi: "Elle veut voler les cordes de chaque tribu pour imposer le rock.|She wants to steal every tribe's strings to impose rock.|Quiere robar las cuerdas de cada tribu para imponer el rock.",
+      tal: "Elle joue de la guitare électrique.|She plays electric guitar.|Toca la guitarra eléctrica.",
+      lea: "Elle commande une armée de Trolls rock.|She commands an army of rock Trolls.|Comanda un ejército de Trolls rock.",
+    },
+  },
+  "Roxanne Ritchi": {
+    x: "8 7 8 6 7 8 7",
+    d: "Journaliste intrépide souvent enlevée par Megamind|Fearless reporter often kidnapped by Megamind|Periodista intrépida a menudo secuestrada por Megamente",
+    f: {
+      bra: "Elle reste calme et sarcastique quand Megamind l'enlève.|She stays calm and sarcastic when Megamind kidnaps her.|Mantiene la calma y el sarcasmo cuando Megamente la secuestra.",
+      rom: "Elle tombe amoureuse de Megamind déguisé en Bernard.|She falls for Megamind disguised as Bernard.|Se enamora de Megamente disfrazado de Bernard.",
+      int: "Elle comprend vite les plans de ses ravisseurs.|She quickly figures out her captors' plans.|Entiende rápido los planes de sus secuestradores.",
+    },
+  },
+  "Tim Templeton": {
+    x: "5 4 6 5 7 3 4",
+    d: "Garçon imaginatif jaloux de son petit frère Baby Boss|Imaginative boy jealous of his little brother, the Boss Baby|Niño imaginativo celoso de su hermano pequeño, el bebé jefazo",
+    f: {
+      int: "Il transforme chaque moment en aventure imaginaire.|He turns every moment into an imagined adventure.|Convierte cada momento en una aventura imaginaria.",
+      tem: "Il est jaloux de l'attention que reçoit son frère.|He's jealous of the attention his brother gets.|Tiene celos de la atención que recibe su hermano.",
+      kin: "Il finit par adorer son petit frère.|He ends up adoring his little brother.|Acaba adorando a su hermano pequeño.",
+    },
+  },
+  "Squishy": {
+    x: "5 3 5 1 4 1 3",
+    d: "Monstre timide à plusieurs yeux, membre de l'Oozma Kappa|Shy many-eyed monster in Oozma Kappa|Monstruo tímido de muchos ojos, miembro de Oozma Kappa",
+    f: {
+      cun: "Il apparaît et disparaît sans qu'on le remarque.|He appears and disappears without anyone noticing.|Aparece y desaparece sin que nadie lo note.",
+      kin: "Il vit avec sa mère, qui accueille toute la fraternité.|He lives with his mother, who hosts the whole fraternity.|Vive con su madre, que acoge a toda la fraternidad.",
+      soc: "Il trouve enfin sa place avec Bob et Sulli.|He finally finds his place with Mike and Sulley.|Por fin encuentra su sitio con Mike y Sulley.",
+    },
+  },
 };
